@@ -18,13 +18,17 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: guohuiyuan/go-quiz
-          ref: 63f732c0349a9b1c9f9dc2ede59b4c8b2d96b757
-          path: player
+          ref: 65d6a93e6ea3ea2a29a797f4f005ff1247fa1eed
+          path: .player
           persist-credentials: false
       - uses: actions/setup-go@v6
         with:
-          go-version-file: player/go.mod
-      - run: python3 site/build.py
+          go-version-file: .player/go.mod
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python3 tools/test_bank.py
+      - run: python3 site/build.py .player
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

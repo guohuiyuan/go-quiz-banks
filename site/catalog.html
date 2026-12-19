@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>题库书架 · 知晴</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="../"><img src="../logo.png" width="44" height="44" alt="">知晴</a>
+    <nav>
+      <a href="https://github.com/guohuiyuan/go-quiz-banks/blob/main/docs/FORMAT.md">制作题库</a>
+      <a href="https://github.com/guohuiyuan/go-quiz/releases">下载知晴</a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="banner">
+      <div><h1>题库书架</h1><p><!--counts--></p></div>
+      <form role="search">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+        <input type="search" aria-label="搜索题库" placeholder="搜索题库、学科或章节" autocomplete="off">
+      </form>
+    </section>
+    <div class="row">
+      <div class="filters" role="group" aria-label="学科分类"><button value="" aria-pressed="true">全部</button><!--filters--></div>
+      <span role="status"></span>
+    </div>
+    <section class="shelf" aria-label="题库列表"><!--cards--></section>
+    <div id="empty" hidden>没有找到匹配的题库。<button>清除筛选</button></div>
+    <aside>
+      <div><b>在知晴里离线刷题</b><p>在「导入 → 链接导入」中粘贴仓库地址，一次导入全部题库。</p></div>
+      <button id="copy">复制仓库链接</button>
+    </aside>
+    <footer><a id="source" href="https://github.com/guohuiyuan/go-quiz-banks">GitHub 题库仓库</a>　·　<a href="../starter.zip">下载建库模板</a></footer>
+  </main>
+</body>
+</html>
