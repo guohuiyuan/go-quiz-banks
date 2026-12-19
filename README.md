@@ -1,13 +1,16 @@
-# 晴题 · 原创题库
+# 晴题 · 题库
 
-配合 [go-quiz](https://github.com/guohuiyuan/go-quiz) 使用。每个 JSON 文件是一套可独立练习、组卷和导出作品的题库。
+配合 [go-quiz](https://github.com/guohuiyuan/go-quiz) 使用。原创题库可独立练习、组卷和打包。授权收录的行测真题另附原许可。
 
 | 题库 | 题量 | 范围 |
 | --- | ---: | --- |
 | [行测轻练](aptitude.json) | 24 | 数量关系、判断推理、常识、言语、资料分析 |
 | [初中数学](junior-math.json) | 8 | 代数、几何 |
+| [行测真题 · ERRRC](xingce/) | 8,418 题次，去重 3,370 题 | 2025–2026 年 72 套卷，含配图和解析 |
 
-下载 JSON 后在晴题中点「导入」。也可以在程序仓库运行 `go run . -import 路径 -export 题库ID`。这两套题为原创练习，不是历年考试原卷。
+**行测真题** 请直接[下载转换版 ZIP](https://raw.githubusercontent.com/guohuiyuan/go-quiz-banks/main/xingce/errrc-xingce.zip) 并在新版晴题导入。该目录适用 [ERRRC 的原许可](xingce/LICENSE)，不适用根目录的 AGPL v3。仅供个人非商业学习，未经另行授权禁止二次分发。
+
+**行测轻练、初中数学** 下载 JSON 后在晴题中点「导入」。也可以在程序仓库运行 `go run . -import 路径 -export 题库ID`。这两套题为原创练习，不是历年考试原卷。
 
 ## 新增题库
 
@@ -38,4 +41,4 @@
 - `options` 为 2–8 个非空选项。`answer` 按字母顺序填写，单选如 `B`，多选如 `AC`，判断题可用「正确」「错误」两项。
 - 可选 `paper` 标明卷名，`topic` 记录考点，`material` 存放共用阅读材料。为方便移动端阅读，尽量提供简短清楚的解析。
 
-仅接受有权按 [AGPL v3](LICENSE) 分发的内容。请勿提交禁止二次分发的真题、个人数据库或学习记录。
+原创题库的外部投稿仅接受有权按 [AGPL v3](LICENSE) 分发的内容。请勿提交禁止二次分发的真题、个人数据库或学习记录。
