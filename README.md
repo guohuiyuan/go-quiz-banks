@@ -1,5 +1,7 @@
 # 晴题 · 题库
 
+[打开题库站，在线刷题或下载题库](https://guohuiyuan.github.io/go-quiz-banks/)
+
 配合 [go-quiz](https://github.com/guohuiyuan/go-quiz) 使用。原创题库可独立练习、组卷和打包。授权收录的行测真题另附原许可。
 
 在新版晴题中点击「导入 → 链接导入」，粘贴 `https://github.com/guohuiyuan/go-quiz-banks`，点「一键导入」即可同时安装下面三个题库。无需填写子目录或逐个选择。GitHub 直连不畅时可以切换镜像。若只需要单个文件，可按下文下载。
