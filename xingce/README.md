@@ -1,18 +1,18 @@
-# 行测真题 · 晴题格式
+# 行测真题 · 知晴格式
 
-[下载 errrc-xingce.zip](https://raw.githubusercontent.com/guohuiyuan/go-quiz-banks/main/xingce/errrc-xingce.zip) · [原许可全文](LICENSE) · [下载晴题](https://github.com/guohuiyuan/go-quiz/actions/workflows/build.yml)
+[下载 errrc-xingce.zip](https://raw.githubusercontent.com/guohuiyuan/go-quiz-banks/main/xingce/errrc-xingce.zip) · [原许可全文](LICENSE) · [下载知晴](https://github.com/guohuiyuan/go-quiz/releases)
 
-在新版晴题中点击「导入」，选择下载的 ZIP，无需解压。导入后可按原卷、模块和难度练习。已安装相同版本原库的用户无需重复导入。同 ID 重新导入会清除进行中的练习和历史试卷。
+在新版知晴中点击「导入」，选择下载的 ZIP，无需解压。导入后可按原卷、模块和难度练习。已安装相同版本原库的用户无需重复导入。同 ID 重新导入会清除进行中的练习和历史试卷。
 
 ## 来源与使用范围
 
 题库整理、编排与配图本地化 © 2026 [ERRRC/xingcezhenti](https://github.com/ERRRC/xingcezhenti/tree/3016728e6f8e07e335904b849435f2f116893e48)。题干、选项、答案和官方解析的版权归原出版方或来源方所有。
 
-本目录经许可免费提供晴题格式的转换版。题库及配图沿用 [ERRRC 原许可](LICENSE)，不适用仓库根目录的 AGPL v3。此次发布授权不向下载者转授。请仅用于个人非商业学习，少量引用须注明来源，未经另行授权不得转载、镜像、整库分发或商用。
+本目录经许可免费提供知晴格式的转换版。题库及配图沿用 [ERRRC 原许可](LICENSE)，不适用仓库根目录的 AGPL v3。此次发布授权不向下载者转授。请仅用于个人非商业学习，少量引用须注明来源，未经另行授权不得转载、镜像、整库分发或商用。
 
 ## 收录情况
 
-2025–2026 年共 72 套试卷。相同题号在不同卷中可能对应不同的材料或解析。转换版保留各卷版本。难度分由[晴题的估算规则](https://github.com/guohuiyuan/go-quiz/blob/main/rating.go)生成，供抽题参考。
+2025–2026 年共 72 套试卷。相同题号在不同卷中可能对应不同的材料或解析。转换版保留各卷版本。难度分由[知晴的估算规则](https://github.com/guohuiyuan/go-quiz/blob/main/rating.go)生成，供抽题参考。
 
 | 模块 | 卷内题次 | 去重题数 |
 | --- | ---: | ---: |

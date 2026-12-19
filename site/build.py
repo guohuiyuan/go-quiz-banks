@@ -28,9 +28,9 @@ with tempfile.TemporaryDirectory() as temp:
         pkg.extractall(out)
 (out/"LICENSE-ERRRC.txt").write_bytes(license_text)
 index=out/"index.html"
-index.write_text(index.read_text("utf8").replace("晴题 · Go Quiz","行测真题 · 晴题"),encoding="utf8")
+index.write_text(index.read_text("utf8").replace("知晴 · Go Quiz","行测真题 · 知晴"),encoding="utf8")
 app_js=out/"app.js"
 text=app_js.read_text("utf8").replace("initToy();","")
-text=text.replace("<footer>晴题",'''<footer><a href="https://github.com/guohuiyuan/go-quiz-banks">下载题库</a>　·　<a href="https://github.com/guohuiyuan/go-quiz">晴题源码</a>　·　<a href="./LICENSE-ERRRC.txt">行测原许可</a><br>晴题''')
+text=text.replace("<footer>知晴",'''<footer><a href="https://github.com/guohuiyuan/go-quiz-banks">下载题库</a>　·　<a href="https://github.com/guohuiyuan/go-quiz">知晴源码</a>　·　<a href="./LICENSE-ERRRC.txt">行测原许可</a><br>知晴''')
 app_js.write_text(text,encoding="utf8")
 assert not list(out.rglob("*.zip"))
