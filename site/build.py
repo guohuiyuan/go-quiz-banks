@@ -22,7 +22,7 @@ def card(item, root):
         escape(item[k]) for k in ("title", "source", "category", "summary")
     )
     path = item["path"].relative_to(root).as_posix()
-    link = "../" if item["id"] == EXAM else "../practice/" + item["id"] + "/"
+    link = "../practice/" + item["id"] + "/"
     unique = item["unique"]
     a, b = item["bins"]
     parts = [a, b - a, unique - b]
@@ -31,12 +31,13 @@ def card(item, root):
         f"<span>{k} <b>{n:,}</b></span>"
         for k, n in zip(("≤1700", "1701–2000", ">2000"), parts)
     )
-    paper = f" · {item['papers']} 套试卷" if item["papers"] else ""
+    unit = "套试卷" if item["id"] == EXAM else "个来源分组"
+    paper = f" · {item['papers']} {unit}" if item["papers"] else ""
     count = f" · {item['count']:,} 题次" if unique != item["count"] else ""
     sections = escape(" / ".join(item["sections"]))
     return f'''<article data-category="{category}" data-search="{title} {category} {sections} {summary} {source} {item["id"]}">
       <div class="intro">
-        <div class="cover" aria-hidden="true"><span>{title[:6]}</span></div>
+        <div class="cover" aria-hidden="true"><span>{title[:8]}</span></div>
         <div><small>{category}</small><h2><a href="{link}">{title}</a></h2>
         <strong>{unique:,} 题{count}{paper}</strong>
         <p>{summary}</p></div>
@@ -69,6 +70,10 @@ def directory(root, items, out):
         "<!--cards-->", "\n".join(card(i, root) for i in items)
     )
     (dest / "index.html").write_text(content, "utf8")
+    # Serve the same shelf at the project root without loading any bank data.
+    (out / "index.html").write_text(
+        content.replace("<head>", '<head>\n  <base href="./catalog/">', 1), "utf8"
+    )
     for filename in ("catalog.css", "catalog.js"):
         shutil.copyfile(BASE / "site" / filename, dest / filename)
 
@@ -77,7 +82,7 @@ def player(exe, temp, item, out):
     slug = item["id"]
     source = item["path"]
     official = slug == EXAM
-    dest = out if official else out / "practice" / slug
+    dest = out / "practice" / slug
     dest.mkdir(parents=True, exist_ok=True)
     command = [exe, "-db", temp / "build.db", "-import", source]
     if official:
@@ -104,7 +109,7 @@ def player(exe, temp, item, out):
     )
     js = dest / "app.js"
     text = js.read_text("utf8").replace("initToy();", "")
-    catalog = "./catalog/" if official else "../../catalog/"
+    catalog = "../../"
     anchor = '<div class="tools">'
     if anchor not in text:
         raise ValueError("未找到题库导航位置")
@@ -122,7 +127,7 @@ def player(exe, temp, item, out):
 
 
 def build(root, app, out):
-    items = scan(root)
+    items = sorted(scan(root), key=lambda item: item["id"] != EXAM)
     out.mkdir(parents=True, exist_ok=False)
     with tempfile.TemporaryDirectory() as temp:
         temp = Path(temp)
@@ -132,13 +137,8 @@ def build(root, app, out):
         )
         for item in items:
             player(exe, temp, item, out)
-    if not any(i["id"] == EXAM for i in items):
-        for asset in ("logo.png", "spring.png", "favicon.ico"):
-            shutil.copyfile(app / "web" / asset, out / asset)
-        (out / "index.html").write_text(
-            '<meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./catalog/"><a href="./catalog/">全部题库</a>',
-            "utf8",
-        )
+    for asset in ("logo.png", "spring.png", "favicon.ico"):
+        shutil.copyfile(app / "web" / asset, out / asset)
     directory(root, items, out)
     if list(out.rglob("*.zip")):
         raise ValueError("Do not publish source archives")

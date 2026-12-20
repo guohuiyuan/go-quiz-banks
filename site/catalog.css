@@ -33,16 +33,16 @@ button,.actions a{padding:9px 17px;border-radius:12px;font-weight:650}
 .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:20px}
 article{display:flex;flex-direction:column;padding:28px;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 5px 16px #35342306;overflow-wrap:anywhere;min-width:0}
 .intro{align-items:flex-start;gap:24px;flex:1}
-.cover{position:relative;overflow:hidden;flex:none;display:grid;place-items:center;width:90px;height:126px;border-radius:3px 8px 8px 3px;background:radial-gradient(circle at 76% 63%,#f9bd81 0 9%,transparent 10%),#34705c;box-shadow:inset 6px 0 #132e2838, inset 8px 0 #ffffff33,0 3px #ece0c9,0 5px #215446,3px 7px 10px #46352124}
+.cover{position:relative;overflow:hidden;flex:none;display:grid;place-items:center;width:90px;height:154px;border-radius:3px 8px 8px 3px;background:radial-gradient(circle at 76% 63%,#f9bd81 0 9%,transparent 10%),#34705c;box-shadow:inset 6px 0 #132e2838, inset 8px 0 #ffffff33,0 3px #ece0c9,0 5px #215446,3px 7px 10px #46352124}
 .cover:before,.cover:after{position:absolute;content:"";border-radius:50%;width:162px;height:88px;bottom:-49px;left:-91px;transform:rotate(22deg);background:#9ab999}
 .cover:after{transform:rotate(-18deg);bottom:-58px;left:4px;background:#dce0b7}
-.cover span{writing-mode:vertical-rl;letter-spacing:2px;color:#fff9e8;z-index:1;font:700 16px/1.5 serif;margin-bottom:13px;text-shadow:0 1px 2px #28382c}
+.cover span{writing-mode:vertical-rl;letter-spacing:2px;color:#fff9e8;z-index:1;font:700 16px/1.5 serif;margin-bottom:0;text-shadow:0 1px 2px #28382c}
 article:nth-child(3n+2) .cover{background-color:#974b32}
 article:nth-child(3n) .cover{background-color:#81632d}
 small{color:var(--rust);font-weight:700}
 h2{font-size:26px;line-height:1.35;margin:4px 0}
 h2 a{color:var(--ink)}
-strong{font-size:15px}
+strong{font-size:15px;text-wrap:balance}
 .intro p{margin-top:9px;color:var(--muted);font-size:15px}
 .distribution{padding:22px 0 17px}
 .label{font-weight:700}
@@ -72,6 +72,14 @@ footer,#empty{text-align:center;padding:28px 0 36px}
   .shelf:has(>article:only-child) details{grid-column:1;grid-row:3;border:0;padding-bottom:0}
   .shelf:has(>article:only-child) .actions{grid-column:2;grid-row:2/span 2;align-self:start}
 }
+@media(min-width:1050px){
+  .shelf:has(>article:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+  .shelf:has(>article:nth-child(3)) article{padding:21px}
+  .shelf:has(>article:nth-child(3)) .intro{gap:15px}
+  .shelf:has(>article:nth-child(3)) h2{font-size:22px}
+  .shelf:has(>article:nth-child(3)) .keys{font-size:12px}
+  .shelf:has(>article:nth-child(3)) .actions a{flex:1;padding:10px 3px}
+}
 @media(max-width:620px){
   nav{gap:15px;font-size:14px}.brand{font-size:20px}.brand img{width:37px;height:37px}
   .banner{padding:28px 20px;border-radius:18px}.banner:after{background:linear-gradient(105deg,#faf2dfed 6%,#fcf4df96 50%,transparent)}
@@ -79,7 +87,7 @@ footer,#empty{text-align:center;padding:28px 0 36px}
   .banner p{margin:5px 0 18px}form{padding:10px 12px}
   .row{padding:16px 0 12px;gap:6px}
   .filters{gap:2px}.filters button{font-size:15px;padding:8px 12px}
-  article,aside{padding:18px}.intro{gap:16px}.cover{width:68px;height:103px}.cover span{font-size:14px;letter-spacing:0}
+  article,aside{padding:18px}.intro{gap:16px}.cover{width:68px;height:132px}.cover span{font-size:14px;letter-spacing:0}
   h2{font-size:22px}strong,.intro p{font-size:14px}
   .keys{font-size:12px}.keys span:before{margin-right:3px;width:6px;height:6px}
   .actions{gap:10px}.actions a{flex:1;padding:10px 4px;font-size:15px}

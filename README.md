@@ -6,9 +6,18 @@
 
 ## 行测真题
 
-[直接练习](https://guohuiyuan.github.io/go-quiz-banks/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
+[直接练习](https://guohuiyuan.github.io/go-quiz-banks/practice/errrc-xingce/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
 
 2025–2026 年共 72 套试卷、8,418 题次，按题号去重 3,370 题。包含 4,595 张配图及公式图，保留材料、选项、答案与解析。估计难度分为 800–3200。
+
+## 初中题库
+
+| 题库 | 学科 | 题数 | 在线练习 | 下载与许可 |
+| --- | --- | ---: | --- | --- |
+| 初中语数英精选 | 语文、数学、英语 | 1,947 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/junior-picks/) | [题库目录](junior-picks/) |
+| 黄冈全优卷初中版 | 数学、英语、物理、生物、历史、地理 | 2,092 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/course-huanggang/) | [题库目录](huanggang/) |
+
+初中题库为选编，含原题配图、参考答案和解析，难度为估计值。两套题库均获准提供免费在线练习和 GitHub 公开下载，仅供个人学习。请遵守各自原许可。
 
 ## 多标签和题型
 
@@ -37,11 +46,11 @@ python tools/bank.py check
 
 一本题库一个目录，使用 `<题库ID>.json`、`README.md`、`LICENSE` 和可选的 `info.toml`。完整规则见[题库规范](docs/FORMAT.md)与 [JSON Schema](schema/bank.schema.json)。模板内含原创示例和 GitHub 自动检查，不含行测真题。发布前请替换示例并核对内容授权。
 
-本仓库的 Pages 会为符合规范的每本题库生成练习页与书架条目。首页继续直接打开行测。维护者可在本地运行 `python site/build.py ../go-quiz public`，输出目录须未创建。
+本仓库的 Pages 会为符合规范的每本题库生成练习页与书架条目。首页展示全部题库，选择后加载对应的练习页。维护者可在本地运行 `python site/build.py ../go-quiz public`，输出目录须未创建。
 
 ## 自有整理成果与第三方内容
 
-知晴的工具代码，以及由本项目独立创作并有权授权的编排、标注和说明，采用 [GNU AGPL v3](LICENSE)（`AGPL-3.0-only`）。本约定适用于行测真题、初中语数英精选和黄冈全优卷初中版。题库名称列在此处仅说明许可范围。
+知晴的工具代码，以及由本项目独立创作并有权授权的编排、标注和说明，采用 [GNU AGPL v3](LICENSE)（`AGPL-3.0-only`）。本约定适用于行测真题、初中语数英精选和黄冈全优卷初中版。
 
 | 题库 | 保留原许可的内容 |
 | --- | --- |
