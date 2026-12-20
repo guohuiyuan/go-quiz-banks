@@ -1,0 +1,29 @@
+[source]
+repository = "https://github.com/xiaoyang111222/cn-math-taxonomy"
+revision = "41969a0318c1b48a28129480e7aba90e280f0a74"
+license = "CC BY-NC 4.0"
+upstream_sha256 = "0bbfb367638a5f2df60134194f399821b28d78983dd481fdc39e0a2bf314d791"
+sha256 = "dd6d1b99b1bce1847548a26041c29456f5334be5600390b69b3e845bf8a627d0"
+count = 4422
+
+[types]
+conceptual = "概念"
+procedural = "步骤"
+reasoning = "推理"
+application = "应用"
+modeling = "建模"
+
+[subjects]
+math = "数学"
+chinese = "语文"
+science = "科学"
+english = "英语"
+physics = "物理"
+history = "历史"
+geography = "地理"
+biology = "生物"
+chemistry = "化学"
+morality = "道德与法治"
+politics = "思想政治"
+ai_literacy = "人工智能素养"
+coding = "编程"

@@ -39,12 +39,21 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
+        "dependentRequired": {
+          "topicId": [
+            "topic",
+            "topicType"
+          ],
+          "topicType": [
+            "topic",
+            "topicId"
+          ]
+        },
         "required": [
           "id",
           "section",
           "stem",
           "rating",
-          "options",
           "answer",
           "explanation"
         ],
@@ -62,6 +71,19 @@
           "paper": {
             "type": "string"
           },
+          "topicId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          },
+          "topicType": {
+            "enum": [
+              "conceptual",
+              "procedural",
+              "reasoning",
+              "application",
+              "modeling"
+            ]
+          },
           "topic": {
             "type": "string"
           },
@@ -78,21 +100,247 @@
           },
           "options": {
             "type": "array",
-            "minItems": 2,
             "maxItems": 8,
             "items": {
               "$ref": "#/$defs/text"
             }
           },
           "answer": {
-            "type": "string",
-            "minLength": 1,
-            "pattern": "^A?B?C?D?E?F?G?H?$"
+            "$ref": "#/$defs/text"
           },
           "explanation": {
             "$ref": "#/$defs/text"
+          },
+          "type": {
+            "enum": [
+              "single",
+              "multiple",
+              "boolean",
+              "fill",
+              "short",
+              "solution",
+              "calculation",
+              "proof",
+              "essay",
+              "analysis",
+              "translation",
+              "drawing",
+              "open"
+            ]
+          },
+          "tags": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/text"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "name"
+                  ],
+                  "dependentRequired": {
+                    "id": [
+                      "type"
+                    ],
+                    "type": [
+                      "id"
+                    ]
+                  },
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+                    },
+                    "name": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "type": {
+                      "enum": [
+                        "conceptual",
+                        "procedural",
+                        "reasoning",
+                        "application",
+                        "modeling"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "blanks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            }
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "fill",
+                    "short",
+                    "solution",
+                    "calculation",
+                    "proof",
+                    "essay",
+                    "analysis",
+                    "translation",
+                    "drawing",
+                    "open"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "options": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "required": [
+                "options"
+              ],
+              "properties": {
+                "options": {
+                  "minItems": 2
+                },
+                "answer": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^A?B?C?D?E?F?G?H?$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "fill"
+                  ]
+                }
+              }
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "blanks"
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "single",
+                    "boolean"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "maxLength": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "multiple"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "minLength": 2
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "type"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "boolean"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "options": {
+                  "maxItems": 2
+                },
+                "answer": {
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "tags"
+              ],
+              "properties": {
+                "tags": {
+                  "minItems": 1
+                }
+              }
+            },
+            "then": {
+              "not": {
+                "required": [
+                  "topic"
+                ]
+              }
+            }
+          }
+        ]
       }
     }
   }

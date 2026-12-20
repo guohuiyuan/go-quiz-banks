@@ -3,7 +3,9 @@ from tempfile import TemporaryDirectory
 import json
 import unittest
 
-from bank import create, scan, validate
+from bank import create, scan, validate, pack, load
+from base64 import b64decode
+from zipfile import ZipFile
 
 
 class BankTest(unittest.TestCase):
@@ -59,6 +61,130 @@ class BankTest(unittest.TestCase):
             q["rating"] = r
         self.file.write_text(json.dumps(self.bank), "utf8")
         self.assertEqual(scan(self.root)[0]["bins"], [1, 2])
+
+    def test_illustrated(self):
+        src = self.root / "source"
+        (src / "images").mkdir(parents=True)
+        image = b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="
+        )
+        (src / "images/one.png").write_bytes(image)
+        (src / "images/private.png").write_bytes(b"do not export")
+        (src / "LICENSE").write_text(self.bank["license"], "utf8")
+        (src / "README.md").write_text("图文题库", "utf8")
+        token = "[img:images/one.png]"
+        q = self.bank["questions"][0]
+        q.update(material=token, stem=token, explanation=token, options=["甲", token])
+
+        def build():
+            (src / "bank.json").write_text(json.dumps(self.bank), "utf8")
+            return pack(src, self.root / "dist")
+
+        out = build()
+        self.assertEqual(scan(self.root / "dist")[0]["count"], 3)
+        with ZipFile(out) as z:
+            self.assertEqual(
+                set(z.namelist()), {"LICENSE", "bank.json", "images/one.png"}
+            )
+            self.assertEqual(z.read("images/one.png"), image)
+        before = out.read_bytes()
+        for text in [
+            "[img:images/missing.png]",
+            "[img:../secret.png]",
+            "[img:images/one.png",
+            "[img:images/private.png]",
+            "[img:https://example.org/a.jpg]",
+            "[img:images/a.svg]",
+        ]:
+            q["stem"] = text
+            with self.assertRaises(ValueError):
+                build()
+            self.assertEqual(before, out.read_bytes())
+        with ZipFile(out, "a") as z:
+            z.writestr("unrelated.txt", "extra")
+        with self.assertRaises(ValueError):
+            load(out)
+
+    def test_knowledge_types(self):
+        q = self.bank["questions"][0]
+        q.pop("tags", None)
+        q.update(topicId="cnm_008", topicType="procedural", topic="绝对值的化简与计算")
+        validate(self.bank)
+        for part in (
+            {"topicId": ""},
+            {"topicType": "判断"},
+            {"topic": ""},
+            {"topicId": "../file"},
+        ):
+            with self.assertRaises(ValueError):
+                validate({**self.bank, "questions": [{**q, **part}]})
+        q2 = {**q, "id": "q2", "topicType": "reasoning"}
+        with self.assertRaisesRegex(ValueError, "类型不一致"):
+            validate({**self.bank, "questions": [q, q2]})
+
+    def test_tags_and_written(self):
+        from bank import convert_tags
+
+        q = self.bank["questions"][0]
+        q.pop("options")
+        q.update(
+            type="fill", answer="4，5", blanks=[["4", "四"], ["5"]], tags=["a", "b"]
+        )
+        catalog = self.root / "topics.json"
+        rows = [dict(name=k.upper(), id=k, type="conceptual") for k in q["tags"]]
+        catalog.write_text(json.dumps(rows))
+        self.file.write_text(json.dumps(self.bank))
+        dest = self.root / "out.json"
+        convert_tags(self.file, dest, catalog)
+        self.assertEqual(
+            json.loads(dest.read_text("utf8"))["questions"][0]["tags"], rows
+        )
+        for patch in (
+            dict(blanks=[[]]),
+            dict(tags=[rows[0]] * 2),
+            dict(tags=[{}]),
+            dict(type="proof"),
+            dict(tags=[dict(name="错", id="bad")]),
+        ):
+            with self.assertRaises(ValueError):
+                validate({**self.bank, "questions": [{**q, **patch}]})
+        q.pop("blanks")
+        q.update(type="proof", answer="略")
+        validate(self.bank)
+
+    def test_published_catalog_identity(self):
+        q = self.bank["questions"][0]
+        q["tags"] = [dict(id="cnm_004", name="数轴", type="conceptual")]
+        validate(self.bank)
+        q["tags"][0]["name"] = "相反数"
+        with self.assertRaisesRegex(ValueError, "本地知识点目录"):
+            validate(self.bank)
+
+    def test_local_catalog(self):
+        from bank import find_topics, local_catalog, convert_tags
+
+        self.assertEqual(len(local_catalog()), 4422)
+        self.assertIn(
+            "cnm_008", [t["id"] for t in find_topics("绝对值", "数学", 7, "步骤")]
+        )
+        self.bank["questions"][0]["tags"] = ["cnm_004", "cnm_008", "普通标签"]
+        self.file.write_text(json.dumps(self.bank))
+        dest = self.root / "converted.json"
+        convert_tags(self.file, dest)
+        tags = json.loads(dest.read_text("utf8"))["questions"][0]["tags"]
+        self.assertEqual(
+            [t.get("type") for t in tags], ["conceptual", "procedural", None]
+        )
+        obj = json.loads(dest.read_text("utf8"))
+        from bank import migrate_tags
+
+        migrate_tags(obj, local_catalog())
+        self.assertEqual(obj["source"].count("CC BY-NC 4.0"), 1)
+        self.assertIn("xiaoyang111222/cn-math-taxonomy", obj["source"])
+        self.bank["questions"][0]["tags"] = ["cnm_999999"]
+        self.file.write_text(json.dumps(self.bank))
+        with self.assertRaisesRegex(ValueError, "找不到"):
+            convert_tags(self.file, self.root / "bad.json")
 
     def test_identity(self):
         for key, value in [

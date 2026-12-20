@@ -8,7 +8,11 @@
 
 [直接练习](https://guohuiyuan.github.io/go-quiz-banks/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
 
-2025–2026 年共 72 套试卷、8,418 题次，按题号去重 3,370 题。包含 4,595 张配图及公式图，保留材料、选项、答案与解析。实际难度分为 800–3200。
+2025–2026 年共 72 套试卷、8,418 题次，按题号去重 3,370 题。包含 4,595 张配图及公式图，保留材料、选项、答案与解析。估计难度分为 800–3200。
+
+## 多标签和题型
+
+默认使用仓库内的[知晴知识点目录](knowledge/README.md)，含 13 门学科、4,422 个知识点。运行 `python tools/bank.py topics 绝对值` 即可查编号。题目的 `tags` 数组可以保存多个知识点。使用目录编号和分类可按概念、步骤、推理、应用、建模组卷。除单选、多选、判断外，支持多空填空和对照答案自评的解答、计算、证明等题型。详见[字段和转换命令](docs/FORMAT.md#知识点类型)。
 
 ## 导入知晴
 
@@ -18,7 +22,9 @@ GitHub Release 首次启动为空库。点「导入 → 链接导入」，粘贴
 https://github.com/guohuiyuan/go-quiz-banks
 ```
 
-也可以下载单本题库，在「本地文件」里选择 JSON 或行测 ZIP，无需解压。
+也可以下载单本题库，在「本地文件」里选择 纯文字 JSON、图文 ZIP 或行测 ZIP，无需解压。
+
+图文题库将题干、材料、选项和解析的原图一起打包。按[图文题库制作说明](docs/FORMAT.md#图文题库)准备源文件，运行 `python tools/bank.py pack 源目录` 即可生成独立题库。
 
 ## 制作自己的题库仓库
 
