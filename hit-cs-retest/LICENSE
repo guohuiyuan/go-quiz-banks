@@ -1,0 +1,8 @@
+哈工大计算机复试资料题库
+
+本项目独立创作并有权授权的题库编排、知识点标注、难度标注、补充解析、复核说明以及大学知识点目录采用 GNU Affero General Public License 第 3 版（AGPL-3.0-only）。
+许可全文见 https://github.com/guohuiyuan/go-quiz-banks/blob/main/LICENSE
+项目源文件见 https://github.com/guohuiyuan/go-quiz-banks
+
+第三方材料来自 KaoyanPlan《哈工复习资料 · 做题本》。集合论与图论题目据忘槐安专栏 https://www.bilibili.com/read/readlist/rl702088 ，数据库复习讲座据哈工大计算学部金牌讲师团林之彦。
+原题、讲义、插图、原答案与专栏内容的权利归相应权利人所有，未纳入上述 AGPL v3 授权。第三方材料的公开分发授权尚未核实，请在已有授权范围内使用。

@@ -163,7 +163,7 @@ class BankTest(unittest.TestCase):
     def test_local_catalog(self):
         from bank import find_topics, local_catalog, convert_tags
 
-        self.assertEqual(len(local_catalog()), 4422)
+        self.assertEqual(sum(not k.startswith("cnu_") for k in local_catalog()), 4422)
         self.assertIn(
             "cnm_008", [t["id"] for t in find_topics("绝对值", "数学", 7, "步骤")]
         )
@@ -185,6 +185,29 @@ class BankTest(unittest.TestCase):
         self.file.write_text(json.dumps(self.bank))
         with self.assertRaisesRegex(ValueError, "找不到"):
             convert_tags(self.file, self.root / "bad.json")
+
+    def test_university_tags(self):
+        from bank import find_topics, local_catalog, migrate_tags
+
+        catalog = local_catalog()
+        topics = [t for k, t in catalog.items() if k.startswith("cnu_")]
+        self.assertGreater(len(topics), 4000)
+        self.assertEqual(len({t["name"] for t in topics}), len(topics))
+        self.assertTrue(all(13 <= t["grade"] <= 16 for t in topics))
+        self.assertIn("cnu_dm002", [t["id"] for t in find_topics("幂集", "离散数学", 13, "步骤")])
+        q = self.bank["questions"][0]
+        q["tags"] = ["cnu_dm002"]
+        migrate_tags(self.bank, catalog)
+        self.assertEqual(q["tags"][0], dict(id="cnu_dm002", name="幂集的枚举", type="procedural"))
+        self.assertNotIn("cn-math-taxonomy", self.bank["source"])
+        q["tags"].append("cnm_004")
+        for _ in range(2):
+            migrate_tags(self.bank, catalog)
+        self.assertEqual(self.bank["source"].count("university.jsonl"), 1)
+        self.assertEqual(self.bank["source"].count("CC BY-NC 4.0"), 1)
+        q["tags"] = ["cnu_dm99999"]
+        with self.assertRaisesRegex(ValueError, "找不到"):
+            migrate_tags(self.bank, catalog)
 
     def test_identity(self):
         for key, value in [

@@ -11,6 +11,7 @@ FILES = [
     "LICENSE",
     "docs/FORMAT.md",
     "knowledge/topics.jsonl",
+    "knowledge/university.jsonl",
     "knowledge/types.toml",
     "knowledge/README.md",
     "schema/bank.schema.json",
@@ -24,7 +25,7 @@ README = """# 我的知晴题库
 
 在本目录运行 `python tools/bank.py check`。校验通过后将本目录内容提交到公开的 GitHub 或 Gitee 仓库。把仓库首页链接粘贴到知晴的「导入 → 链接导入」，即可一次导入所有题库。
 
-[内置知识点目录](knowledge/README.md) 可离线查编号，执行 `python tools/bank.py topics 绝对值` 即可。引用目录数据请保留 CC BY-NC 4.0 署名及许可。\n\n工具代码使用 [AGPL v3](LICENSE)，每本题库的许可由各自目录中的 LICENSE 说明。
+[内置知识点目录](knowledge/README.md) 可离线查编号，执行 `python tools/bank.py topics 绝对值` 或 `python tools/bank.py topics 幂集 --subject 离散数学`。中小学目录使用 CC BY-NC 4.0，大学目录与工具代码使用 [AGPL v3](LICENSE)。请分别保留来源和许可。每本题库的使用范围见各自目录中的 LICENSE。
 """
 
 

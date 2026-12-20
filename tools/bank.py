@@ -33,34 +33,43 @@ OPTIONAL = {
 KNOWLEDGE = ROOT / "knowledge"
 CONFIG = tomllib.loads((KNOWLEDGE / "types.toml").read_text("utf8"))
 TOPIC_TYPES = set(CONFIG["types"])
+SUBJECTS = CONFIG["subjects"] | CONFIG["university"]["subjects"]
 
 
 @lru_cache(maxsize=1)
 def local_catalog():
-    raw = (KNOWLEDGE / "topics.jsonl").read_bytes().replace(b"\r\n", b"\n")
-    source = CONFIG["source"]
+    school = read_catalog("topics.jsonl", CONFIG["source"], CONFIG["subjects"])
+    uni = CONFIG["university"]
+    university = read_catalog("university.jsonl", uni, uni["subjects"])
+    require(not school.keys() & university.keys(), "知识点目录间编号冲突")
+    require(all(key.startswith("cnu_") for key in university), "大学目录编号无效")
+    return school | university
+
+
+def read_catalog(filename, source, subjects):
+    raw = (KNOWLEDGE / filename).read_bytes().replace(b"\r\n", b"\n")
     require(
-        hashlib.sha256(raw).hexdigest() == source["sha256"], "本地知识点目录校验失败"
+        hashlib.sha256(raw).hexdigest() == source["sha256"], f"{filename} 校验失败"
     )
     items = [json.loads(row) for row in raw.splitlines()]
     index = {t["id"]: t for t in items}
     require(len(items) == len(index) == source["count"], "目录编号重复或数量错误")
     require({t["type"] for t in items} == TOPIC_TYPES, "知识点类型与目录不匹配")
     require(
-        {t["subject"] for t in items} == set(CONFIG["subjects"]), "学科与目录不匹配"
+        {t["subject"] for t in items} == set(subjects), "学科与目录不匹配"
     )
     return index
 
 
 def find_topics(query="", subject=None, grade=None, kind=None):
     for t in local_catalog().values():
-        if subject and subject not in (t["subject"], CONFIG["subjects"][t["subject"]]):
+        if subject and subject not in (t["subject"], SUBJECTS[t["subject"]]):
             continue
         if grade and grade != t["grade"]:
             continue
         if kind and kind not in (t["type"], CONFIG["types"][t["type"]]):
             continue
-        if query.casefold() in " ".join([t["id"], t["name"], t["chapter"]]).casefold():
+        if query.casefold() in " ".join([t["id"], t["name"], t["chapter"], t["domain"]]).casefold():
             yield t
 
 
@@ -498,6 +507,7 @@ def create(root, slug, title, source, license_text, category):
 def migrate_tags(bank, catalog=None):
     """Expand exact IDs and preserve attribution when using the bundled catalog."""
     uses_local = False
+    uses_university = False
     for q in bank["questions"]:
         tags = question_tags(q)
         if catalog is not None:
@@ -540,11 +550,21 @@ def migrate_tags(bank, catalog=None):
                     f"{key} 与目录不一致",
                 )
                 tags[i] = expected
-                uses_local |= catalog is local_catalog()
+                if catalog is local_catalog():
+                    if key.startswith("cnu_"):
+                        uses_university = True
+                    else:
+                        uses_local = True
         for key in ("topicId", "topicType", "topic"):
             q.pop(key, None)
         if tags:
             q["tags"] = tags
+    if uses_university and "knowledge/university.jsonl" not in bank.get("source", ""):
+        uni = CONFIG["university"]
+        bank["source"] = bank.get("source", "") + (
+            f" 大学知识点选自 go-quiz-banks/knowledge/university.jsonl"
+            f" v{uni['revision']} · {uni['license']}。"
+        )
     if uses_local and "cn-math-taxonomy" not in bank.get("source", ""):
         source = CONFIG["source"]
         bank["source"] = bank.get("source", "") + (
@@ -609,7 +629,7 @@ if __name__ == "__main__":
                 print(
                     t["id"],
                     t["name"],
-                    CONFIG["subjects"][t["subject"]],
+                    SUBJECTS[t["subject"]],
                     t["grade"],
                     t["type"],
                     CONFIG["types"][t["type"]],

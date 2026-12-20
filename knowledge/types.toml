@@ -27,3 +27,26 @@ morality = "道德与法治"
 politics = "思想政治"
 ai_literacy = "人工智能素养"
 coding = "编程"
+
+[university]
+revision = "1"
+license = "AGPL-3.0-only"
+sha256 = "ed74d7f28e6123a1d7ae51d570c420eb1bd659b5a3d1df3e26300c7a407fd9e0"
+count = 4418
+
+[university.subjects]
+u_dm = "离散数学"
+u_aa = "近世代数"
+u_db = "数据库系统"
+u_lr = "逻辑推理"
+u_al = "算法设计与分析"
+u_ca = "高等数学"
+u_la = "线性代数"
+u_ps = "概率论与数理统计"
+u_ds = "数据结构"
+u_os = "操作系统"
+u_co = "计算机组成原理"
+u_cn = "计算机网络"
+u_pl = "程序设计基础"
+u_cp = "编译原理"
+u_se = "软件工程"

@@ -127,6 +127,8 @@ python tools/bank.py tags original.json converted.json
 | `application` | 应用 |
 | `modeling` | 建模 |
 
+大学题可运行 `python tools/bank.py topics 幂集 --subject 离散数学 --type 步骤`。在源题写 `"tags": ["cnu_dm002"]`，通过 `tags` 或 `pack` 后得到 `"tags": [{"id":"cnu_dm002","name":"幂集的枚举","type":"procedural"}]`。应用可直接使用展开后的标签。大学知识点使用仓库自编的 [大学目录](../knowledge/university.jsonl)，可与中小学编号混用，工具会按实际引用补充来源。
+
 以下字段展示了按 [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy/tree/41969a0318c1b48a28129480e7aba90e280f0a74) 设置的数学知识点。使用该目录时应保留原始署名与许可。制作自己的题库时也可采用自有编号。
 
 ```json
