@@ -33,6 +33,18 @@ python tools/bank.py check
 
 本仓库的 Pages 会为符合规范的每本题库生成练习页与书架条目。首页继续直接打开行测。维护者可在本地运行 `python site/build.py ../go-quiz public`，输出目录须未创建。
 
-## 来源与许可
+## 自有整理成果与第三方内容
+
+知晴的工具代码，以及由本项目独立创作并有权授权的编排、标注和说明，采用 [GNU AGPL v3](LICENSE)（`AGPL-3.0-only`）。本约定适用于行测真题、初中语数英精选和黄冈全优卷初中版。题库名称列在此处仅说明许可范围。
+
+| 题库 | 保留原许可的内容 |
+| --- | --- |
+| 行测真题 | 原题、答案、解析与图片，以及 ERRRC 的整理、编排和配图本地化成果，详见[题库声明](xingce/LICENSE) |
+| 初中语数英精选 | 《首席中考真题分类卷》的题目、插图、配套答案和解析 |
+| 黄冈全优卷初中版 | 掌上100《初中全科目 黄冈全优卷》的题目、插图、配套答案和解析。知识点分类引用 [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy/tree/41969a0318c1b48a28129480e7aba90e280f0a74)，保留 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+
+原权利人给予本项目的发布许可不转授给下载者。使用混合题库时，请同时查阅包内的 `LICENSE`、来源和署名。
+
+## 行测来源与许可
 
 [ERRRC/xingcezhenti](https://github.com/ERRRC/xingcezhenti) 整理，转换与题库信息见[行测目录](xingce/)。题目与图片沿用 [ERRRC 原许可](xingce/LICENSE)，仅供个人非商业学习，未经另行授权禁止二次分发。工具代码采用 [AGPL v3](LICENSE)。
