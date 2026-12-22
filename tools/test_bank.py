@@ -8,6 +8,43 @@ from base64 import b64decode
 from zipfile import ZipFile
 
 
+class DirectoryTest(unittest.TestCase):
+    def test_published_sections(self):
+        import hashlib
+        from collections import Counter
+        from english import label_passages
+
+        root = Path(__file__).resolve().parents[1]
+        for folder in ("huanggang", "junior-picks", "xingce", "english-one", "english-two"):
+            with self.subTest(folder=folder):
+                path = root / folder
+                doc = (path / "README.md").read_text("utf8")
+                if folder.startswith("english-"):
+                    bank = json.loads(next(path.glob("*.json")).read_bytes())
+                    original = [q["section"] for q in bank["questions"]]
+                    label_passages(bank, folder.split("-")[1])
+                    self.assertEqual(original, [q["section"] for q in bank["questions"]])
+                    sizes = Counter(original)
+                    for q in bank["questions"]:
+                        self.assertEqual(sizes[q["section"]], 20 if q["unitType"] == "cloze" else 5)
+                else:
+                    archive = next(path.glob("*.zip"))
+                    self.assertIn(hashlib.sha256(archive.read_bytes()).hexdigest(), doc)
+                    with ZipFile(archive) as z:
+                        bank = json.loads(z.read("bank.json"))
+                sections = {}
+                for q in bank["questions"]:
+                    self.assertTrue(q["ocrSource"].strip())
+                    self.assertIn(" · ", q["section"])
+                    self.assertEqual(sections.setdefault(q["id"], q["section"]), q["section"])
+                counts = Counter(sections.values())
+                self.assertIn(f"共 {len(counts)} 个专题。", doc)
+                for label, count in counts.items():
+                    group, topic = label.split(" · ", 1)
+                    table = doc.split(f"<summary>{group} · ", 1)[1].split("</details>", 1)[0]
+                    self.assertIn(f"| {topic} | {count} |", table)
+
+
 class BankTest(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()

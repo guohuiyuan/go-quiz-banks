@@ -14,6 +14,25 @@ import tomllib
 from bank import ROOT, load, require
 
 
+def label_passages(bank, edition):
+    """Keep a complete cloze, reading passage or Part B exercise together."""
+    titles = {}
+    for line in (ROOT / "english/passages.tsv").read_text("utf8").splitlines():
+        book, year, *names = line.split("\t")
+        if book == edition:
+            require(year not in titles and len(names) == (5 if year == "2002" else 6)
+                    and all(names), f"篇目表有误 {book} {year}")
+            titles[year] = names
+    units = {"完型填空": "完形填空", **{f"阅读 Text {i}": f"阅读理解 {i}" for i in range(1, 5)},
+             "阅读 Part B": "Part B"}
+    for q in bank["questions"]:
+        year, unit = q["paper"][:4], q["unit"]
+        title = titles[year][list(units).index(unit)]
+        q["section"] = f"{year} · {units[unit]} · {title}"
+    require(len({q["section"] for q in bank["questions"]}) == sum(map(len, titles.values())),
+            "篇目表和题库不匹配")
+
+
 def prepare(quiz, files):
     root = ROOT / "english"
     catalog = tomllib.loads((root / "sources.toml").read_text("utf8"))
@@ -48,6 +67,7 @@ def prepare(quiz, files):
                         tag["name"] if isinstance(tag, dict) and set(tag) == {"name"} else tag
                         for tag in question["tags"]
                     ]
+            label_passages(bank, entry["folder"])
             path = folder / (bank["id"] + ".json")
             stage = temp / entry["folder"]
             stage.mkdir()
