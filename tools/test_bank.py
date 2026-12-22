@@ -43,6 +43,8 @@ class BankTest(unittest.TestCase):
             "options": [[], ["", "A"]],
             "id": ["constructor", "a/b"],
             "stem": ["[img:foo]", "  "],
+            "ocrSource": [[], "  ", "[img:x]", "a" * 513],
+            "unit": [1], "unitType": [[]], "points": [-1, 1001, True],
         }.items():
             for bad in values:
                 with (

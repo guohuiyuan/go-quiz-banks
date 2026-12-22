@@ -27,6 +27,10 @@ OPTIONAL = {
     "material",
     "topic",
     "paper",
+    "ocrSource",
+    "points",
+    "unit",
+    "unitType",
     "topicId",
     "topicType",
 }
@@ -216,8 +220,14 @@ def validate(bank, exam=False, *, illustrated=False):
             fields(q, QUESTION, OPTIONAL)
             for k in QUESTION - {"options", "rating"}:
                 require(nonblank(q[k]), f"{k} 应为非空字符串")
-            for k in OPTIONAL - {"options", "tags", "blanks"}:
+            for k in OPTIONAL - {"options", "tags", "blanks", "points"}:
                 require(isinstance(q.get(k, ""), str), f"{k} 应为字符串")
+            if "ocrSource" in q:
+                value = q["ocrSource"]
+                require(nonblank(value) and len(value) <= 512, "ocrSource 须为 1–512 字的资料名")
+            if "points" in q:
+                value = q["points"]
+                require(type(value) in (int, float) and 0 < value <= 1000, "题目分值无效")
             validate_tags(q, topics)
             key = q["id"]
             require(KEY.fullmatch(key) and key != "constructor", "题号格式错误")
@@ -250,7 +260,7 @@ def validate(bank, exam=False, *, illustrated=False):
                         "配图路径错误",
                     )
                     images.add(name)
-            for key in ("id", "paper", "section", "topic", "answer"):
+            for key in ("id", "paper", "ocrSource", "section", "topic", "answer"):
                 require("[img:" not in q.get(key, ""), "此字段不能使用配图")
         except ValueError as exc:
             raise ValueError(f"第 {i} 题 · {exc}") from exc

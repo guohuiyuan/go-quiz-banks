@@ -1,0 +1,19 @@
+repository = "wssfk12138/android-english-multiple-choice-practice-machine"
+
+[[books]]
+folder = "one"
+title = "考研英语一"
+years = "2002、2010–2026"
+file = "internal-question-bank.esq"
+sha256 = "c799fbb243a9b3884595265e367ba344a0e10549aa04daca44dd00e4d9a995fe"
+count = 805
+papers = 18
+
+[[books]]
+folder = "two"
+title = "考研英语二"
+years = "2010–2025"
+file = "internal-question-bank-english-two.esq"
+sha256 = "34ab4e9d8cfb221eecb5270513e80a27f4e1162a8ff76a32dff1dae2eccc2572"
+count = 720
+papers = 16

@@ -43,7 +43,10 @@ small{color:var(--rust);font-weight:700}
 h2{font-size:26px;line-height:1.35;margin:4px 0}
 h2 a{color:var(--ink)}
 strong{font-size:15px;text-wrap:balance}
-.intro p{margin-top:9px;color:var(--muted);font-size:15px}
+.intro>div:last-child{min-width:0}
+.intro p{margin-top:9px;color:var(--muted);font-size:15px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+article:has(details[open]) .intro p{display:block}
+details p:first-of-type{max-height:12em;overflow:auto;overscroll-behavior:contain}
 .distribution{padding:22px 0 17px}
 .label{font-weight:700}
 .label span{font-size:14px;color:var(--muted)}

@@ -68,6 +68,24 @@
           "section": {
             "$ref": "#/$defs/text"
           },
+          "ocrSource": {
+            "description": "题目对应的原始资料名或相对标识，非 OCR 题可填写原试卷或题包内的文件名。",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512,
+            "pattern": "\\S"
+          },
+          "points": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 1000
+          },
+          "unit": {
+            "type": "string"
+          },
+          "unitType": {
+            "type": "string"
+          },
           "paper": {
             "type": "string"
           },

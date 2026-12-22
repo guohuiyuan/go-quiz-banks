@@ -31,7 +31,7 @@ def card(item, root):
         f"<span>{k} <b>{n:,}</b></span>"
         for k, n in zip(("≤1700", "1701–2000", ">2000"), parts)
     )
-    unit = "套试卷" if item["id"] == EXAM else "个来源分组"
+    unit = "套试卷" if item["id"] == EXAM or item["category"] == "考研英语" else "个来源分组"
     paper = f" · {item['papers']} {unit}" if item["papers"] else ""
     count = f" · {item['count']:,} 题次" if unique != item["count"] else ""
     sections = escape(" / ".join(item["sections"]))

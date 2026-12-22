@@ -23,6 +23,15 @@
 
 [哈工大计算机复试资料题库](hit-cs-retest/) 含 8 册、1,127 个题号。[在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/hit-cs-retest/) · [下载 ZIP](hit-cs-retest/hit-cs-retest.zip) · [数据库争议题复核](hit-cs-retest/争议题复核.md)。大学知识点目录与自编内容采用 AGPL v3，原题和插图的使用范围见[题库许可](hit-cs-retest/LICENSE)。
 
+## 考研英语
+
+| 题库 | 年份 | 套数 | 题数 | 在线练习 |
+| --- | --- | ---: | ---: | --- |
+| [考研英语一真题](english-one/) | 2002、2010–2026 | 18 | 805 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/esq-0e3c23eb01a6d00cde898de1/) |
+| [考研英语二真题](english-two/) | 2010–2025 | 16 | 720 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/esq-a6de3009b6fe1283f0825854/) |
+
+收录完形填空、阅读理解和 Part B 客观题。来源为 [wssfk12138 的英语刷题机](https://github.com/wssfk12138/android-english-multiple-choice-practice-machine)，保留原题包许可及署名。[来源与转换说明](english/)。
+
 ## 多标签和题型
 
 默认使用仓库内的[知晴知识点目录](knowledge/README.md)。中小学目录含 13 门学科、4,422 个知识点，大学目录含 15 门数学与计算机课程、4,418 个知识点。运行 `python tools/bank.py topics 绝对值` 或 `python tools/bank.py topics 幂集 --subject 离散数学` 即可查编号。题目的 `tags` 数组可以保存多个知识点。使用目录编号和分类可按概念、步骤、推理、应用、建模组卷。除单选、多选、判断外，支持多空填空和对照答案自评的解答、计算、证明等题型。详见[字段和转换命令](docs/FORMAT.md#知识点类型)。
@@ -59,6 +68,7 @@ python tools/bank.py check
 | 题库 | 保留原许可的内容 |
 | --- | --- |
 | 哈工大计算机复试资料题库 | 《哈工复习资料 · 做题本》收录的原题、讲义、插图、原答案及专栏内容，详见[来源与许可](hit-cs-retest/LICENSE) |
+| 考研英语一、二 | 原题、答案和上游智能标注保留原许可。见[英语一](english-one/LICENSE)、[英语二](english-two/LICENSE) |
 | 行测真题 | 原题、答案、解析与图片，以及 ERRRC 的整理、编排和配图本地化成果，详见[题库声明](xingce/LICENSE) |
 | 初中语数英精选 | 《首席中考真题分类卷》的题目、插图、配套答案和解析 |
 | 黄冈全优卷初中版 | 掌上100《初中全科目 黄冈全优卷》的题目、插图、配套答案和解析。知识点分类引用 [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy/tree/41969a0318c1b48a28129480e7aba90e280f0a74)，保留 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
