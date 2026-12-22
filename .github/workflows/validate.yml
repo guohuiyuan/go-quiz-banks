@@ -13,4 +13,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/test_bank.py
+      - run: python tools/test_publish_quark.py
       - run: python tools/bank.py check

@@ -4,6 +4,35 @@
 
 在书架中按学科、题库名或章节搜索，查看去重题数、试卷与难度分布。在线练习进度按题库保存在当前浏览器。
 
+## 夸克网盘题库
+
+使用知晴 v1.1.0 或更高版本，在本机客户端打开「导入 → 链接导入 → 夸克网盘」。选题库或粘贴分享文本，用夸克 App 扫码确认，也可以在自己的设备上粘贴夸克网盘 Cookie。点击「转存下载并导入」。下表链接自带提取码。
+
+| 题库 | 去重题数 | 分享链接 | 提取码 |
+| --- | ---: | --- | --- |
+| 行测真题 | 3,370 | [夸克下载](https://pan.quark.cn/s/62efd9b61945?pwd=0nnL) | `0nnL` | <!-- bank:errrc-xingce -->
+| 黄冈全优卷初中版 | 2,092 | [夸克下载](https://pan.quark.cn/s/2eaceb4cf5fd?pwd=UdAM) | `UdAM` | <!-- bank:course-huanggang -->
+| 初中语数英精选 | 1,947 | [夸克下载](https://pan.quark.cn/s/566d2bc10e0c?pwd=i48H) | `i48H` | <!-- bank:junior-picks -->
+| 哈工大计算机复试资料题库 | 1,127 | [夸克下载](https://pan.quark.cn/s/1f054e114d88?pwd=8sW0) | `8sW0` | <!-- bank:hit-cs-retest -->
+| 考研英语一真题 | 805 | [夸克下载](https://pan.quark.cn/s/a228aa6e4cbe?pwd=dK1x) | `dK1x` | <!-- bank:esq-0e3c23eb01a6d00cde898de1 -->
+| 考研英语二真题 | 720 | [夸克下载](https://pan.quark.cn/s/60fafe2b81d7?pwd=3jhW) | `3jhW` | <!-- bank:esq-a6de3009b6fe1283f0825854 -->
+<!-- quark-banks:end -->
+
+支持单个 ZIP、JSON 或 ESQ 文件，最大 64 MiB。转存目录为夸克网盘 `/知晴题库/分享ID`，本人分享直接下载。退出登录不会删除网盘文件。登录信息仅在本机进程内存中保留 30 分钟，可提前退出。下载和使用请遵守各题库原始许可。
+
+### 后续题库如何发布
+
+新题库文件保存在本机和夸克网盘，GitHub 只更新两份 README 的链接和提取码。已有题库继续保留，旧下载地址和在线练习仍然可用。上表按题库 ID 更新，切换版本时使用新的批次名。
+
+在仓库外的独立目录放置题库 ZIP 或 JSON、`README.md` 和与题库一致的 `LICENSE`。使用 Python 3.11+，先按 [gh2pan](https://github.com/guohuiyuan/gh2pan) 的说明配置登录，并运行 `doctor`。第一条命令仅检查题库和计划，确认有权分享后再运行第二条。软件与题库仓库按同级目录放置。
+
+```powershell
+python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.zip
+python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.zip --publish --readme README.md --readme ../go-quiz/README.md
+```
+
+只处理命令中明确列出的文件。默认在用户目录 `Documents/知晴题库归档/批次名` 留存题库、同目录许可与说明，以及带 SHA-256 的 `links.json`。检查两份 README 的改动后再提交。不要提交登录信息、归档目录或新增大文件。
+
 ## 行测真题
 
 [直接练习](https://guohuiyuan.github.io/go-quiz-banks/practice/errrc-xingce/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
