@@ -55,7 +55,7 @@ python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.z
 
 ## 大学题库
 
-[哈工大计算机复试资料题库](hit-cs-retest/) 含 8 册、1,127 个题号。[在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/hit-cs-retest/) · [下载 ZIP](hit-cs-retest/hit-cs-retest.zip) · [数据库争议题复核](hit-cs-retest/争议题复核.md)。大学知识点目录与自编内容采用 AGPL v3，原题和插图的使用范围见[题库许可](hit-cs-retest/LICENSE)。
+[哈工大计算机复试资料题库](hit-cs-retest/) 含 9 册、1,161 个题号（夸克存档为 1,127 题）。[在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/hit-cs-retest/) · [下载 ZIP](hit-cs-retest/hit-cs-retest.zip) · [数据库争议题复核](hit-cs-retest/争议题复核.md)。大学知识点目录与自编内容采用 AGPL v3，原题和插图的使用范围见[题库许可](hit-cs-retest/LICENSE)。
 
 ## 考研英语
 
@@ -68,7 +68,7 @@ python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.z
 
 ## 多标签和题型
 
-默认使用仓库内的[知晴知识点目录](knowledge/README.md)。中小学目录含 13 门学科、4,422 个知识点，大学目录含 15 门数学与计算机课程、4,418 个知识点。运行 `python tools/bank.py topics 绝对值` 或 `python tools/bank.py topics 幂集 --subject 离散数学` 即可查编号。题目的 `tags` 数组可以保存多个知识点。使用目录编号和分类可按概念、步骤、推理、应用、建模组卷。除单选、多选、判断外，支持多空填空和对照答案自评的解答、计算、证明等题型。详见[字段和转换命令](docs/FORMAT.md#知识点类型)。
+默认使用仓库内的[知晴知识点目录](knowledge/README.md)。中小学目录含 13 门学科、4,422 个知识点，大学目录含 15 门数学与计算机课程、4,435 个知识点。运行 `python tools/bank.py topics 绝对值` 或 `python tools/bank.py topics 幂集 --subject 离散数学` 即可查编号。题目的 `tags` 数组可以保存多个知识点。使用目录编号和分类可按概念、步骤、推理、应用、建模组卷。除单选、多选、判断外，支持多空填空和对照答案自评的解答、计算、证明等题型。详见[字段和转换命令](docs/FORMAT.md#知识点类型)。
 
 ## 导入知晴
 

@@ -29,10 +29,10 @@ ai_literacy = "人工智能素养"
 coding = "编程"
 
 [university]
-revision = "1"
+revision = "1.1"
 license = "AGPL-3.0-only"
-sha256 = "ed74d7f28e6123a1d7ae51d570c420eb1bd659b5a3d1df3e26300c7a407fd9e0"
-count = 4418
+sha256 = "cd18351023ef8aea643cbcba258f185484a51a3653f63539a5e43a8b7714f14e"
+count = 4435
 
 [university.subjects]
 u_dm = "离散数学"
