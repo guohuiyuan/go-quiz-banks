@@ -192,7 +192,7 @@ def validate_response(q):
 
 
 def validate(bank, exam=False, *, illustrated=False):
-    fields(bank, FIELDS)
+    fields(bank, FIELDS, {"paperIndex"} if exam else ())
     for key in FIELDS - {"questions"}:
         require(nonblank(bank[key]), f"{key} 不能为空")
     require(ID.fullmatch(bank["id"]), "题库 id 格式错误")
@@ -264,7 +264,38 @@ def validate(bank, exam=False, *, illustrated=False):
                 require("[img:" not in q.get(key, ""), "此字段不能使用配图")
         except ValueError as exc:
             raise ValueError(f"第 {i} 题 · {exc}") from exc
+    if "paperIndex" in bank:
+        check_paper_index(bank, images)
     return ratings, images
+
+
+def check_paper_index(bank, images):
+    parts = bank["paperIndex"]
+    require(isinstance(parts, list) and parts, "原卷目录不能为空")
+    questions = {q["id"]: q for q in bank["questions"]}
+    require(len(questions) == len(bank["questions"]), "原卷目录要求题号唯一")
+    seen, primary = set(), set()
+    for part in parts:
+        fields(part, {"paper", "ocrSource", "ids"}, {"materials"})
+        paper, source, ids = part["paper"], part["ocrSource"], part["ids"]
+        require(nonblank(paper) and nonblank(source) and len(source) <= 512
+                and "[img:" not in source, "原卷出处无效")
+        require(isinstance(ids, list) and ids, "原卷题号无效")
+        for key in ids:
+            require(nonblank(key) and key in questions and (paper, key) not in seen,
+                    "原卷引用了未知或重复的题号")
+            seen.add((paper, key))
+            q = questions[key]
+            if q.get("paper") == paper and q.get("ocrSource") == source:
+                primary.add(key)
+        materials = part.get("materials", {})
+        require(isinstance(materials, dict) and materials.keys() <= set(ids), "原卷材料题号无效")
+        for value in materials.values():
+            require(isinstance(value, str), "原卷材料无效")
+            names = re.findall(r"\[img:([^\]]+)\]", value)
+            require(len(names) == value.count("[img:") and set(names) <= images,
+                    "原卷材料配图无效")
+    require(primary == questions.keys() and len(seen) <= 100000, "原卷目录不完整或过大")
 
 
 def check_picture(name, raw):
@@ -412,7 +443,7 @@ def load(path):
         summary=meta.get("summary", ""),
         count=len(qs),
         unique=len(scores),
-        papers=len({q["paper"] for q in qs if q.get("paper")}),
+        papers=len({q["paper"] for q in bank.get("paperIndex", qs) if q.get("paper")}),
         sections=list(dict.fromkeys(q["section"] for q in qs)),
         low=min(scores),
         high=max(scores),

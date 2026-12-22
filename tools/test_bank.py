@@ -9,6 +9,22 @@ from zipfile import ZipFile
 
 
 class DirectoryTest(unittest.TestCase):
+    def test_xingce_paper_index(self):
+        root = Path(__file__).resolve().parents[1]
+        with ZipFile(root / "xingce/errrc-xingce.zip") as archive:
+            bank = json.loads(archive.read("bank.json"))
+        questions, parts = bank["questions"], bank["paperIndex"]
+        self.assertEqual(len(questions), 3370)
+        self.assertEqual(len({q["id"] for q in questions}), len(questions))
+        self.assertEqual(len({part["paper"] for part in parts}), 72)
+        self.assertEqual(len({part["ocrSource"] for part in parts}), 431)
+        self.assertEqual(sum(len(part["ids"]) for part in parts), 8418)
+        self.assertEqual(sum(len(part.get("materials", {})) for part in parts), 206)
+        validate(bank, exam=True)
+        parts[0]["ids"].append(parts[0]["ids"][0])
+        with self.assertRaisesRegex(ValueError, "重复"):
+            validate(bank, exam=True)
+
     def test_published_sections(self):
         import hashlib
         from collections import Counter

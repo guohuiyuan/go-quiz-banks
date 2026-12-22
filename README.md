@@ -8,7 +8,7 @@
 
 [直接练习](https://guohuiyuan.github.io/go-quiz-banks/practice/errrc-xingce/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
 
-2025–2026 年共 72 套试卷、8,418 题次，按题号去重 3,370 题。包含 4,595 张配图及公式图，保留材料、选项、答案与解析。估计难度分为 800–3200。
+2025–2026 年共 72 套试卷，3,370 道题。每个题号只保留一份，支持按原卷和资料出处练习。包含 4,595 张配图及公式图，保留材料、选项、答案与解析。估计难度分为 800–3200。
 
 ## 初中题库
 

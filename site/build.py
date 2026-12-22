@@ -116,7 +116,7 @@ def player(exe, temp, item, out):
     text = text.replace(
         anchor,
         anchor
-        + f'<a href="{catalog}" style="font-weight:700;color:white;background:#20523f;border-radius:12px;text-decoration:none;white-space:nowrap;padding:8px 12px;font-size:15px">全部题库</a>',
+        + f'<a href="{catalog}" style="font-weight:700;color:white;background:var(--action);border-radius:12px;text-decoration:none;white-space:nowrap;padding:8px 12px;font-size:15px">全部题库</a>',
         1,
     )
     text = text.replace(
