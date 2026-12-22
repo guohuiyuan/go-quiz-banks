@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: guohuiyuan/go-quiz
-          ref: a174098fdc25a72a75ef6a0af612dc40e5d69cf5
+          ref: 33dfafe71a3fc342f8f44e86ed48f449e4191590
           path: .player
           persist-credentials: false
       - uses: actions/setup-go@v6
