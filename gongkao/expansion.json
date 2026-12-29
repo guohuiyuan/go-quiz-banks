@@ -432,6 +432,129 @@
       ]
     },
     {
+      "id": "kb-zhirec",
+      "title": "事业单位职测 · 陕西分类及地方招聘补卷 · 2015–2026",
+      "papers": 14,
+      "questions": 745,
+      "unique": 745,
+      "images": 70,
+      "sha256": "6022f28f24f7615237d07ab8ac16b192b84d4c6f9f2d4483f674a0d138f899b9",
+      "sources": [
+        {
+          "name": "陕西A26卷",
+          "url": "https://www.woaizhenti.com/paper/1781431536574"
+        },
+        {
+          "name": "陕西A26答",
+          "url": "https://www.woaizhenti.com/answer/1781431536574"
+        },
+        {
+          "name": "陕西E26卷",
+          "url": "https://www.woaizhenti.com/paper/1781431537381"
+        },
+        {
+          "name": "陕西E26答",
+          "url": "https://www.woaizhenti.com/answer/1781431537381"
+        },
+        {
+          "name": "陕西D26卷",
+          "url": "https://www.woaizhenti.com/paper/1781431537482"
+        },
+        {
+          "name": "陕西D26答",
+          "url": "https://www.woaizhenti.com/answer/1781431537482"
+        },
+        {
+          "name": "淮安25卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750203"
+        },
+        {
+          "name": "淮安25答",
+          "url": "https://www.woaizhenti.com/answer/1772852750203"
+        },
+        {
+          "name": "陕西D25卷",
+          "url": "https://www.woaizhenti.com/paper/1772852751318"
+        },
+        {
+          "name": "陕西D25答",
+          "url": "https://www.woaizhenti.com/answer/1772852751318"
+        },
+        {
+          "name": "陕西A25卷",
+          "url": "https://www.woaizhenti.com/paper/1772852751419"
+        },
+        {
+          "name": "陕西A25答",
+          "url": "https://www.woaizhenti.com/answer/1772852751419"
+        },
+        {
+          "name": "成都25卷",
+          "url": "https://www.woaizhenti.com/paper/1781431536373"
+        },
+        {
+          "name": "成都25答",
+          "url": "https://www.woaizhenti.com/answer/1781431536373"
+        },
+        {
+          "name": "南沙20卷",
+          "url": "https://www.woaizhenti.com/paper/1727924076148"
+        },
+        {
+          "name": "南沙20答",
+          "url": "https://www.woaizhenti.com/answer/1727924076148"
+        },
+        {
+          "name": "和田19卷",
+          "url": "https://www.woaizhenti.com/paper/1772852746768"
+        },
+        {
+          "name": "和田19答",
+          "url": "https://www.woaizhenti.com/answer/1772852746768"
+        },
+        {
+          "name": "郴州17卷",
+          "url": "https://www.woaizhenti.com/paper/1509519448500"
+        },
+        {
+          "name": "郴州17答",
+          "url": "https://www.woaizhenti.com/answer/1509519448500"
+        },
+        {
+          "name": "孝感16卷",
+          "url": "https://www.woaizhenti.com/paper/1510144122811"
+        },
+        {
+          "name": "孝感16答",
+          "url": "https://www.woaizhenti.com/answer/1510144122811"
+        },
+        {
+          "name": "库尔勒16卷",
+          "url": "https://www.woaizhenti.com/paper/1510148634748"
+        },
+        {
+          "name": "库尔勒16答",
+          "url": "https://www.woaizhenti.com/answer/1510148634748"
+        },
+        {
+          "name": "塔城16卷",
+          "url": "https://www.woaizhenti.com/paper/1510148651700"
+        },
+        {
+          "name": "塔城16答",
+          "url": "https://www.woaizhenti.com/answer/1510148651700"
+        },
+        {
+          "name": "广东卫生15卷",
+          "url": "https://www.woaizhenti.com/paper/1510142441646"
+        },
+        {
+          "name": "广东卫生15答",
+          "url": "https://www.woaizhenti.com/answer/1510142441646"
+        }
+      ]
+    },
+    {
       "id": "kb-gj-1",
       "title": "公共基础知识 · 2001–2014 (1)",
       "papers": 143,
