@@ -1024,6 +1024,29 @@
       ]
     },
     {
+      "id": "kb-bt22",
+      "title": "省考行测 · 新疆兵团补卷 · 2022",
+      "papers": 1,
+      "questions": 102,
+      "unique": 102,
+      "images": 219,
+      "sha256": "9da846904a389ffbddb0c6508b0330beba560106cf6801bc973a52daeeeb62e2",
+      "sources": [
+        {
+          "name": "兵团试卷",
+          "url": "https://steven-web.obs.cn-north-1.myhuaweicloud.com/%E7%9C%81%E8%80%83/2022%E5%B9%B4%E6%96%B0%E7%96%86%E5%85%AC%E5%8A%A1%E5%91%98%E5%BD%95%E7%94%A8%E8%80%83%E8%AF%95%E3%80%8A%E8%A1%8C%E6%B5%8B%E3%80%8B%E8%AF%95%E9%A2%98%EF%BC%88%E5%85%B5%E5%9B%A2%EF%BC%89%EF%BC%88%E7%BD%91%E5%8F%8B%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89.pdf"
+        },
+        {
+          "name": "配套解析",
+          "url": "https://pan.quark.cn/s/ea15b8900851"
+        },
+        {
+          "name": "题量对照",
+          "url": "https://gk.zzxytech.com/zhenti/paper/cmpnojamp0000x6yn29of34k7"
+        }
+      ]
+    },
+    {
       "id": "kb-sq",
       "title": "社区工作者 · 综合应用 · 2018–2023",
       "papers": 19,
