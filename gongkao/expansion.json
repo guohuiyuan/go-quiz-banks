@@ -120,12 +120,12 @@
     },
     {
       "id": "kb-zy-e",
-      "title": "事业单位综应 E类 · 2022–2025",
-      "papers": 6,
-      "questions": 210,
-      "unique": 210,
-      "images": 0,
-      "sha256": "6ce6e1de7b94b6714cf663b423496389f42236b468bbcfef0afb8ac4dfd804f8",
+      "title": "事业单位综应 E类 · 2015–2025",
+      "papers": 18,
+      "questions": 982,
+      "unique": 982,
+      "images": 132,
+      "sha256": "36ccc485844c039db7a1bea97fd1fbb113e0d743354e570a307a8f663aa0a0b2",
       "sources": [
         {
           "name": "配套原件",
@@ -720,14 +720,18 @@
       "id": "kb-sladd",
       "title": "省考申论 · 江苏补卷 · 2026",
       "papers": 2,
-      "questions": 7,
-      "unique": 7,
+      "questions": 8,
+      "unique": 8,
       "images": 0,
-      "sha256": "529196e4e2a01bd7a62ada36ef705263fbfa0ba30dfdac51c983e1847f7af2cc",
+      "sha256": "5f112bbe314a5c018387c19eda1cce409e621b28e70c4a3ba2cbed7f4f63a74e",
       "sources": [
         {
           "name": "江苏原卷",
           "url": "https://pan.quark.cn/s/8aee114bcba7"
+        },
+        {
+          "name": "C 卷答题思路",
+          "url": "https://www.yeyulingfeng.com/wendang/91722866.html"
         },
         {
           "name": "A 卷参考作答",
@@ -739,10 +743,10 @@
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
-      "questions": 94,
-      "unique": 94,
+      "questions": 129,
+      "unique": 129,
       "images": 0,
-      "sha256": "d87d87363879cdc3f302a9630ff80b845693561559afa9e2b8eb2b9a5ff06a09",
+      "sha256": "b031968a7178861ddc30c5ab443c3fba993f127809ac7217f8cd251301a63eba",
       "sources": [
         {
           "name": "北京",
@@ -753,6 +757,10 @@
           "url": "https://pan.quark.cn/s/8aee114bcba7"
         },
         {
+          "name": "数字推理讲解",
+          "url": "https://sjds.net/594098.html"
+        },
+        {
           "name": "山东",
           "url": "https://pan.quark.cn/s/0ac988ac24c2"
         }
@@ -761,15 +769,19 @@
     {
       "id": "kb-nx",
       "title": "省考行测 · 宁夏补卷 · 2021–2022",
-      "papers": 2,
-      "questions": 121,
-      "unique": 121,
-      "images": 291,
-      "sha256": "aa1150be0a680c4a133cef387458cf9cffb0bd6a140f5e06df536cee387e8127",
+      "papers": 3,
+      "questions": 123,
+      "unique": 123,
+      "images": 293,
+      "sha256": "263b0755b924f20295b0df3be0cdae383f24aa9a1abcf60543710891e3bfea0e",
       "sources": [
         {
           "name": "宁夏原卷",
           "url": "https://pan.quark.cn/s/8bd5ccca6b5c"
+        },
+        {
+          "name": "零壹教育版",
+          "url": "https://32706041.s21i.faiusr.com/61/ABUIABA9GAAgmojmtQYo_tTb8gY.pdf"
         }
       ]
     },
