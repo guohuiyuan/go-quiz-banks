@@ -2535,6 +2535,21 @@
       ]
     },
     {
+      "id": "kb-nxsl",
+      "title": "省考申论 · 宁夏 A、B、C 卷选录 · 2026",
+      "papers": 3,
+      "questions": 6,
+      "unique": 6,
+      "images": 0,
+      "sha256": "30ca7b9fafcea871b5774a6e7f3d29dbd0f72275eb61b8c86f524baf8b95a94e",
+      "sources": [
+        {
+          "name": "宁夏申论 A/B/C 还原卷",
+          "url": "https://pan.quark.cn/s/8bd5ccca6b5c"
+        }
+      ]
+    },
+    {
       "id": "kb-bt16",
       "title": "省考申论 · 新疆兵团联考 · 2016",
       "papers": 1,
