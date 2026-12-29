@@ -2807,6 +2807,25 @@
       ]
     },
     {
+      "id": "kb-gdold",
+      "title": "省考行测 · 广东早年卷 · 2004–2007",
+      "papers": 6,
+      "questions": 599,
+      "unique": 599,
+      "images": 1229,
+      "sha256": "73b7f4c23f755827b9778fa00191eac1a28a8c04b8b98ac17d6b3ffe0baabe2b",
+      "sources": [
+        {
+          "name": "广东行测题本和解析",
+          "url": "https://pan.quark.cn/s/6d1050b506e6"
+        },
+        {
+          "name": "检索对照",
+          "url": "https://github.com/36hxqw/gongkao-zhenti-knowledge"
+        }
+      ]
+    },
+    {
       "id": "kb-btmg",
       "title": "省考行测 · 新疆兵团与内蒙古联考同题 · 2023–2024",
       "papers": 2,
