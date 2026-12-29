@@ -552,6 +552,313 @@
       ]
     },
     {
+      "id": "kb-gjnew",
+      "title": "公共基础知识 · 地方招考补卷 · 2020–2026",
+      "papers": 37,
+      "questions": 2117,
+      "unique": 2117,
+      "images": 49,
+      "sha256": "af40b19f17935d229e45a6be8989a22481d1ba23c15bd62a8625b44f14ddeb40",
+      "sources": [
+        {
+          "name": "河南26.5.30卷",
+          "url": "https://www.woaizhenti.com/paper/1781431538893"
+        },
+        {
+          "name": "河南26.5.30答",
+          "url": "https://www.woaizhenti.com/answer/1781431538893"
+        },
+        {
+          "name": "四川26.4.26卷",
+          "url": "https://www.woaizhenti.com/paper/1781431538692"
+        },
+        {
+          "name": "四川26.4.26答",
+          "url": "https://www.woaizhenti.com/answer/1781431538692"
+        },
+        {
+          "name": "天津26.3.29卷",
+          "url": "https://www.woaizhenti.com/paper/1781431538187"
+        },
+        {
+          "name": "天津26.3.29答",
+          "url": "https://www.woaizhenti.com/answer/1781431538187"
+        },
+        {
+          "name": "天津26.3.22卷",
+          "url": "https://www.woaizhenti.com/paper/1781431537180"
+        },
+        {
+          "name": "天津26.3.22答",
+          "url": "https://www.woaizhenti.com/answer/1781431537180"
+        },
+        {
+          "name": "天津26.1.24卷",
+          "url": "https://www.woaizhenti.com/paper/1781431536877"
+        },
+        {
+          "name": "天津26.1.24答",
+          "url": "https://www.woaizhenti.com/answer/1781431536877"
+        },
+        {
+          "name": "广东25河源卷",
+          "url": "https://www.woaizhenti.com/paper/1772852752531"
+        },
+        {
+          "name": "广东25河源答",
+          "url": "https://www.woaizhenti.com/answer/1772852752531"
+        },
+        {
+          "name": "四川25.11.16卷",
+          "url": "https://www.woaizhenti.com/paper/1772852752430"
+        },
+        {
+          "name": "四川25.11.16答",
+          "url": "https://www.woaizhenti.com/answer/1772852752430"
+        },
+        {
+          "name": "河南25.10.12卷",
+          "url": "https://www.woaizhenti.com/paper/1772852751721"
+        },
+        {
+          "name": "河南25.10.12答",
+          "url": "https://www.woaizhenti.com/answer/1772852751721"
+        },
+        {
+          "name": "四川25.4.20卷",
+          "url": "https://www.woaizhenti.com/paper/1746428264353"
+        },
+        {
+          "name": "四川25.4.20答",
+          "url": "https://www.woaizhenti.com/answer/1746428264353"
+        },
+        {
+          "name": "河南25.5.18卷",
+          "url": "https://www.woaizhenti.com/paper/1748833073323"
+        },
+        {
+          "name": "河南25.5.18答",
+          "url": "https://www.woaizhenti.com/answer/1748833073323"
+        },
+        {
+          "name": "四川25.5.24卷",
+          "url": "https://www.woaizhenti.com/paper/1748833073626"
+        },
+        {
+          "name": "四川25.5.24答",
+          "url": "https://www.woaizhenti.com/answer/1748833073626"
+        },
+        {
+          "name": "吉林25卷",
+          "url": "https://www.woaizhenti.com/paper/1754208819764"
+        },
+        {
+          "name": "吉林25答",
+          "url": "https://www.woaizhenti.com/answer/1754208819764"
+        },
+        {
+          "name": "河南25洛阳卷",
+          "url": "https://www.woaizhenti.com/paper/1754208820270"
+        },
+        {
+          "name": "河南25洛阳答",
+          "url": "https://www.woaizhenti.com/answer/1754208820270"
+        },
+        {
+          "name": "湖南25.1.4卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748082"
+        },
+        {
+          "name": "湖南25.1.4答",
+          "url": "https://www.woaizhenti.com/answer/1772852748082"
+        },
+        {
+          "name": "天津25.1.4卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748183"
+        },
+        {
+          "name": "天津25.1.4答",
+          "url": "https://www.woaizhenti.com/answer/1772852748183"
+        },
+        {
+          "name": "湖南25.1.5卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748386"
+        },
+        {
+          "name": "湖南25.1.5答",
+          "url": "https://www.woaizhenti.com/answer/1772852748386"
+        },
+        {
+          "name": "河北25.1.5卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748487"
+        },
+        {
+          "name": "河北25.1.5答",
+          "url": "https://www.woaizhenti.com/answer/1772852748487"
+        },
+        {
+          "name": "天津25.1.12卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748588"
+        },
+        {
+          "name": "天津25.1.12答",
+          "url": "https://www.woaizhenti.com/answer/1772852748588"
+        },
+        {
+          "name": "天津25.2.23卷",
+          "url": "https://www.woaizhenti.com/paper/1772852749092"
+        },
+        {
+          "name": "天津25.2.23答",
+          "url": "https://www.woaizhenti.com/answer/1772852749092"
+        },
+        {
+          "name": "河南25.4.8卷",
+          "url": "https://www.woaizhenti.com/paper/1772852749496"
+        },
+        {
+          "name": "河南25.4.8答",
+          "url": "https://www.woaizhenti.com/answer/1772852749496"
+        },
+        {
+          "name": "河南25.4.12尉氏下午卷",
+          "url": "https://www.woaizhenti.com/paper/1772852749597"
+        },
+        {
+          "name": "河南25.4.12尉氏下午答",
+          "url": "https://www.woaizhenti.com/answer/1772852749597"
+        },
+        {
+          "name": "河南25.4.12淇县卷",
+          "url": "https://www.woaizhenti.com/paper/1772852749698"
+        },
+        {
+          "name": "河南25.4.12淇县答",
+          "url": "https://www.woaizhenti.com/answer/1772852749698"
+        },
+        {
+          "name": "河南25.4.12尉氏上午卷",
+          "url": "https://www.woaizhenti.com/paper/1772852749799"
+        },
+        {
+          "name": "河南25.4.12尉氏上午答",
+          "url": "https://www.woaizhenti.com/answer/1772852749799"
+        },
+        {
+          "name": "贵州25.7.12卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750304"
+        },
+        {
+          "name": "贵州25.7.12答",
+          "url": "https://www.woaizhenti.com/answer/1772852750304"
+        },
+        {
+          "name": "湖南25.7.12卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750409"
+        },
+        {
+          "name": "湖南25.7.12答",
+          "url": "https://www.woaizhenti.com/answer/1772852750409"
+        },
+        {
+          "name": "湖南25.7.122卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750510"
+        },
+        {
+          "name": "湖南25.7.122答",
+          "url": "https://www.woaizhenti.com/answer/1772852750510"
+        },
+        {
+          "name": "河南25新乡卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750611"
+        },
+        {
+          "name": "河南25新乡答",
+          "url": "https://www.woaizhenti.com/answer/1772852750611"
+        },
+        {
+          "name": "河南25.9.6卷",
+          "url": "https://www.woaizhenti.com/paper/1772852750813"
+        },
+        {
+          "name": "河南25.9.6答",
+          "url": "https://www.woaizhenti.com/answer/1772852750813"
+        },
+        {
+          "name": "河南25.9.7卷",
+          "url": "https://www.woaizhenti.com/paper/1772852751015"
+        },
+        {
+          "name": "河南25.9.7答",
+          "url": "https://www.woaizhenti.com/answer/1772852751015"
+        },
+        {
+          "name": "湖南25.9.7卷",
+          "url": "https://www.woaizhenti.com/paper/1772852751116"
+        },
+        {
+          "name": "湖南25.9.7答",
+          "url": "https://www.woaizhenti.com/answer/1772852751116"
+        },
+        {
+          "name": "吉林21.7.24卷",
+          "url": "https://www.woaizhenti.com/paper/1644839385839"
+        },
+        {
+          "name": "吉林21.7.24答",
+          "url": "https://www.woaizhenti.com/answer/1644839385839"
+        },
+        {
+          "name": "河北20石家庄卷",
+          "url": "https://www.woaizhenti.com/paper/1625569900377"
+        },
+        {
+          "name": "河北20石家庄答",
+          "url": "https://www.woaizhenti.com/answer/1625569900377"
+        },
+        {
+          "name": "新疆20.9.26卷",
+          "url": "https://www.woaizhenti.com/paper/1632405993169"
+        },
+        {
+          "name": "新疆20.9.26答",
+          "url": "https://www.woaizhenti.com/answer/1632405993169"
+        },
+        {
+          "name": "新疆20.12.12卷",
+          "url": "https://www.woaizhenti.com/paper/1637848657057"
+        },
+        {
+          "name": "新疆20.12.12答",
+          "url": "https://www.woaizhenti.com/answer/1637848657057"
+        },
+        {
+          "name": "新疆20.10.24卷",
+          "url": "https://www.woaizhenti.com/paper/1644839382875"
+        },
+        {
+          "name": "新疆20.10.24答",
+          "url": "https://www.woaizhenti.com/answer/1644839382875"
+        },
+        {
+          "name": "浙江20.12.19卷",
+          "url": "https://www.woaizhenti.com/paper/1674002968685"
+        },
+        {
+          "name": "浙江20.12.19答",
+          "url": "https://www.woaizhenti.com/answer/1674002968685"
+        },
+        {
+          "name": "新疆20.11.8卷",
+          "url": "https://www.woaizhenti.com/paper/1772852747172"
+        },
+        {
+          "name": "新疆20.11.8答",
+          "url": "https://www.woaizhenti.com/answer/1772852747172"
+        }
+      ]
+    },
+    {
       "id": "kb-jgxd",
       "title": "公共基础知识 · 选调与事业单位招聘选录 · 2021–2025",
       "papers": 4,
