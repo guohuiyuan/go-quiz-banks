@@ -959,6 +959,37 @@
       ]
     },
     {
+      "id": "kb-sl26",
+      "title": "省考申论 · 湖北、新疆与云南补卷 · 2026",
+      "papers": 4,
+      "questions": 16,
+      "unique": 16,
+      "images": 0,
+      "sha256": "212d81884b5317e34af8d6dc438020bf6341b798b1d73dde596967d9db7f59a3",
+      "sources": [
+        {
+          "name": "湖北县乡",
+          "url": "https://www.aipta.com/article/10746.html"
+        },
+        {
+          "name": "新疆县乡",
+          "url": "https://www.aipta.com/article/10755.html"
+        },
+        {
+          "name": "新疆执法",
+          "url": "https://www.aipta.com/article/10754.html"
+        },
+        {
+          "name": "云南州市",
+          "url": "https://www.aipta.com/article/10756.html"
+        },
+        {
+          "name": "湖北对照",
+          "url": "https://www.gemu.cn/beikao/3865.html"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
@@ -1160,6 +1191,25 @@
         {
           "name": "2026财金",
           "url": "https://www.yeyulingfeng.com/wendang/91724522.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-sdxd",
+      "title": "选调生 · 山东专额综合能力测验 · 2025",
+      "papers": 1,
+      "questions": 24,
+      "unique": 24,
+      "images": 0,
+      "sha256": "c0f622bcd593c6c52567c0e8b5790028bf7d9b549d27721297e7374743dc034d",
+      "sources": [
+        {
+          "name": "山东题面",
+          "url": "https://sjds.net/659034.html"
+        },
+        {
+          "name": "答案与解析",
+          "url": "https://sjds.net/661262.html"
         }
       ]
     },
