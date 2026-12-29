@@ -672,6 +672,115 @@
       ]
     },
     {
+      "id": "kb-ahzt",
+      "title": "教师招聘 · 安徽教综与数学 · 2014–2017",
+      "papers": 5,
+      "questions": 23,
+      "unique": 23,
+      "images": 0,
+      "sha256": "ed1cdc9d5e1de6f25d5bd14d0ee910a2b43db9a70b4acacd2792c50519bf3ae8",
+      "sources": [
+        {
+          "name": "安徽卷",
+          "url": "https://github.com/rockyxia/teacher-resources/issues/1"
+        }
+      ]
+    },
+    {
+      "id": "kb-sdearly",
+      "title": "教师招聘 · 山东教育基础知识 · 2016–2020",
+      "papers": 60,
+      "questions": 3164,
+      "unique": 3164,
+      "images": 0,
+      "sha256": "c94dac66edb62bf1850cab7bee77720ce6cc5aa79b18ab70026f77f76f63c241",
+      "sources": [
+        {
+          "name": "东营",
+          "url": "https://pan.quark.cn/s/40c9341d3eda"
+        },
+        {
+          "name": "滨州",
+          "url": "https://pan.quark.cn/s/0793b444ec83"
+        },
+        {
+          "name": "济南",
+          "url": "https://pan.quark.cn/s/a9efab01bd8a"
+        },
+        {
+          "name": "临沂",
+          "url": "https://pan.quark.cn/s/200d14e14788"
+        },
+        {
+          "name": "烟台",
+          "url": "https://pan.quark.cn/s/dc58293c4d2e"
+        },
+        {
+          "name": "泰安",
+          "url": "https://pan.quark.cn/s/b422cc4b452c"
+        },
+        {
+          "name": "淄博",
+          "url": "https://pan.quark.cn/s/7c9ca2d35d49"
+        },
+        {
+          "name": "德州",
+          "url": "https://pan.quark.cn/s/b9a91e2aa74a"
+        },
+        {
+          "name": "济宁",
+          "url": "https://pan.quark.cn/s/74ffff432947"
+        },
+        {
+          "name": "菏泽",
+          "url": "https://pan.quark.cn/s/9221256707ab"
+        }
+      ]
+    },
+    {
+      "id": "kb-sdlate",
+      "title": "教师招聘 · 山东教育基础知识 · 2021–2023",
+      "papers": 29,
+      "questions": 1095,
+      "unique": 1095,
+      "images": 0,
+      "sha256": "f90841bae9927a5c5feab5eb641649d33bced89089b2fd66b7efa341edc01ae6",
+      "sources": [
+        {
+          "name": "东营",
+          "url": "https://pan.quark.cn/s/40c9341d3eda"
+        },
+        {
+          "name": "滨州",
+          "url": "https://pan.quark.cn/s/0793b444ec83"
+        },
+        {
+          "name": "济南",
+          "url": "https://pan.quark.cn/s/a9efab01bd8a"
+        },
+        {
+          "name": "临沂",
+          "url": "https://pan.quark.cn/s/200d14e14788"
+        },
+        {
+          "name": "泰安",
+          "url": "https://pan.quark.cn/s/b422cc4b452c"
+        },
+        {
+          "name": "德州",
+          "url": "https://pan.quark.cn/s/b9a91e2aa74a"
+        },
+        {
+          "name": "济宁",
+          "url": "https://pan.quark.cn/s/74ffff432947"
+        },
+        {
+          "name": "菏泽",
+          "url": "https://pan.quark.cn/s/9221256707ab"
+        }
+      ]
+    },
+    {
       "id": "kb-ahjs",
       "title": "教师招聘 · 教育综合知识 · 2025",
       "papers": 1,
@@ -683,6 +792,66 @@
         {
           "name": "安徽中学卷",
           "url": "https://www.shichuedu.com/d/file/file/2025-04-02/25%E5%B9%B4%E4%B8%AD%E5%AD%A6%E6%95%99%E7%BB%BC%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88-%E5%B8%88%E5%87%BA1743566033.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-hbsx",
+      "title": "教师招聘 · 湖北数学 · 2019–2023",
+      "papers": 10,
+      "questions": 104,
+      "unique": 104,
+      "images": 228,
+      "sha256": "38070f4babd358b900fd2e34dcd88bf561f1d8d0cc4fd45c2e3662b5f60033bc",
+      "sources": [
+        {
+          "name": "数学卷与解析",
+          "url": "https://pan.quark.cn/s/cccaef6eec90"
+        }
+      ]
+    },
+    {
+      "id": "kb-hbzh",
+      "title": "教师招聘 · 湖北综合知识 · 2019–2023",
+      "papers": 5,
+      "questions": 145,
+      "unique": 145,
+      "images": 1,
+      "sha256": "3acec33cfd8616cc499b8ada3c50f37c4e849ef274bcf633b5ebc113ad695dc6",
+      "sources": [
+        {
+          "name": "综合知识卷与解析",
+          "url": "https://pan.quark.cn/s/47946b0d134d"
+        }
+      ]
+    },
+    {
+      "id": "kb-hbyy",
+      "title": "教师招聘 · 湖北英语 · 2019–2023",
+      "papers": 8,
+      "questions": 78,
+      "unique": 78,
+      "images": 7,
+      "sha256": "801a2448a8440e06f410b885f62d8074f9e4732afb15d27077d6612f983863f1",
+      "sources": [
+        {
+          "name": "英语卷与解析",
+          "url": "https://pan.quark.cn/s/ad906ebc7209"
+        }
+      ]
+    },
+    {
+      "id": "kb-hbyw",
+      "title": "教师招聘 · 湖北语文 · 2019–2023",
+      "papers": 8,
+      "questions": 14,
+      "unique": 14,
+      "images": 14,
+      "sha256": "3515105192db60975560da905f86a282cc520a9334249266419817ad02ff1b82",
+      "sources": [
+        {
+          "name": "语文卷与解析",
+          "url": "https://pan.quark.cn/s/db18763720d4"
         }
       ]
     },
@@ -831,6 +1000,37 @@
       ]
     },
     {
+      "id": "kb-zjxd",
+      "title": "选调生 · 浙江申论 · 2022–2026",
+      "papers": 5,
+      "questions": 10,
+      "unique": 10,
+      "images": 0,
+      "sha256": "e25484b69dc1275c0731470e00d0e2134694a2291b1e0acc0695f58e0cd64f16",
+      "sources": [
+        {
+          "name": "2022",
+          "url": "https://queweiming.cn/exams/file/45c2d9b522e944d2/paper"
+        },
+        {
+          "name": "2023",
+          "url": "https://queweiming.cn/exams/file/08a164ddfa54ca26/paper"
+        },
+        {
+          "name": "2024",
+          "url": "https://queweiming.cn/exams/file/7a01b72cae772f55/paper"
+        },
+        {
+          "name": "2025",
+          "url": "https://queweiming.cn/exams/file/65f1c9a0f7132292/paper"
+        },
+        {
+          "name": "2026",
+          "url": "https://queweiming.cn/exams/file/dde1a8dfd3d78ab2/paper"
+        }
+      ]
+    },
+    {
       "id": "kb-xd",
       "title": "选调生 · 湖北行测 · 2019",
       "papers": 1,
@@ -876,6 +1076,55 @@
       ]
     },
     {
+      "id": "kb-jrfl",
+      "title": "金融监管 · 法律类专业科目 · 2023",
+      "papers": 1,
+      "questions": 6,
+      "unique": 6,
+      "images": 0,
+      "sha256": "fc9958877ffaf057fa273d2a0c71b04d0f5b630e9014b43fcb8555aae1049d11",
+      "sources": [
+        {
+          "name": "2023回忆题",
+          "url": "https://www.aipta.com/article/10335.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-jrjsj",
+      "title": "金融监管 · 计算机类专业科目 · 2022–2023",
+      "papers": 2,
+      "questions": 18,
+      "unique": 18,
+      "images": 0,
+      "sha256": "75b7dcb5e11efe9abeb1261677ed8ed32036f906e89433aecfc99bb7e4568e2e",
+      "sources": [
+        {
+          "name": "2022回忆题",
+          "url": "https://www.aipta.com/article/10333.html"
+        },
+        {
+          "name": "2023回忆题",
+          "url": "https://www.aipta.com/article/10334.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-jrck",
+      "title": "金融监管 · 财会岗专业科目 · 2026",
+      "papers": 1,
+      "questions": 91,
+      "unique": 91,
+      "images": 0,
+      "sha256": "701c5d4039a3a410a89bb25128f71bf23f8ad6994bbc3a4b03d243e065648229",
+      "sources": [
+        {
+          "name": "财会岗回忆卷",
+          "url": "https://www.yeyulingfeng.com/a/1704725.html"
+        }
+      ]
+    },
+    {
       "id": "kb-jr",
       "title": "金融监管 · 财经与综合 · 2024–2025",
       "papers": 2,
@@ -891,6 +1140,25 @@
         {
           "name": "2025 回忆题",
           "url": "https://hlj.huatu.com/2024/1201/2031560.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-jrcj",
+      "title": "金融监管 · 财经类专业科目 · 2023–2024",
+      "papers": 2,
+      "questions": 18,
+      "unique": 18,
+      "images": 0,
+      "sha256": "20bb81ff2b218d23f287b50a46d798363a3babe666ed04006229d0492deae317",
+      "sources": [
+        {
+          "name": "2023回忆题",
+          "url": "https://www.aipta.com/article/10331.html"
+        },
+        {
+          "name": "2024回忆题",
+          "url": "https://www.aipta.com/article/10332.html"
         }
       ]
     }
