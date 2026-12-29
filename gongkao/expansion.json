@@ -1357,6 +1357,29 @@
       ]
     },
     {
+      "id": "kb-ahms",
+      "title": "公务员面试 · 安徽执法、县乡与非乡镇 · 2023–2025",
+      "papers": 22,
+      "questions": 85,
+      "unique": 85,
+      "images": 4,
+      "sha256": "f43334bec3c0fe80a8556a1b21059dc62ecf364fffeedc8388bf575ca208417f",
+      "sources": [
+        {
+          "name": "行政执法题本及解析",
+          "url": "https://www.ahbxgwy.com/upfile/2026/04/20260407121657_410.pdf"
+        },
+        {
+          "name": "乡镇与选调生题本及解析",
+          "url": "https://www.ahbxgwy.com/upfile/2026/04/20260407121613_640.pdf"
+        },
+        {
+          "name": "非乡镇第二批题本及解析",
+          "url": "https://www.ahbxgwy.com/upfile/2026/04/20260407121637_497.pdf"
+        }
+      ]
+    },
+    {
       "id": "kb-wlms",
       "title": "公务员面试 · 无领导小组讨论 · 2024",
       "papers": 4,
