@@ -1,0 +1,886 @@
+{
+  "note": "仅含本机整理版本的统计、文件校验值和原始资料链接，来源链接不用于直接导入知晴。",
+  "books": [
+    {
+      "id": "kb-scsz",
+      "title": "三支一扶 · 四川 · 2016–2019",
+      "papers": 4,
+      "questions": 264,
+      "unique": 264,
+      "images": 0,
+      "sha256": "429430227d03fbceb355995da32e8182ced5a76ea84701e2b7c2a6910b074040",
+      "sources": [
+        {
+          "name": "四川历年真题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
+      "id": "kb-gxsz",
+      "title": "三支一扶 · 广西笔试 · 2024",
+      "papers": 1,
+      "questions": 27,
+      "unique": 27,
+      "images": 0,
+      "sha256": "70e7353ce8979c2a296e8dde26c3e7abcf375011d1724458855c62566df740c5",
+      "sources": [
+        {
+          "name": "广西笔试",
+          "url": "https://www.zgoog.com/uploadfile/2025/0626/20250626040859669.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-sz",
+      "title": "三支一扶 · 综合应用 · 2019–2023",
+      "papers": 10,
+      "questions": 11,
+      "unique": 11,
+      "images": 0,
+      "sha256": "47e37b4fbb9969ffcead87db4461fbc995f928153829995f64b8e82cdb29f127",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy-a",
+      "title": "事业单位综应 A类 · 2015–2025",
+      "papers": 23,
+      "questions": 66,
+      "unique": 66,
+      "images": 0,
+      "sha256": "a163396ec8f71265554e87ab828c9bd9609904759584246fc0c87d6197ce2a89",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/ffb177922ecb"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy-b",
+      "title": "事业单位综应 B类 · 2015–2025",
+      "papers": 23,
+      "questions": 83,
+      "unique": 83,
+      "images": 1,
+      "sha256": "b2f309281893294d1b239476e3254ccda2837e66d4cce93b6aa508af8ba61fa2",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/30c61905263d"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy-c",
+      "title": "事业单位综应 C类 · 2015–2026",
+      "papers": 22,
+      "questions": 164,
+      "unique": 164,
+      "images": 19,
+      "sha256": "cee25107cadc8185f4193fb8ada999a87db828852886fbca1bab582fb6f153d1",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/7f5ba2d41e70"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy-d",
+      "title": "事业单位综应 D类 · 2015–2025",
+      "papers": 27,
+      "questions": 126,
+      "unique": 126,
+      "images": 0,
+      "sha256": "027ca8e9bda20d6f02c3e9d2f740037cec28f759fcc703ff523c3b5043fbc845",
+      "sources": [
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/e215ffc34e22"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy-e",
+      "title": "事业单位综应 E类 · 2022–2025",
+      "papers": 6,
+      "questions": 210,
+      "unique": 210,
+      "images": 0,
+      "sha256": "6ce6e1de7b94b6714cf663b423496389f42236b468bbcfef0afb8ac4dfd804f8",
+      "sources": [
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/42e2270a5199"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy",
+      "title": "事业单位综应 · 地方卷 · 2014–2026",
+      "papers": 154,
+      "questions": 434,
+      "unique": 434,
+      "images": 3,
+      "sha256": "f1bc21f1f31c640258071a3bb75fab4d89f2bf7f4ef4e6d8b7b4f21862afff2b",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-a",
+      "title": "事业单位职测 A类 · 2015–2026",
+      "papers": 57,
+      "questions": 3244,
+      "unique": 3244,
+      "images": 2038,
+      "sha256": "7185d3270afbc66539bacf8d9aa0bbfe497a6e4617ab267a7adc1e88b2c4383f",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/46bc623376d9"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-b",
+      "title": "事业单位职测 B类 · 2015–2026",
+      "papers": 47,
+      "questions": 1831,
+      "unique": 1831,
+      "images": 672,
+      "sha256": "d2b9927d2faf4d1e2851e2d4aeb709e01f5987b8228ce86c9ddb1d09398b9023",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/a2913b755a8e"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-c",
+      "title": "事业单位职测 C类 · 2015–2026",
+      "papers": 47,
+      "questions": 1881,
+      "unique": 1881,
+      "images": 1308,
+      "sha256": "d33ebd01e007fbe82972019aaa1a4a2fd3d6113d4142c628c0736227d9bb9233",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/9f3bf7a14d2f"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-d",
+      "title": "事业单位职测 D类 · 2015–2026",
+      "papers": 24,
+      "questions": 845,
+      "unique": 845,
+      "images": 113,
+      "sha256": "7c1ef1b4f9541e3dc411bdc8ed153bcea8ae4c8994c0f928a97f930989590062",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/16cf4d368838"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-e",
+      "title": "事业单位职测 E类 · 2015–2026",
+      "papers": 24,
+      "questions": 632,
+      "unique": 632,
+      "images": 135,
+      "sha256": "252f6f8d8f1c72c84827a7b33b9e52b9643469e7f504605efc8cdcf115dbde78",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "配套原件",
+          "url": "https://pan.quark.cn/s/298f2da5c8d9"
+        }
+      ]
+    },
+    {
+      "id": "kb-sczc",
+      "title": "事业单位职测 · 四川补卷 · 2015–2021",
+      "papers": 37,
+      "questions": 1070,
+      "unique": 1070,
+      "images": 0,
+      "sha256": "fb58dad0e30eaae3e810179dac9191bbb49ed520be5011ac2a3dfd6ac74d4c37",
+      "sources": [
+        {
+          "name": "四川历年真题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-1",
+      "title": "事业单位职测 · 地方卷 · 2015–2025 (1)",
+      "papers": 85,
+      "questions": 4071,
+      "unique": 4071,
+      "images": 1151,
+      "sha256": "943902c93afeb80064679253931b65931713bdb69e2aa79f1f0abf8590507b44",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-2",
+      "title": "事业单位职测 · 地方卷 · 2016–2017 (2)",
+      "papers": 94,
+      "questions": 4018,
+      "unique": 4018,
+      "images": 1693,
+      "sha256": "e481dc06d91a97430caf172a77d0db91a4c80f0a35415fc170cfaffb4fc002a3",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-3",
+      "title": "事业单位职测 · 地方卷 · 2018–2019 (3)",
+      "papers": 69,
+      "questions": 3998,
+      "unique": 3998,
+      "images": 1361,
+      "sha256": "87ec282798e01b3c8eece7389fd01398333f3f18df9c847dcb74a1c215ea44a9",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-4",
+      "title": "事业单位职测 · 地方卷 · 2019–2020 (4)",
+      "papers": 91,
+      "questions": 4079,
+      "unique": 4079,
+      "images": 1754,
+      "sha256": "ab9f1c044f09d338c780041131ee4f5fa20596bf7b27833f264c7549ecd985a9",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-5",
+      "title": "事业单位职测 · 地方卷 · 2020–2022 (5)",
+      "papers": 86,
+      "questions": 4021,
+      "unique": 4021,
+      "images": 1299,
+      "sha256": "16bd534e6ac522ac49714f67778ecc550ec12f480440779d2f37fe7d28eb938d",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-6a",
+      "title": "事业单位职测 · 地方卷 · 2022–2023 (6a)",
+      "papers": 33,
+      "questions": 1999,
+      "unique": 1999,
+      "images": 1086,
+      "sha256": "9139fe6f0f6190bcb067ffd1238ee75bde7730b150e23d245bcba19da23ac762",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-6b",
+      "title": "事业单位职测 · 地方卷 · 2023 (6b)",
+      "papers": 33,
+      "questions": 2080,
+      "unique": 2080,
+      "images": 1121,
+      "sha256": "a8109020e7c37682803f029bff504b7044ddc51d541afa7727bcfac07ab1d210",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-7",
+      "title": "事业单位职测 · 地方卷 · 2023–2024 (7)",
+      "papers": 57,
+      "questions": 4033,
+      "unique": 4033,
+      "images": 2075,
+      "sha256": "40b830aff663cc8aa83d1d54d25eb4a7db360d7963f05311540d0dc39bca78df",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-8",
+      "title": "事业单位职测 · 地方卷 · 2024–2026 (8)",
+      "papers": 63,
+      "questions": 4040,
+      "unique": 4040,
+      "images": 2218,
+      "sha256": "528d2316fb797541c855f6d05c8de9e00206da5354d8fc325fd0d05b60742c96",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zc-9",
+      "title": "事业单位职测 · 地方卷 · 2026 (9)",
+      "papers": 21,
+      "questions": 1208,
+      "unique": 1208,
+      "images": 661,
+      "sha256": "8ef727c23c6b03f9534f8c036ba4773a7622e11849c194f21cf0929a03ba2037",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-1",
+      "title": "公共基础知识 · 2001–2014 (1)",
+      "papers": 143,
+      "questions": 4067,
+      "unique": 4067,
+      "images": 24,
+      "sha256": "dc89ddbf4387482c5b771e704dfa392eac8277a7ffafae5f5f4e0cbc212491bb",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-2",
+      "title": "公共基础知识 · 2014–2017 (2)",
+      "papers": 110,
+      "questions": 4017,
+      "unique": 4017,
+      "images": 394,
+      "sha256": "1f972060207c11c94d1163c47af97d1f0e223a067a11657eb9079c8e930b0a40",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-3",
+      "title": "公共基础知识 · 2017–2019 (3)",
+      "papers": 88,
+      "questions": 4043,
+      "unique": 4043,
+      "images": 672,
+      "sha256": "0a2a894dcab318afcddbc4f0c445646531a42b814fca1b3dab147885ef4e28fc",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-4",
+      "title": "公共基础知识 · 2019–2021 (4)",
+      "papers": 109,
+      "questions": 4065,
+      "unique": 4065,
+      "images": 689,
+      "sha256": "427d1515f9f232706051a7d1aaafa2f64dcbcb92cd4d32285687f7bfdf423ae1",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-5",
+      "title": "公共基础知识 · 2021–2023 (5)",
+      "papers": 75,
+      "questions": 4088,
+      "unique": 4088,
+      "images": 807,
+      "sha256": "f80f273387a3a99567c9ba49bf377e22bca82607d747a17173a71abbc2db61dd",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gj-6",
+      "title": "公共基础知识 · 2023–2026 (6)",
+      "papers": 73,
+      "questions": 2732,
+      "unique": 2732,
+      "images": 671,
+      "sha256": "ed3fc52b92e09dff0f3e46bdd0e8fb4323392b8ad70e414a870fe7deea77c6a6",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-scgj-1",
+      "title": "公共基础知识 · 四川补卷 · 2013–2019 (1)",
+      "papers": 68,
+      "questions": 3862,
+      "unique": 3862,
+      "images": 0,
+      "sha256": "a503ecfb04bb3b9ff2ffdc01fc2d133982a22148525443bca765c10bee7c47e8",
+      "sources": [
+        {
+          "name": "四川历年真题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
+      "id": "kb-scgj-2",
+      "title": "公共基础知识 · 四川补卷 · 2019–2022 (2)",
+      "papers": 7,
+      "questions": 447,
+      "unique": 447,
+      "images": 0,
+      "sha256": "f4ed0dc13b0d411a920054e9ce38f09c915fe488484e5ad8dd0e8905ef658a26",
+      "sources": [
+        {
+          "name": "四川历年真题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
+      "id": "kb-gazy",
+      "title": "公安招警 · 公安专业知识 · 2024",
+      "papers": 1,
+      "questions": 100,
+      "unique": 100,
+      "images": 131,
+      "sha256": "d22b94d8f37d293c56ab675e2a5afae953606ca9511c1b9af69c820c99c71d21",
+      "sources": [
+        {
+          "name": "公安专业知识",
+          "url": "https://static.32xueyuan.com/zq/u/cms/www/202411/29084224od87.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-ga",
+      "title": "公安招警 · 地方招录 · 2007–2026",
+      "papers": 17,
+      "questions": 763,
+      "unique": 763,
+      "images": 399,
+      "sha256": "9b243fbb7701126bd5d172c4d736ce5f93365674435b09525c33b7b86ec83a15",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-ms",
+      "title": "公考考编 · 结构化与小组面试 · 2018–2026",
+      "papers": 20,
+      "questions": 20,
+      "unique": 20,
+      "images": 0,
+      "sha256": "2b1fdafa11376cd67b95acedb68f103e77fa02e070495f463c4d9730b222e87b",
+      "sources": [
+        {
+          "name": "爱真题示例",
+          "url": "https://www.aipta.com/article/10893.html"
+        },
+        {
+          "name": "税务",
+          "url": "https://static.32xueyuan.com/zq/u/cms/zj/202412/27155045hxgz.pdf"
+        },
+        {
+          "name": "广西",
+          "url": "https://file.huatu.com/ziliao/202403/202403201018277553.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwzy-aa",
+      "title": "军队文职 · 专业科目 · 2013–2019 (aa)",
+      "papers": 8,
+      "questions": 472,
+      "unique": 472,
+      "images": 944,
+      "sha256": "c9eeb9c308130abf6e710f21298a844979d28f84ab94bff4c7d443cb76b7ee42",
+      "sources": [
+        {
+          "name": "专业科目原卷",
+          "url": "https://pan.quark.cn/s/0dbefa716e86"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwzy-ab",
+      "title": "军队文职 · 专业科目 · 2019 (ab)",
+      "papers": 8,
+      "questions": 579,
+      "unique": 579,
+      "images": 1158,
+      "sha256": "fe80d152787b57fce563210b2cba22e211290f44bb203d7fff3c60b6ef49531f",
+      "sources": [
+        {
+          "name": "专业科目原卷",
+          "url": "https://pan.quark.cn/s/0dbefa716e86"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwzy-ba",
+      "title": "军队文职 · 专业科目 · 2019–2020 (ba)",
+      "papers": 8,
+      "questions": 539,
+      "unique": 528,
+      "images": 1056,
+      "sha256": "6ee90159a0a9c33fdfa1e90420084294e3ee6a36864698cba434b238ac395c1e",
+      "sources": [
+        {
+          "name": "专业科目原卷",
+          "url": "https://pan.quark.cn/s/0dbefa716e86"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwzy-bb",
+      "title": "军队文职 · 专业科目 · 2020–2022 (bb)",
+      "papers": 9,
+      "questions": 506,
+      "unique": 506,
+      "images": 1012,
+      "sha256": "5ccf1705e52295d38e6d19854cda76e2039a05ee995c3c0a4fc1d48a26942c94",
+      "sources": [
+        {
+          "name": "专业科目原卷",
+          "url": "https://pan.quark.cn/s/0dbefa716e86"
+        }
+      ]
+    },
+    {
+      "id": "kb-jw",
+      "title": "军队文职 · 公共科目 · 2024–2026",
+      "papers": 3,
+      "questions": 228,
+      "unique": 228,
+      "images": 0,
+      "sha256": "89b891d9cbe4715f94ee37a895ea08608cd193d0dbe5422bfd898dc0f883539c",
+      "sources": [
+        {
+          "name": "公共科目",
+          "url": "https://github.com/asinego0-svg/jundui-wenzhi-quiz"
+        }
+      ]
+    },
+    {
+      "id": "kb-scjs",
+      "title": "教师招聘 · 四川教育公基 · 2014–2026",
+      "papers": 26,
+      "questions": 2026,
+      "unique": 2026,
+      "images": 0,
+      "sha256": "3557b441bcc0ce30ecee9e66c457b3de881a7e9e2a1f412d6fbf2a520d584aa3",
+      "sources": [
+        {
+          "name": "四川教招",
+          "url": "https://github.com/XianFeiXia/sc-jiaoyu-gongji"
+        }
+      ]
+    },
+    {
+      "id": "kb-ahjs",
+      "title": "教师招聘 · 教育综合知识 · 2025",
+      "papers": 1,
+      "questions": 50,
+      "unique": 50,
+      "images": 0,
+      "sha256": "621a7c458c46d24145a36cd2292d3727cebb9a35905256a7e6f1e2333e5f087b",
+      "sources": [
+        {
+          "name": "安徽中学卷",
+          "url": "https://www.shichuedu.com/d/file/file/2025-04-02/25%E5%B9%B4%E4%B8%AD%E5%AD%A6%E6%95%99%E7%BB%BC%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88-%E5%B8%88%E5%87%BA1743566033.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-js",
+      "title": "教师招聘 · 职测选录 · 2018–2021",
+      "papers": 2,
+      "questions": 61,
+      "unique": 61,
+      "images": 16,
+      "sha256": "922a0922ecd151acbbd79134c17d04d8bb4efc506efbd7f82d1b2c2d3f3cf68a",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-szzt",
+      "title": "时政专项 · 历年原题 · 2008–2026",
+      "papers": 622,
+      "questions": 3548,
+      "unique": 3548,
+      "images": 155,
+      "sha256": "fb6bd22cdf5368fc1ec900aa0db5624e987f22b821ef95fa9da55e65e0af7a05",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-sladd",
+      "title": "省考申论 · 江苏补卷 · 2026",
+      "papers": 2,
+      "questions": 7,
+      "unique": 7,
+      "images": 0,
+      "sha256": "529196e4e2a01bd7a62ada36ef705263fbfa0ba30dfdac51c983e1847f7af2cc",
+      "sources": [
+        {
+          "name": "江苏原卷",
+          "url": "https://pan.quark.cn/s/8aee114bcba7"
+        },
+        {
+          "name": "A 卷参考作答",
+          "url": "https://www.sjds.net/a/536628.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-xcadd",
+      "title": "省考行测 · 北京江苏山东补卷 · 2026",
+      "papers": 3,
+      "questions": 94,
+      "unique": 94,
+      "images": 0,
+      "sha256": "d87d87363879cdc3f302a9630ff80b845693561559afa9e2b8eb2b9a5ff06a09",
+      "sources": [
+        {
+          "name": "北京",
+          "url": "https://pan.quark.cn/s/7ae0f9df680b"
+        },
+        {
+          "name": "江苏",
+          "url": "https://pan.quark.cn/s/8aee114bcba7"
+        },
+        {
+          "name": "山东",
+          "url": "https://pan.quark.cn/s/0ac988ac24c2"
+        }
+      ]
+    },
+    {
+      "id": "kb-nx",
+      "title": "省考行测 · 宁夏补卷 · 2021–2022",
+      "papers": 2,
+      "questions": 121,
+      "unique": 121,
+      "images": 291,
+      "sha256": "aa1150be0a680c4a133cef387458cf9cffb0bd6a140f5e06df536cee387e8127",
+      "sources": [
+        {
+          "name": "宁夏原卷",
+          "url": "https://pan.quark.cn/s/8bd5ccca6b5c"
+        }
+      ]
+    },
+    {
+      "id": "kb-sq",
+      "title": "社区工作者 · 综合应用 · 2018–2023",
+      "papers": 19,
+      "questions": 38,
+      "unique": 38,
+      "images": 0,
+      "sha256": "cb742895f6ac312202e74be41052f2f5d56d1e4519d28f2dad12a98a9894c086",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-sqsw",
+      "title": "社区工作者 · 综合知识与实务 · 2020–2022",
+      "papers": 4,
+      "questions": 182,
+      "unique": 182,
+      "images": 0,
+      "sha256": "a29be33ffad040496f53dba4493f26d96b97c3414872b92f191288bb0c007d12",
+      "sources": [
+        {
+          "name": "余杭社工",
+          "url": "https://static.32xueyuan.com/zq//u/cms/zj/202408/14145626wce5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-zjh",
+      "title": "证监会 · 法律类笔试 · 2021",
+      "papers": 1,
+      "questions": 117,
+      "unique": 117,
+      "images": 0,
+      "sha256": "87c7ee6931b5540950c577b3635124c49f4990fb6a6f1611fae52a5d6dced053",
+      "sources": [
+        {
+          "name": "华图法律卷",
+          "url": "https://upload.htexam.com/jiangyi/2021%E5%B9%B41127%E8%AF%81%E7%9B%91%E4%BC%9A%E6%B3%95%E5%BE%8B%E7%B1%BB%E6%8B%9B%E8%81%98%E7%AC%94%E8%AF%95%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90_1662709069.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-xd",
+      "title": "选调生 · 湖北行测 · 2019",
+      "papers": 1,
+      "questions": 1,
+      "unique": 1,
+      "images": 0,
+      "sha256": "3a1a32e3dd81036b48f2b63ffb36f6b65eaef9a4439943b98e7a5f2e69b50d60",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-lxb",
+      "title": "遴选 · 案例分析与公文写作 · 2021",
+      "papers": 1,
+      "questions": 2,
+      "unique": 2,
+      "images": 0,
+      "sha256": "9a6d598ff7f5985d1b7c0a002dbde2f5d679e4fe36bcc1a48d2ebac92902d784",
+      "sources": [
+        {
+          "name": "公选王泉州卷",
+          "url": "https://edu-files.oss-cn-hangzhou.aliyuncs.com/pdf%2Farticle%2Fproduction%2F2024%2F02%2F03%2F%E5%85%AC%E9%80%89%E7%8E%8B%E5%8F%91%E5%B8%832021%E5%B9%B44%E6%9C%8817%E6%97%A5%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E5%B8%82%E7%9B%B4%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E9%81%B4%E9%80%89%E5%85%AC%E5%8A%A1%E5%91%98%E7%AC%94%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%81_77295.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx",
+      "title": "遴选 · 重庆大学生村官 · 2017",
+      "papers": 1,
+      "questions": 89,
+      "unique": 89,
+      "images": 27,
+      "sha256": "da9f9e4993e4d20ceea7835b10675475148cb455248c0246c7243e7629556e56",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-jr",
+      "title": "金融监管 · 财经与综合 · 2024–2025",
+      "papers": 2,
+      "questions": 6,
+      "unique": 6,
+      "images": 0,
+      "sha256": "9e7fd4695a10532bc5e228e839b29443a99a3e53b7d24900f75a065938318a22",
+      "sources": [
+        {
+          "name": "2024 回忆题",
+          "url": "https://m.hn.huatu.com/2023/1127/1562376.html"
+        },
+        {
+          "name": "2025 回忆题",
+          "url": "https://hlj.huatu.com/2024/1201/2031560.html"
+        }
+      ]
+    }
+  ]
+}

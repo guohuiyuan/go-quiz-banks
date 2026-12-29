@@ -1,0 +1,77 @@
+# 考公考编历年真题与资料入口
+
+[国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
+
+本次在本地整理了 **55 本、81,305 题次**，按题目 ID 合并后有 **81,294 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政按考试年份归类，部分年度缺卷，暂未按月份补齐。
+
+**链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
+
+## 分科目录
+
+[查看分科统计、原始资料链接和本地版 文件校验值（JSON）](expansion.json)
+
+| 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
+| --- | ---: | ---: | --- | --- |
+| 教师招聘 · 教育综合知识 · 2025 | 50 | 1 | [安徽中学卷](https://www.shichuedu.com/d/file/file/2025-04-02/25%E5%B9%B4%E4%B8%AD%E5%AD%A6%E6%95%99%E7%BB%BC%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88-%E5%B8%88%E5%87%BA1743566033.pdf) | kb-ahjs |
+| 公安招警 · 地方招录 · 2007–2026 | 763 | 17 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-ga |
+| 公安招警 · 公安专业知识 · 2024 | 100 | 1 | [公安专业知识](https://static.32xueyuan.com/zq/u/cms/www/202411/29084224od87.pdf) | kb-gazy |
+| 公共基础知识 · 2001–2014 (1) | 4,067 | 143 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-1 |
+| 公共基础知识 · 2014–2017 (2) | 4,017 | 110 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-2 |
+| 公共基础知识 · 2017–2019 (3) | 4,043 | 88 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-3 |
+| 公共基础知识 · 2019–2021 (4) | 4,065 | 109 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-4 |
+| 公共基础知识 · 2021–2023 (5) | 4,088 | 75 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-5 |
+| 公共基础知识 · 2023–2026 (6) | 2,732 | 73 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-6 |
+| 三支一扶 · 广西笔试 · 2024 | 27 | 1 | [广西笔试](https://www.zgoog.com/uploadfile/2025/0626/20250626040859669.pdf) | kb-gxsz |
+| 金融监管 · 财经与综合 · 2024–2025 | 6 | 2 | [2024 回忆题](https://m.hn.huatu.com/2023/1127/1562376.html) · [2025 回忆题](https://hlj.huatu.com/2024/1201/2031560.html) | kb-jr |
+| 教师招聘 · 职测选录 · 2018–2021 | 61 | 2 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-js |
+| 军队文职 · 公共科目 · 2024–2026 | 228 | 3 | [公共科目](https://github.com/asinego0-svg/jundui-wenzhi-quiz) | kb-jw |
+| 军队文职 · 专业科目 · 2013–2019 (aa) | 472 | 8 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-aa |
+| 军队文职 · 专业科目 · 2019 (ab) | 579 | 8 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-ab |
+| 军队文职 · 专业科目 · 2019–2020 (ba) | 528 | 8 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-ba |
+| 军队文职 · 专业科目 · 2020–2022 (bb) | 506 | 9 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-bb |
+| 遴选 · 重庆大学生村官 · 2017 | 89 | 1 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-lx |
+| 遴选 · 案例分析与公文写作 · 2021 | 2 | 1 | [公选王泉州卷](https://edu-files.oss-cn-hangzhou.aliyuncs.com/pdf%2Farticle%2Fproduction%2F2024%2F02%2F03%2F%E5%85%AC%E9%80%89%E7%8E%8B%E5%8F%91%E5%B8%832021%E5%B9%B44%E6%9C%8817%E6%97%A5%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E5%B8%82%E7%9B%B4%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E9%81%B4%E9%80%89%E5%85%AC%E5%8A%A1%E5%91%98%E7%AC%94%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%81_77295.pdf) | kb-lxb |
+| 公考考编 · 结构化与小组面试 · 2018–2026 | 20 | 20 | [爱真题示例](https://www.aipta.com/article/10893.html) · [税务](https://static.32xueyuan.com/zq/u/cms/zj/202412/27155045hxgz.pdf) · [广西](https://file.huatu.com/ziliao/202403/202403201018277553.pdf) | kb-ms |
+| 省考行测 · 宁夏补卷 · 2021–2022 | 121 | 2 | [宁夏原卷](https://pan.quark.cn/s/8bd5ccca6b5c) | kb-nx |
+| 公共基础知识 · 四川补卷 · 2013–2019 (1) | 3,862 | 68 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-1 |
+| 公共基础知识 · 四川补卷 · 2019–2022 (2) | 447 | 7 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-2 |
+| 教师招聘 · 四川教育公基 · 2014–2026 | 2,026 | 26 | [四川教招](https://github.com/XianFeiXia/sc-jiaoyu-gongji) | kb-scjs |
+| 三支一扶 · 四川 · 2016–2019 | 264 | 4 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scsz |
+| 事业单位职测 · 四川补卷 · 2015–2021 | 1,070 | 37 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-sczc |
+| 省考申论 · 江苏补卷 · 2026 | 7 | 2 | [江苏原卷](https://pan.quark.cn/s/8aee114bcba7) · [A 卷参考作答](https://www.sjds.net/a/536628.html) | kb-sladd |
+| 社区工作者 · 综合应用 · 2018–2023 | 38 | 19 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sq |
+| 社区工作者 · 综合知识与实务 · 2020–2022 | 182 | 4 | [余杭社工](https://static.32xueyuan.com/zq//u/cms/zj/202408/14145626wce5.pdf) | kb-sqsw |
+| 三支一扶 · 综合应用 · 2019–2023 | 11 | 10 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sz |
+| 时政专项 · 历年原题 · 2008–2026 | 3,548 | 622 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-szzt |
+| 省考行测 · 北京江苏山东补卷 · 2026 | 94 | 3 | [北京](https://pan.quark.cn/s/7ae0f9df680b) · [江苏](https://pan.quark.cn/s/8aee114bcba7) · [山东](https://pan.quark.cn/s/0ac988ac24c2) | kb-xcadd |
+| 选调生 · 湖北行测 · 2019 | 1 | 1 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-xd |
+| 事业单位职测 · 地方卷 · 2015–2025 (1) | 4,071 | 85 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-1 |
+| 事业单位职测 · 地方卷 · 2016–2017 (2) | 4,018 | 94 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-2 |
+| 事业单位职测 · 地方卷 · 2018–2019 (3) | 3,998 | 69 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-3 |
+| 事业单位职测 · 地方卷 · 2019–2020 (4) | 4,079 | 91 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-4 |
+| 事业单位职测 · 地方卷 · 2020–2022 (5) | 4,021 | 86 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-5 |
+| 事业单位职测 · 地方卷 · 2022–2023 (6a) | 1,999 | 33 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-6a |
+| 事业单位职测 · 地方卷 · 2023 (6b) | 2,080 | 33 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-6b |
+| 事业单位职测 · 地方卷 · 2023–2024 (7) | 4,033 | 57 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-7 |
+| 事业单位职测 · 地方卷 · 2024–2026 (8) | 4,040 | 63 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-8 |
+| 事业单位职测 · 地方卷 · 2026 (9) | 1,208 | 21 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-9 |
+| 事业单位职测 A类 · 2015–2026 | 3,244 | 57 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/46bc623376d9) | kb-zc-a |
+| 事业单位职测 B类 · 2015–2026 | 1,831 | 47 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/a2913b755a8e) | kb-zc-b |
+| 事业单位职测 C类 · 2015–2026 | 1,881 | 47 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/9f3bf7a14d2f) | kb-zc-c |
+| 事业单位职测 D类 · 2015–2026 | 845 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/16cf4d368838) | kb-zc-d |
+| 事业单位职测 E类 · 2015–2026 | 632 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/298f2da5c8d9) | kb-zc-e |
+| 证监会 · 法律类笔试 · 2021 | 117 | 1 | [华图法律卷](https://upload.htexam.com/jiangyi/2021%E5%B9%B41127%E8%AF%81%E7%9B%91%E4%BC%9A%E6%B3%95%E5%BE%8B%E7%B1%BB%E6%8B%9B%E8%81%98%E7%AC%94%E8%AF%95%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90_1662709069.pdf) | kb-zjh |
+| 事业单位综应 · 地方卷 · 2014–2026 | 434 | 154 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zy |
+| 事业单位综应 A类 · 2015–2025 | 66 | 23 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/ffb177922ecb) | kb-zy-a |
+| 事业单位综应 B类 · 2015–2025 | 83 | 23 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/30c61905263d) | kb-zy-b |
+| 事业单位综应 C类 · 2015–2026 | 164 | 22 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/7f5ba2d41e70) | kb-zy-c |
+| 事业单位综应 D类 · 2015–2025 | 126 | 27 | [配套原件](https://pan.quark.cn/s/e215ffc34e22) | kb-zy-d |
+| 事业单位综应 E类 · 2022–2025 | 210 | 6 | [配套原件](https://pan.quark.cn/s/42e2270a5199) | kb-zy-e |
+
+## 覆盖与复核
+
+- 行测沿用政治理论、常识判断、言语理解与表达、数量关系、判断推理和资料分析等栏目。不同年份按原卷保留题型。
+- 原清单的 67 个缺卷项中，本次取得江苏 2026 申论 A 卷的材料及 4 题参考作答，另有 5 项部分补入，61 项仍待补。江苏申论 C 卷收 3 题。行测选录包括宁夏 2022 年 120 题、北京 2026 年 39 题、江苏 2026 年 A 类 38 题、山东 2026 年 17 题。宁夏 2022 年卷仍缺 54、83 至 85、96 题。
+- 原有 255 个待核题位中，宁夏 2021 年行测第 86 题已补。扫描答案写 A，解析处标记暂缺。比对同年广西、湖南、贵州联考题面及四个选项，按 C 收录，并在解析中保留分歧。其余 254 个题位仍需补证。
+- 使用程序检查题型、选项、答案范围、解析结论、材料、图片和题目重复情况，并对部分原卷及冲突题抽查。没有逐题人工核完。未确认的题位不补写。题号可能采用来源题序，难度为估算。部分试题只有参考答案。金融监管 6 道回忆题为整理者推导答案，部分小组面试题附整理者的讨论建议。主观题请按要点自评。
+- 选调生和公安招警还有部分试卷在[旧版地区分卷](README.md)内，可在新版知晴的书架按出处筛选。新增的专业科目、面试和遴选均为选录，不代表历年全卷覆盖。
