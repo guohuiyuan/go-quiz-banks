@@ -1342,6 +1342,57 @@
       ]
     },
     {
+      "id": "kb-cqjs",
+      "title": "公共基础知识 · 重庆市属与区县招聘 · 2014–2017",
+      "papers": 10,
+      "questions": 296,
+      "unique": 296,
+      "images": 0,
+      "sha256": "1894f75bb600695ce5d7111d3cf48b429972e2268618ae811eefad720cab926d",
+      "sources": [
+        {
+          "name": "2014年9月13日市属",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E7%BB%BC%E5%90%88%E5%B8%82%E5%B1%9E%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98/2014%20%E5%B9%B4%E5%8D%8A%E5%B9%B4%EF%BC%88%E4%B8%8B%E5%8D%8A%E5%B9%B49%20%E6%9C%88%2013%20%E6%97%A5%EF%BC%89.md"
+        },
+        {
+          "name": "2016年2月27日铜梁区",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/1-2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA-%E9%A2%98%E7%9B%AE.md"
+        },
+        {
+          "name": "2016年1月19日垫江县",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/2-2016.1.19%E5%9E%AB%E6%B1%9F.md"
+        },
+        {
+          "name": "2016年1月9日云阳县",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/3-2016%E5%B9%B41%E6%9C%889%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%91%E9%98%B3%E5%8E%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98.md"
+        },
+        {
+          "name": "2016年1月9日南川区",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/4-2016%E5%B9%B41%E6%9C%889%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E5%8D%97%E5%B7%9D%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98.md"
+        },
+        {
+          "name": "2015年12月27日长寿区",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/5-2015%E5%B9%B412%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E5%AF%BF%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C.md"
+        },
+        {
+          "name": "2015年12月27日江津区",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/6-2015%E5%B9%B412%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E6%B1%9F%E6%B4%A5%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C.md"
+        },
+        {
+          "name": "2015年12月19日黔江区",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/7-2015%E5%B9%B412%E6%9C%8819%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%BB%94%E6%B1%9F%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C.md"
+        },
+        {
+          "name": "2015年12月12日五区联考",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2015-2016%E5%90%84%E5%8C%BA%E5%8E%BF%E7%BB%BC%E5%90%88/2016%E5%B9%B42%E6%9C%8827%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E9%93%9C%E6%A2%81%E5%8C%BA%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA/8-2015%E5%B9%B412%E6%9C%8812%E6%97%A5%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%28%E8%81%94%E8%80%83%29%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5.md"
+        },
+        {
+          "name": "2017年8月10日巫山县",
+          "url": "https://github.com/dengzhiqiang/zonghejichu/blob/0dd408b6d03661cb91caf8b2c07046f563ee8b8b/%E9%87%91%E6%A0%87%E5%B0%BA2017%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E6%B1%87%E7%BC%96/1-2017%E5%B9%B48%E6%9C%8810%E6%97%A5%E5%B7%AB%E5%B1%B1%E5%8E%BF%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%80%83%E8%AF%95.md"
+        }
+      ]
+    },
+    {
       "id": "kb-bankms",
       "title": "公务员面试 · 中国人民银行 · 2025",
       "papers": 1,
