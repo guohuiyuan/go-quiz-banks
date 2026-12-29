@@ -2504,6 +2504,45 @@
       ]
     },
     {
+      "id": "kb-lxzy",
+      "title": "遴选 · 中央机关案例分析与公文写作 · 2022–2024",
+      "papers": 3,
+      "questions": 13,
+      "unique": 13,
+      "images": 0,
+      "sha256": "a1c48efef802ecc7bf702fee27f78a52d1b7aede963dd47d421a8a036244aeaa",
+      "sources": [
+        {
+          "name": "2022题本",
+          "url": "https://gwy.gkzhenti.cn/paper/1702961749800"
+        },
+        {
+          "name": "2022北辰遴选参考",
+          "url": "https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=153206&sub_cat_id=187"
+        },
+        {
+          "name": "2023题本",
+          "url": "https://gwy.gkzhenti.cn/paper/1702961757249"
+        },
+        {
+          "name": "2023北辰遴选参考",
+          "url": "https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=153303&sub_cat_id=187"
+        },
+        {
+          "name": "2023阿甘遴选题本",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-ziw.html"
+        },
+        {
+          "name": "2024题本",
+          "url": "https://gwy.gkzhenti.cn/paper/1706852971965"
+        },
+        {
+          "name": "2024北辰遴选参考",
+          "url": "https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=152410&sub_cat_id=187"
+        }
+      ]
+    },
+    {
       "id": "kb-lxb",
       "title": "遴选 · 案例分析与公文写作 · 2021",
       "papers": 1,
