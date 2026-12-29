@@ -70,6 +70,137 @@
       ]
     },
     {
+      "id": "kb-szgk",
+      "title": "三支一扶 · 综合知识与职业能力测验 · 2013–2019",
+      "papers": 15,
+      "questions": 952,
+      "unique": 952,
+      "images": 33,
+      "sha256": "13c7c56f61726cf45f9ce6713590a1a2e45725a706cc160be1b7e94051c04b58",
+      "sources": [
+        {
+          "name": "山西19·4772卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1562758555504772"
+        },
+        {
+          "name": "山西19·4772答",
+          "url": "https://gwy.gkzhenti.cn/answer/1562758555504772"
+        },
+        {
+          "name": "山西17·6135卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509501656135"
+        },
+        {
+          "name": "山西17·6135答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509501656135"
+        },
+        {
+          "name": "青海17·2120卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1525952862120"
+        },
+        {
+          "name": "青海17·2120答",
+          "url": "https://gwy.gkzhenti.cn/answer/1525952862120"
+        },
+        {
+          "name": "吉林17·9570卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1525953309570"
+        },
+        {
+          "name": "吉林17·9570答",
+          "url": "https://gwy.gkzhenti.cn/answer/1525953309570"
+        },
+        {
+          "name": "安徽16·4042卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509501924042"
+        },
+        {
+          "name": "安徽16·4042答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509501924042"
+        },
+        {
+          "name": "山西16·2386卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509504772386"
+        },
+        {
+          "name": "山西16·2386答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509504772386"
+        },
+        {
+          "name": "甘肃16·5658卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509504885658"
+        },
+        {
+          "name": "甘肃16·5658答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509504885658"
+        },
+        {
+          "name": "湖南16·7531卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509505277531"
+        },
+        {
+          "name": "湖南16·7531答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509505277531"
+        },
+        {
+          "name": "山东16·8991卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509505818991"
+        },
+        {
+          "name": "山东16·8991答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509505818991"
+        },
+        {
+          "name": "天津16·1495卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1525954371495"
+        },
+        {
+          "name": "天津16·1495答",
+          "url": "https://gwy.gkzhenti.cn/answer/1525954371495"
+        },
+        {
+          "name": "山东16·9804卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1562758555509804"
+        },
+        {
+          "name": "山东16·9804答",
+          "url": "https://gwy.gkzhenti.cn/answer/1562758555509804"
+        },
+        {
+          "name": "山东15·6961卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509505846961"
+        },
+        {
+          "name": "山东15·6961答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509505846961"
+        },
+        {
+          "name": "山东15·9854卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1562758555509854"
+        },
+        {
+          "name": "山东15·9854答",
+          "url": "https://gwy.gkzhenti.cn/answer/1562758555509854"
+        },
+        {
+          "name": "安徽14·1047卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509505881047"
+        },
+        {
+          "name": "安徽14·1047答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509505881047"
+        },
+        {
+          "name": "河南13·2142卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1509505902142"
+        },
+        {
+          "name": "河南13·2142答",
+          "url": "https://gwy.gkzhenti.cn/answer/1509505902142"
+        }
+      ]
+    },
+    {
       "id": "kb-zy-a",
       "title": "事业单位综应 A类 · 2015–2025",
       "papers": 23,
