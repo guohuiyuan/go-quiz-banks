@@ -2,7 +2,7 @@
 
 [浏览题库书架](https://guohuiyuan.github.io/go-quiz-banks/catalog/) · [下载知晴](https://github.com/guohuiyuan/go-quiz/releases) · [制作题库](docs/FORMAT.md) · [下载建库模板](https://guohuiyuan.github.io/go-quiz-banks/starter.zip)
 
-在书架中按学科、题库名或章节搜索，查看去重题数、试卷与难度分布。在线练习进度按题库保存在当前浏览器。
+书架共 30 本、54,822 题。其中 6 本可以直接在线练习，另 24 本可从夸克下载后导入知晴。可按学科、题库名或章节搜索，查看去重题数、试卷与难度分布。在线练习进度按题库保存在当前浏览器。
 
 ## 夸克网盘题库
 
@@ -109,7 +109,7 @@ python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.z
 
 ## 导入知晴
 
-GitHub Release 首次启动为空库。点「导入 → 链接导入」，粘贴仓库首页链接，点「一键导入」即可加载全部题库。GitHub 直连不畅时可以切换镜像。
+GitHub Release 首次启动为空库。点「导入 → 链接导入」，粘贴仓库首页链接，点「一键导入」即可加载主分支的 4 本题库（行测、哈工大复试和两本初中题库）。英语一、英语二可从上方在线书架下载 ZIP，其他考研分科请用上表中的夸克链接。GitHub 直连不畅时可以切换镜像。
 
 ```text
 https://github.com/guohuiyuan/go-quiz-banks
