@@ -2684,6 +2684,33 @@
       ]
     },
     {
+      "id": "kb-hbold",
+      "title": "省考申论 · 河南与湖北早年卷 · 2006–2011",
+      "papers": 11,
+      "questions": 39,
+      "unique": 39,
+      "images": 0,
+      "sha256": "f6b42afcefaf0a9e377f853e549b622333d52d403131666f3a5285b7ae8b9892",
+      "sources": [
+        {
+          "name": "湖北历年题本",
+          "url": "https://pan.quark.cn/s/d00df3c2f126"
+        },
+        {
+          "name": "河南历年题本",
+          "url": "https://pan.quark.cn/s/ad373271a84a"
+        },
+        {
+          "name": "湖北考后报道",
+          "url": "https://edu.sina.com.cn/official/2007-09-09/172999972.shtml"
+        },
+        {
+          "name": "河南考题回顾",
+          "url": "https://edu.sina.com.cn/official/2008-07-09/1731153546.shtml"
+        }
+      ]
+    },
+    {
       "id": "kb-sl26",
       "title": "省考申论 · 湖北、新疆与云南补卷 · 2026",
       "papers": 4,
