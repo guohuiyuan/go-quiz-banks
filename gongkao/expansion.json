@@ -966,6 +966,29 @@
       ]
     },
     {
+      "id": "kb-bt16",
+      "title": "省考申论 · 新疆兵团联考 · 2016",
+      "papers": 1,
+      "questions": 4,
+      "unique": 4,
+      "images": 0,
+      "sha256": "ac580d1cd402f19fa835c9e1beff0d67d583cc1177bb7bdd7041fc154c0687c3",
+      "sources": [
+        {
+          "name": "材料与题本",
+          "url": "https://www.woaizhenti.com/paper/1472118111120"
+        },
+        {
+          "name": "题目对照",
+          "url": "https://blog.sina.com.cn/s/blog_56fad4b60102x1qu.html"
+        },
+        {
+          "name": "作答要求对照",
+          "url": "https://blog.sina.com.cn/s/blog_56fad4b60102x1qw.html"
+        }
+      ]
+    },
+    {
       "id": "kb-sladd",
       "title": "省考申论 · 江苏与云南补卷 · 2022–2026",
       "papers": 3,
@@ -1116,6 +1139,33 @@
         {
           "name": "题量对照",
           "url": "https://gk.zzxytech.com/zhenti/paper/cmpnojamp0000x6yn29of34k7"
+        }
+      ]
+    },
+    {
+      "id": "kb-sq2",
+      "title": "社区工作者 · 抚州与邵武客观题 · 2018–2020",
+      "papers": 2,
+      "questions": 139,
+      "unique": 139,
+      "images": 0,
+      "sha256": "00c5ca247d4c15505d1ad5950186651962fd3d85a0047f2976416bd23e9e190c",
+      "sources": [
+        {
+          "name": "江西抚州题本",
+          "url": "https://www.woaizhenti.com/paper/1625569902131"
+        },
+        {
+          "name": "江西抚州答案",
+          "url": "https://www.woaizhenti.com/answer/1625569902131"
+        },
+        {
+          "name": "福建邵武题本",
+          "url": "https://www.woaizhenti.com/paper/1625569883239"
+        },
+        {
+          "name": "福建邵武答案",
+          "url": "https://www.woaizhenti.com/answer/1625569883239"
         }
       ]
     },
