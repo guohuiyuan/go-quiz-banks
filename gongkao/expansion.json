@@ -404,7 +404,7 @@
       "questions": 1070,
       "unique": 1070,
       "images": 0,
-      "sha256": "fb58dad0e30eaae3e810179dac9191bbb49ed520be5011ac2a3dfd6ac74d4c37",
+      "sha256": "3545b39e3775406b62d725ffe33b454e07803e3f46ab8498d264a12a5d429d06",
       "sources": [
         {
           "name": "四川历年真题",
@@ -662,6 +662,25 @@
       ]
     },
     {
+      "id": "kb-sczback",
+      "title": "事业单位职测 · 泸州成都异答复核补录 · 2018–2019",
+      "papers": 2,
+      "questions": 2,
+      "unique": 2,
+      "images": 0,
+      "sha256": "c33c3c405755eef820ae854e768decb5bab3cee18675a66499883dddb0403e2d",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "四川历年题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
       "id": "kb-zhirec",
       "title": "事业单位职测 · 陕西分类及地方招聘补卷 · 2015–2026",
       "papers": 14,
@@ -879,13 +898,36 @@
       ]
     },
     {
+      "id": "kb-scback",
+      "title": "公共基础知识 · 四川异答复核补录 · 2015",
+      "papers": 1,
+      "questions": 16,
+      "unique": 16,
+      "images": 0,
+      "sha256": "0d803f0ba20dc824f9cf02eb20a8cd545cf1c454b19b388f7378b2e550ae4b07",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "四川历年题",
+          "url": "https://github.com/youxingzhe/syb-tiku"
+        },
+        {
+          "name": "人事管理条例",
+          "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=414"
+        }
+      ]
+    },
+    {
       "id": "kb-scgj-1",
       "title": "公共基础知识 · 四川补卷 · 2013–2019 (1)",
       "papers": 68,
-      "questions": 3862,
-      "unique": 3862,
+      "questions": 3829,
+      "unique": 3829,
       "images": 0,
-      "sha256": "a503ecfb04bb3b9ff2ffdc01fc2d133982a22148525443bca765c10bee7c47e8",
+      "sha256": "4fa6fae3bb220533caab6ebc3d269128fd63e9b859fc560a5b7978bdaf8b0536",
       "sources": [
         {
           "name": "四川历年真题",
@@ -897,10 +939,10 @@
       "id": "kb-scgj-2",
       "title": "公共基础知识 · 四川补卷 · 2019–2022 (2)",
       "papers": 7,
-      "questions": 447,
-      "unique": 447,
+      "questions": 442,
+      "unique": 442,
       "images": 0,
-      "sha256": "f4ed0dc13b0d411a920054e9ce38f09c915fe488484e5ad8dd0e8905ef658a26",
+      "sha256": "e3ab5e9fe09a83dda842d982fce82e631b5ebd4a1ed0bf2eb189f191eafbce27",
       "sources": [
         {
           "name": "四川历年真题",
