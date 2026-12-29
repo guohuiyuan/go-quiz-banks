@@ -1500,6 +1500,21 @@
       ]
     },
     {
+      "id": "kb-reg",
+      "title": "公务员面试 · 金管局、银保监与证券监管岗 · 2019–2024",
+      "papers": 15,
+      "questions": 84,
+      "unique": 84,
+      "images": 0,
+      "sha256": "24d2d01b95b8413baefd796c768c578357d1214cfa101ce696a02b1b5f1a103c",
+      "sources": [
+        {
+          "name": "国考面试册",
+          "url": "https://static.32xueyuan.com/zq/u/cms/www/202501/15101827s5kp.pdf"
+        }
+      ]
+    },
+    {
       "id": "kb-gazy",
       "title": "公安招警 · 公安专业知识 · 2024",
       "papers": 1,
