@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **106 本、96,605 题次**，按题目 ID 合并后有 **96,587 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **107 本、97,152 题次**，按题目 ID 合并后有 **97,134 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 **链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
 
@@ -23,7 +23,7 @@
 | [公务员面试](#公务员面试) | 5 | 123 |
 | [三支一扶](#三支一扶) | 5 | 1,745 |
 | [军队文职](#军队文职) | 10 | 3,864 |
-| [教师招聘](#教师招聘) | 10 | 6,760 |
+| [教师招聘](#教师招聘) | 11 | 7,307 |
 | [社区工作者](#社区工作者) | 4 | 1,022 |
 | [金融监管](#金融监管) | 5 | 139 |
 | [证监会](#证监会) | 5 | 369 |
@@ -161,6 +161,7 @@
 | 教师招聘 · 山东教育基础知识 · 2016–2020 | 3,164 | 60 | [东营](https://pan.quark.cn/s/40c9341d3eda) · [滨州](https://pan.quark.cn/s/0793b444ec83) · [济南](https://pan.quark.cn/s/a9efab01bd8a) · [临沂](https://pan.quark.cn/s/200d14e14788) · [烟台](https://pan.quark.cn/s/dc58293c4d2e) · [泰安](https://pan.quark.cn/s/b422cc4b452c) · [淄博](https://pan.quark.cn/s/7c9ca2d35d49) · [德州](https://pan.quark.cn/s/b9a91e2aa74a) · [济宁](https://pan.quark.cn/s/74ffff432947) · [菏泽](https://pan.quark.cn/s/9221256707ab) | kb-sdearly |
 | 教师招聘 · 山东教育基础知识 · 2021–2023 | 1,095 | 29 | [东营](https://pan.quark.cn/s/40c9341d3eda) · [滨州](https://pan.quark.cn/s/0793b444ec83) · [济南](https://pan.quark.cn/s/a9efab01bd8a) · [临沂](https://pan.quark.cn/s/200d14e14788) · [泰安](https://pan.quark.cn/s/b422cc4b452c) · [德州](https://pan.quark.cn/s/b9a91e2aa74a) · [济宁](https://pan.quark.cn/s/74ffff432947) · [菏泽](https://pan.quark.cn/s/9221256707ab) | kb-sdlate |
 | 教师招聘 · 教育综合知识 · 2025 | 50 | 1 | [安徽中学卷](https://www.shichuedu.com/d/file/file/2025-04-02/25%E5%B9%B4%E4%B8%AD%E5%AD%A6%E6%95%99%E7%BB%BC%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88-%E5%B8%88%E5%87%BA1743566033.pdf) | kb-ahjs |
+| 教师招聘 · 河南特岗教育综合知识 · 2009–2022 | 547 | 14 | [河南特岗2012真题](https://www.yeyulingfeng.com/wendang/91820026.html) · [河南特岗2012答案](https://www.yeyulingfeng.com/wendang/91820030.html) · [河南特岗2013真题](https://www.yeyulingfeng.com/wendang/91820088.html) · [河南特岗2013答案](https://www.yeyulingfeng.com/wendang/91820093.html) · [河南特岗2014真题](https://www.yeyulingfeng.com/wendang/91820550.html) · [河南特岗2014答案](https://www.yeyulingfeng.com/wendang/91820554.html) · [河南特岗2015真题](https://www.yeyulingfeng.com/wendang/91821116.html) · [河南特岗2015答案](https://www.yeyulingfeng.com/wendang/91821119.html) · [河南特岗2016真题](https://www.yeyulingfeng.com/wendang/91821965.html) · [河南特岗2016答案](https://www.yeyulingfeng.com/wendang/91821969.html) · [河南特岗2017真题](https://www.yeyulingfeng.com/wendang/91823241.html) · [河南特岗2017答案](https://www.yeyulingfeng.com/wendang/91823245.html) · [河南特岗2018真题](https://www.yeyulingfeng.com/wendang/91825455.html) · [河南特岗2018答案](https://www.yeyulingfeng.com/wendang/91825461.html) · [河南特岗2019真题](https://www.yeyulingfeng.com/wendang/91827316.html) · [河南特岗2019答案](https://www.yeyulingfeng.com/wendang/91827321.html) · [河南特岗2020真题](https://www.yeyulingfeng.com/wendang/91830101.html) · [河南特岗2020答案](https://www.yeyulingfeng.com/wendang/91830108.html) · [河南特岗2021真题](https://www.yeyulingfeng.com/wendang/91832016.html) · [河南特岗2021答案](https://www.yeyulingfeng.com/wendang/91832020.html) · [河南特岗2022真题](https://www.yeyulingfeng.com/wendang/91833102.html) · [河南特岗2022答案](https://www.yeyulingfeng.com/wendang/91833116.html) · [河南特岗合编](https://www.yeyulingfeng.com/wendang/91845563.html) | kb-tghn |
 | 教师招聘 · 湖北数学 · 2019–2023 | 104 | 10 | [数学卷与解析](https://pan.quark.cn/s/cccaef6eec90) | kb-hbsx |
 | 教师招聘 · 湖北综合知识 · 2019–2023 | 145 | 5 | [综合知识卷与解析](https://pan.quark.cn/s/47946b0d134d) | kb-hbzh |
 | 教师招聘 · 湖北英语 · 2019–2023 | 78 | 8 | [英语卷与解析](https://pan.quark.cn/s/ad906ebc7209) | kb-hbyy |
@@ -228,6 +229,7 @@
 - 安徽公务员面试 2023–2025 年，22 组共 85 道题，包含县乡与选调生、执法岗、非乡镇和结构化小组。学法活动一题在同日两套回忆卷重复，合并收录。三题另拟作答，余题附机构参考解析。
 - 选调生笔试新增北京 2020、江苏 2024–2025、山东 2014–2015 和 2023 年共 362 题。排除占位、已有同题和选项口径不明的题，部分数量关系题另附复算。
 - 旧行测题位另对照公开真题库 66 份回忆卷。40 份原卷的同号题对照匹配率超过 80%，这些原卷的 199 个未补题位在对应版本中仍有缺文标记。其余卷别未按相同题号强行补入。
+- 河南特岗教师招聘 2009–2022 年按合编题型和逐年试卷核查，收录 547 题。2015 年第 1 题合编 D 改 B。2012 年按合编标分合计 140 分，未按其他年份补分。复查表保留重复及待查项。
 - 三支一扶河南 2013、2015–2019 年选录 440 题，甘肃、湖南 2023 年分别选录 28 题、23 题。河南 2013 年答案页重复的第 41–49 题仅计一次。甘肃卷的多选和判断按全卷顺序从 71、91 开始编号，原资料缺项与异答未收录。
 - 社区工作者客观题按抚州、邵武原卷选录 139 题。分数及百分比小图已逐项转写，数字推理 10 题另写解析。邵武第 9、26 题的判分取决于理论或设备口径，另有 5 题在现有库中，均未重复收录。
 - [夸克西藏卷合集](https://pan.quark.cn/s/0aff74d1c667)中，标为 2018 年申论的正文为国考模拟题，另有多份题面与其他地区或年份相同。待卷别核实后再收录。

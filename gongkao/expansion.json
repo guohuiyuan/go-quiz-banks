@@ -2272,6 +2272,109 @@
       ]
     },
     {
+      "id": "kb-tghn",
+      "title": "教师招聘 · 河南特岗教育综合知识 · 2009–2022",
+      "papers": 14,
+      "questions": 547,
+      "unique": 547,
+      "images": 0,
+      "sha256": "190d41375ed5672ed89fd170c777e6a9042d29899da21f3bbce3644b8d5f889f",
+      "sources": [
+        {
+          "name": "河南特岗2012真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91820026.html"
+        },
+        {
+          "name": "河南特岗2012答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91820030.html"
+        },
+        {
+          "name": "河南特岗2013真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91820088.html"
+        },
+        {
+          "name": "河南特岗2013答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91820093.html"
+        },
+        {
+          "name": "河南特岗2014真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91820550.html"
+        },
+        {
+          "name": "河南特岗2014答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91820554.html"
+        },
+        {
+          "name": "河南特岗2015真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91821116.html"
+        },
+        {
+          "name": "河南特岗2015答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91821119.html"
+        },
+        {
+          "name": "河南特岗2016真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91821965.html"
+        },
+        {
+          "name": "河南特岗2016答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91821969.html"
+        },
+        {
+          "name": "河南特岗2017真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91823241.html"
+        },
+        {
+          "name": "河南特岗2017答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91823245.html"
+        },
+        {
+          "name": "河南特岗2018真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91825455.html"
+        },
+        {
+          "name": "河南特岗2018答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91825461.html"
+        },
+        {
+          "name": "河南特岗2019真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91827316.html"
+        },
+        {
+          "name": "河南特岗2019答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91827321.html"
+        },
+        {
+          "name": "河南特岗2020真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91830101.html"
+        },
+        {
+          "name": "河南特岗2020答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91830108.html"
+        },
+        {
+          "name": "河南特岗2021真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91832016.html"
+        },
+        {
+          "name": "河南特岗2021答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91832020.html"
+        },
+        {
+          "name": "河南特岗2022真题",
+          "url": "https://www.yeyulingfeng.com/wendang/91833102.html"
+        },
+        {
+          "name": "河南特岗2022答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91833116.html"
+        },
+        {
+          "name": "河南特岗合编",
+          "url": "https://www.yeyulingfeng.com/wendang/91845563.html"
+        }
+      ]
+    },
+    {
       "id": "kb-hbsx",
       "title": "教师招聘 · 湖北数学 · 2019–2023",
       "papers": 10,
