@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **85 本、87,694 题次**，按题目 ID 合并后有 **87,683 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **87 本、88,869 题次**，按题目 ID 合并后有 **88,858 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 **链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
 
@@ -15,14 +15,14 @@
 | 分类 | 本数 | 题数 |
 | --- | ---: | ---: |
 | [省考行测与申论补卷](#省考行测与申论补卷) | 7 | 391 |
-| [公安招警](#公安招警) | 3 | 963 |
+| [公安招警](#公安招警) | 4 | 1,731 |
 | [选调生](#选调生) | 6 | 262 |
 | [事业单位职测](#事业单位职测) | 16 | 43,050 |
 | [事业单位综应](#事业单位综应) | 6 | 1,774 |
 | [公共基础知识](#公共基础知识) | 8 | 27,321 |
 | [公务员面试](#公务员面试) | 4 | 38 |
 | [三支一扶](#三支一扶) | 3 | 302 |
-| [军队文职](#军队文职) | 5 | 2,313 |
+| [军队文职](#军队文职) | 6 | 2,720 |
 | [教师招聘](#教师招聘) | 10 | 6,760 |
 | [社区工作者](#社区工作者) | 3 | 359 |
 | [金融监管](#金融监管) | 5 | 139 |
@@ -47,6 +47,7 @@
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
 | 公安招警 · 公安专业知识 · 2024 | 100 | 1 | [公安专业知识](https://static.32xueyuan.com/zq/u/cms/www/202411/29084224od87.pdf) | kb-gazy |
+| 公安招警 · 公安专业科目与基础知识 · 2016–2019 | 768 | 11 | [公安院校19卷](https://www.woaizhenti.com/paper/1551420886219) · [公安院校19答](https://www.woaizhenti.com/answer/1551420886219) · [国考19卷](https://www.woaizhenti.com/paper/1551420966454) · [国考19答](https://www.woaizhenti.com/answer/1551420966454) · [浙江18卷](https://www.woaizhenti.com/paper/1525952785612) · [浙江18答](https://www.woaizhenti.com/answer/1525952785612) · [联考18卷](https://www.woaizhenti.com/paper/1525952827984) · [联考18答](https://www.woaizhenti.com/answer/1525952827984) · [辽宁18卷](https://www.woaizhenti.com/paper/1551420778041) · [辽宁18答](https://www.woaizhenti.com/answer/1551420778041) · [江苏17甲卷](https://www.woaizhenti.com/paper/1509517437705) · [江苏17甲答](https://www.woaizhenti.com/answer/1509517437705) · [联考17卷](https://www.woaizhenti.com/paper/1509524466403) · [联考17答](https://www.woaizhenti.com/answer/1509524466403) · [辽宁17卷](https://www.woaizhenti.com/paper/1509524541915) · [辽宁17答](https://www.woaizhenti.com/answer/1509524541915) · [江苏17乙卷](https://www.woaizhenti.com/paper/1509524570954) · [江苏17乙答](https://www.woaizhenti.com/answer/1509524570954) · [国考17卷](https://www.woaizhenti.com/paper/1509524614236) · [国考17答](https://www.woaizhenti.com/answer/1509524614236) · [联考16卷](https://www.woaizhenti.com/paper/1509524658973) · [联考16答](https://www.woaizhenti.com/answer/1509524658973) · [河南16卷](https://www.woaizhenti.com/paper/1509524684525) · [河南16答](https://www.woaizhenti.com/answer/1509524684525) | kb-gaold |
 | 公安招警 · 北京公安专业科目 · 2019 | 100 | 1 | [原卷及解析](https://github.com/Yaoyuan-Zhang319/AdministrativeAptitudeTest/blob/1896de17764058dc1199d668edbf9f7e96cbc77a/%E7%9C%81%E8%80%83%E4%BB%A5%E5%8F%8A%E5%B8%82%E8%80%83/%E5%8C%97%E4%BA%AC%E5%B8%82%E8%80%83%EF%BC%88%E7%AD%94%E6%A1%88%E9%99%84%E5%9C%A8%E6%9C%80%E5%90%8E%E9%9D%A2%EF%BC%89/2019%E5%B9%B4%E5%8C%97%E4%BA%AC%E5%B8%82%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95%E3%80%8A%E5%85%AC%E5%AE%89%E4%B8%93%E4%B8%9A%E7%A7%91%E7%9B%AE%E3%80%8B%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf) | kb-bjga19 |
 | 公安招警 · 地方招录 · 2007–2026 | 763 | 17 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-ga |
 
@@ -132,6 +133,7 @@
 | 军队文职 · 专业科目 · 2019–2020 (ba) | 528 | 8 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-ba |
 | 军队文职 · 专业科目 · 2020–2022 (bb) | 506 | 9 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-bb |
 | 军队文职 · 公共科目 · 2024–2026 | 228 | 3 | [公共科目](https://github.com/asinego0-svg/jundui-wenzhi-quiz) | kb-jw |
+| 军队文职 · 公共科目历年选录 · 2021–2023 | 407 | 5 | [统考23卷](https://www.woaizhenti.com/paper/1683024960895) · [统考23答](https://www.woaizhenti.com/answer/1683024960895) · [统考22卷](https://www.woaizhenti.com/paper/1644839389142) · [统考22答](https://www.woaizhenti.com/answer/1644839389142) · [津郑22卷](https://www.woaizhenti.com/paper/1661056210179) · [津郑22答](https://www.woaizhenti.com/answer/1661056210179) · [统考21卷](https://www.woaizhenti.com/paper/1629723804027) · [统考21答](https://www.woaizhenti.com/answer/1629723804027) · [皖辽21卷](https://www.woaizhenti.com/paper/1629723804572) · [皖辽21答](https://www.woaizhenti.com/answer/1629723804572) | kb-jwold |
 
 ### 教师招聘
 
@@ -194,6 +196,7 @@
 
 - [山东教招](https://sjds.net/653273.html)按原题、答案表、解析三份 PDF 对照，合并重复题。滨州邹平 2018 年两版同题给出 C 和 D，未计入。[湖北教招](https://sjds.net/584968.html)按年级、学科和题号对照，数学题保留原图。安徽选录附整理者补充讲解。
 - 事业单位综应地方卷仅保留 2014–2025 年能对应卷名的 353 道题。上游另有 81 道标为 2026 补充题库的写作、实务与案例题，未标明具体试卷，已移入本机待核区，不计入真题。
+- 公安 2016–2019 年 11 份卷选录 768 题，军队文职公共科目 2021–2023 年 5 份卷选录 407 题。核对题号、选项和公开答案表，保留原题图。江苏公安 2017 年两份同卷合并。缺少共用材料的题组、题型与参考答案冲突的题目均暂缓。这批来源没有公开的分步解析。
 - 社区工作者客观题按抚州、邵武原卷选录 139 题。分数及百分比小图已逐项转写，数字推理 10 题另写解析。邵武第 9、26 题的判分取决于理论或设备口径，另有 5 题在现有库中，均未重复收录。
 - [夸克西藏卷合集](https://pan.quark.cn/s/0aff74d1c667)中，标为 2018 年申论的正文为国考模拟题，另有多份题面与其他地区或年份相同。待卷别核实后再收录。
 - 2019 年北京公安专业科目 100 题逐项比对随卷答案表与解析结论。2023 年广东定向选调思维卷保留 96 题，原卷第 19 题与第 1 题重复，第 75 题残缺，第 76、96 题有歧义。综合行政卷保留 99 题，第 85 题条件存疑。扫描题本和解析按原题号配对。

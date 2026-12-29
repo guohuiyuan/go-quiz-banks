@@ -609,6 +609,113 @@
       ]
     },
     {
+      "id": "kb-gaold",
+      "title": "公安招警 · 公安专业科目与基础知识 · 2016–2019",
+      "papers": 11,
+      "questions": 768,
+      "unique": 768,
+      "images": 117,
+      "sha256": "5884f641499362aa822924e5e064a18f6c71b431a5ee8547bfa73defe338e48b",
+      "sources": [
+        {
+          "name": "公安院校19卷",
+          "url": "https://www.woaizhenti.com/paper/1551420886219"
+        },
+        {
+          "name": "公安院校19答",
+          "url": "https://www.woaizhenti.com/answer/1551420886219"
+        },
+        {
+          "name": "国考19卷",
+          "url": "https://www.woaizhenti.com/paper/1551420966454"
+        },
+        {
+          "name": "国考19答",
+          "url": "https://www.woaizhenti.com/answer/1551420966454"
+        },
+        {
+          "name": "浙江18卷",
+          "url": "https://www.woaizhenti.com/paper/1525952785612"
+        },
+        {
+          "name": "浙江18答",
+          "url": "https://www.woaizhenti.com/answer/1525952785612"
+        },
+        {
+          "name": "联考18卷",
+          "url": "https://www.woaizhenti.com/paper/1525952827984"
+        },
+        {
+          "name": "联考18答",
+          "url": "https://www.woaizhenti.com/answer/1525952827984"
+        },
+        {
+          "name": "辽宁18卷",
+          "url": "https://www.woaizhenti.com/paper/1551420778041"
+        },
+        {
+          "name": "辽宁18答",
+          "url": "https://www.woaizhenti.com/answer/1551420778041"
+        },
+        {
+          "name": "江苏17甲卷",
+          "url": "https://www.woaizhenti.com/paper/1509517437705"
+        },
+        {
+          "name": "江苏17甲答",
+          "url": "https://www.woaizhenti.com/answer/1509517437705"
+        },
+        {
+          "name": "联考17卷",
+          "url": "https://www.woaizhenti.com/paper/1509524466403"
+        },
+        {
+          "name": "联考17答",
+          "url": "https://www.woaizhenti.com/answer/1509524466403"
+        },
+        {
+          "name": "辽宁17卷",
+          "url": "https://www.woaizhenti.com/paper/1509524541915"
+        },
+        {
+          "name": "辽宁17答",
+          "url": "https://www.woaizhenti.com/answer/1509524541915"
+        },
+        {
+          "name": "江苏17乙卷",
+          "url": "https://www.woaizhenti.com/paper/1509524570954"
+        },
+        {
+          "name": "江苏17乙答",
+          "url": "https://www.woaizhenti.com/answer/1509524570954"
+        },
+        {
+          "name": "国考17卷",
+          "url": "https://www.woaizhenti.com/paper/1509524614236"
+        },
+        {
+          "name": "国考17答",
+          "url": "https://www.woaizhenti.com/answer/1509524614236"
+        },
+        {
+          "name": "联考16卷",
+          "url": "https://www.woaizhenti.com/paper/1509524658973"
+        },
+        {
+          "name": "联考16答",
+          "url": "https://www.woaizhenti.com/answer/1509524658973"
+        },
+        {
+          "name": "河南16卷",
+          "url": "https://www.woaizhenti.com/paper/1509524684525"
+        },
+        {
+          "name": "河南16答",
+          "url": "https://www.woaizhenti.com/answer/1509524684525"
+        }
+      ]
+    },
+    {
       "id": "kb-bjga19",
       "title": "公安招警 · 北京公安专业科目 · 2019",
       "papers": 1,
@@ -733,6 +840,57 @@
         {
           "name": "公共科目",
           "url": "https://github.com/asinego0-svg/jundui-wenzhi-quiz"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwold",
+      "title": "军队文职 · 公共科目历年选录 · 2021–2023",
+      "papers": 5,
+      "questions": 407,
+      "unique": 407,
+      "images": 104,
+      "sha256": "5027ecbae87e482de47c51dc1450de344509e653678031f798c3764496e19f63",
+      "sources": [
+        {
+          "name": "统考23卷",
+          "url": "https://www.woaizhenti.com/paper/1683024960895"
+        },
+        {
+          "name": "统考23答",
+          "url": "https://www.woaizhenti.com/answer/1683024960895"
+        },
+        {
+          "name": "统考22卷",
+          "url": "https://www.woaizhenti.com/paper/1644839389142"
+        },
+        {
+          "name": "统考22答",
+          "url": "https://www.woaizhenti.com/answer/1644839389142"
+        },
+        {
+          "name": "津郑22卷",
+          "url": "https://www.woaizhenti.com/paper/1661056210179"
+        },
+        {
+          "name": "津郑22答",
+          "url": "https://www.woaizhenti.com/answer/1661056210179"
+        },
+        {
+          "name": "统考21卷",
+          "url": "https://www.woaizhenti.com/paper/1629723804027"
+        },
+        {
+          "name": "统考21答",
+          "url": "https://www.woaizhenti.com/answer/1629723804027"
+        },
+        {
+          "name": "皖辽21卷",
+          "url": "https://www.woaizhenti.com/paper/1629723804572"
+        },
+        {
+          "name": "皖辽21答",
+          "url": "https://www.woaizhenti.com/answer/1629723804572"
         }
       ]
     },
