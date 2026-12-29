@@ -2828,6 +2828,65 @@
       ]
     },
     {
+      "id": "kb-xdgs",
+      "title": "选调生 · 北京江苏山东笔试 · 2014–2025",
+      "papers": 6,
+      "questions": 362,
+      "unique": 362,
+      "images": 125,
+      "sha256": "ae3c07030c7359da398f4bd1fe9778d78542d587d27ff64455ff60029e608dc1",
+      "sources": [
+        {
+          "name": "北京20·6045卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1727924076045"
+        },
+        {
+          "name": "北京20·6045答",
+          "url": "https://gwy.gkzhenti.cn/answer/1727924076045"
+        },
+        {
+          "name": "江苏25·1356卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1767342831356"
+        },
+        {
+          "name": "江苏25·1356答",
+          "url": "https://gwy.gkzhenti.cn/answer/1767342831356"
+        },
+        {
+          "name": "江苏24·1055卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1767342831055"
+        },
+        {
+          "name": "江苏24·1055答",
+          "url": "https://gwy.gkzhenti.cn/answer/1767342831055"
+        },
+        {
+          "name": "山东23·8066卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1727924078066"
+        },
+        {
+          "name": "山东23·8066答",
+          "url": "https://gwy.gkzhenti.cn/answer/1727924078066"
+        },
+        {
+          "name": "山东15·0057卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1663252210057"
+        },
+        {
+          "name": "山东15·0057答",
+          "url": "https://gwy.gkzhenti.cn/answer/1663252210057"
+        },
+        {
+          "name": "山东14·9946卷",
+          "url": "https://gwy.gkzhenti.cn/paper/1663252209946"
+        },
+        {
+          "name": "山东14·9946答",
+          "url": "https://gwy.gkzhenti.cn/answer/1663252209946"
+        }
+      ]
+    },
+    {
       "id": "kb-sdxd",
       "title": "选调生 · 山东专额综合能力测验 · 2025",
       "papers": 1,
