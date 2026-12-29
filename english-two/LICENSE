@@ -1,0 +1,36 @@
+本地个人复习使用，原卷、题解与素材权利归相应权利人。原件来自夸克资料汇编，含非官方回忆版，新增题目未核实公开再分发许可。
+保留 CHNragdoll/anki-pipeline 上游资料权利。仅作个人学习核对，未经授权不得再分发。
+
+上游项目许可（不扩大第三方试题和题解的授权范围）
+MIT License
+
+Copyright (c) 2026 CHNragdoll
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Fantasia1999/kaoyanzhenti 的原卷与题图仅供本地核对，权利归原权利人。补充译文和范文仅供自评。
+英语原库声明
+NOASSERTION 仅在已获授权的个人或局域网范围内使用；再分发前请确认原始内容许可。
+许可证状态：NOASSERTION。
+本包用于英语刷题机的个人或已获授权局域网题库同步；向其他范围再分发前，请自行确认原始内容许可。
+
+以上保留英语刷题机原包的许可声明。原题、答案及原有智能标注归原权利人所有。
+本项目经确认提供公开下载，不向下载者转授原始内容的再分发许可。
+guohuiyuan 独立创作且有权授权的转换工具、编排、补充标注和说明采用 GNU AGPL v3（AGPL-3.0-only）。
+协议全文见 https://github.com/guohuiyuan/go-quiz-banks/blob/main/LICENSE
