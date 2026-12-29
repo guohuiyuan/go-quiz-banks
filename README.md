@@ -75,6 +75,10 @@ python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.z
 
 只处理命令中明确列出的文件。默认在用户目录 `Documents/知晴题库归档/批次名` 留存题库、同目录许可与说明，以及带 SHA-256 的 `links.json`。检查两份 README 的改动后再提交。不要提交登录信息、归档目录或新增大文件。
 
+## 国考与省考
+
+[考公分科目录和转换工具](gongkao/)覆盖行测、申论以及部分选调、招警试题。主资料可在本地生成 45 本、1,669 份试卷或选录，另有早年国考 PDF 资料索引。含回忆版、跨省联考重复题和缺题卷。仅供个人学习研究，原题及第三方解析未随本目录分发。
+
 ## 行测真题
 
 [直接练习](https://guohuiyuan.github.io/go-quiz-banks/practice/errrc-xingce/) · [下载 ZIP](https://github.com/guohuiyuan/go-quiz-banks/raw/refs/heads/main/xingce/errrc-xingce.zip) · [试卷目录与署名](xingce/) · [原许可](xingce/LICENSE)
