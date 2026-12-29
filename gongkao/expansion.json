@@ -563,13 +563,112 @@
       ]
     },
     {
+      "id": "kb-ztcl",
+      "title": "事业单位职测 · 地方卷材料题 · 2015–2026",
+      "papers": 11,
+      "questions": 158,
+      "unique": 158,
+      "images": 63,
+      "sha256": "6fd797730da01a25efaf5397b178fe79f3c03fc0bfe3683c59779e2700d19e0c",
+      "sources": [
+        {
+          "name": "陕西26·6574材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1781431536574"
+        },
+        {
+          "name": "陕西26·6574答",
+          "url": "https://www.woaizhenti.com/answer/1781431536574"
+        },
+        {
+          "name": "陕西26·7482材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1781431537482"
+        },
+        {
+          "name": "陕西26·7482答",
+          "url": "https://www.woaizhenti.com/answer/1781431537482"
+        },
+        {
+          "name": "江苏25·0203材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852750203"
+        },
+        {
+          "name": "江苏25·0203答",
+          "url": "https://www.woaizhenti.com/answer/1772852750203"
+        },
+        {
+          "name": "陕西25·1318材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852751318"
+        },
+        {
+          "name": "陕西25·1318答",
+          "url": "https://www.woaizhenti.com/answer/1772852751318"
+        },
+        {
+          "name": "陕西25·1419材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852751419"
+        },
+        {
+          "name": "陕西25·1419答",
+          "url": "https://www.woaizhenti.com/answer/1772852751419"
+        },
+        {
+          "name": "四川25·6373材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1781431536373"
+        },
+        {
+          "name": "四川25·6373答",
+          "url": "https://www.woaizhenti.com/answer/1781431536373"
+        },
+        {
+          "name": "广东20·6148材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1727924076148"
+        },
+        {
+          "name": "广东20·6148答",
+          "url": "https://www.woaizhenti.com/answer/1727924076148"
+        },
+        {
+          "name": "新疆19·6768材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852746768"
+        },
+        {
+          "name": "新疆19·6768答",
+          "url": "https://www.woaizhenti.com/answer/1772852746768"
+        },
+        {
+          "name": "新疆16·4748材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1510148634748"
+        },
+        {
+          "name": "新疆16·4748答",
+          "url": "https://www.woaizhenti.com/answer/1510148634748"
+        },
+        {
+          "name": "新疆16·1700材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1510148651700"
+        },
+        {
+          "name": "新疆16·1700答",
+          "url": "https://www.woaizhenti.com/answer/1510148651700"
+        },
+        {
+          "name": "广东15·1646材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1510142441646"
+        },
+        {
+          "name": "广东15·1646答",
+          "url": "https://www.woaizhenti.com/answer/1510142441646"
+        }
+      ]
+    },
+    {
       "id": "kb-zhirec",
       "title": "事业单位职测 · 陕西分类及地方招聘补卷 · 2015–2026",
       "papers": 14,
       "questions": 745,
       "unique": 745,
       "images": 70,
-      "sha256": "6022f28f24f7615237d07ab8ac16b192b84d4c6f9f2d4483f674a0d138f899b9",
+      "sha256": "0d134452c899aac7648e0cddf14b64a6158396b8397b472983631ad1287363dc",
       "sources": [
         {
           "name": "陕西A26卷",
@@ -682,6 +781,10 @@
         {
           "name": "广东卫生15答",
           "url": "https://www.woaizhenti.com/answer/1510142441646"
+        },
+        {
+          "name": "广东15·1646材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1510142441646"
         }
       ]
     },
@@ -1113,6 +1216,89 @@
       ]
     },
     {
+      "id": "kb-gjcl",
+      "title": "公共基础知识 · 地方招聘材料题 · 2019–2026",
+      "papers": 9,
+      "questions": 47,
+      "unique": 47,
+      "images": 48,
+      "sha256": "6f506f1b931bb836303de72f8845a2a6f067d48aa9fd4f50274b20eeffe4c057",
+      "sources": [
+        {
+          "name": "山东25·8991材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852748991"
+        },
+        {
+          "name": "山东25·8991答",
+          "url": "https://www.woaizhenti.com/answer/1772852748991"
+        },
+        {
+          "name": "四川19·7760材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1625569887760"
+        },
+        {
+          "name": "四川19·7760答",
+          "url": "https://www.woaizhenti.com/answer/1625569887760"
+        },
+        {
+          "name": "天津19·9068材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1625569889068"
+        },
+        {
+          "name": "天津19·9068答",
+          "url": "https://www.woaizhenti.com/answer/1625569889068"
+        },
+        {
+          "name": "四川26·8692材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1781431538692"
+        },
+        {
+          "name": "四川26·8692答",
+          "url": "https://www.woaizhenti.com/answer/1781431538692"
+        },
+        {
+          "name": "广东25·2531材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852752531"
+        },
+        {
+          "name": "广东25·2531答",
+          "url": "https://www.woaizhenti.com/answer/1772852752531"
+        },
+        {
+          "name": "四川25·2430材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1772852752430"
+        },
+        {
+          "name": "四川25·2430答",
+          "url": "https://www.woaizhenti.com/answer/1772852752430"
+        },
+        {
+          "name": "四川25·4353材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1746428264353"
+        },
+        {
+          "name": "四川25·4353答",
+          "url": "https://www.woaizhenti.com/answer/1746428264353"
+        },
+        {
+          "name": "四川25·3626材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1748833073626"
+        },
+        {
+          "name": "四川25·3626答",
+          "url": "https://www.woaizhenti.com/answer/1748833073626"
+        },
+        {
+          "name": "新疆20·2875材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1644839382875"
+        },
+        {
+          "name": "新疆20·2875答",
+          "url": "https://www.woaizhenti.com/answer/1644839382875"
+        }
+      ]
+    },
+    {
       "id": "kb-jgxd",
       "title": "公共基础知识 · 选调与事业单位招聘选录 · 2021–2025",
       "papers": 4,
@@ -1373,6 +1559,89 @@
       ]
     },
     {
+      "id": "kb-gacl",
+      "title": "公安招警 · 辅警与公安招聘材料题 · 2016–2023",
+      "papers": 9,
+      "questions": 97,
+      "unique": 97,
+      "images": 104,
+      "sha256": "44ebf3f3abd881e2742aa26f268f0461ea2c8cc4345886513dd101a2ab1625ad",
+      "sources": [
+        {
+          "name": "广东23·1791材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1688689111791"
+        },
+        {
+          "name": "广东23·1791答",
+          "url": "https://www.woaizhenti.com/answer/1688689111791"
+        },
+        {
+          "name": "上海20·9390材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1625569899390"
+        },
+        {
+          "name": "上海20·9390答",
+          "url": "https://www.woaizhenti.com/answer/1625569899390"
+        },
+        {
+          "name": "地方19·4251材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1551422614251"
+        },
+        {
+          "name": "地方19·4251答",
+          "url": "https://www.woaizhenti.com/answer/1551422614251"
+        },
+        {
+          "name": "地方18·6818材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1525954476818"
+        },
+        {
+          "name": "地方18·6818答",
+          "url": "https://www.woaizhenti.com/answer/1525954476818"
+        },
+        {
+          "name": "贵州18·5439材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1551422775439"
+        },
+        {
+          "name": "贵州18·5439答",
+          "url": "https://www.woaizhenti.com/answer/1551422775439"
+        },
+        {
+          "name": "天津18·2494材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1551422982494"
+        },
+        {
+          "name": "天津18·2494答",
+          "url": "https://www.woaizhenti.com/answer/1551422982494"
+        },
+        {
+          "name": "内蒙古18·4717材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1551423034717"
+        },
+        {
+          "name": "内蒙古18·4717答",
+          "url": "https://www.woaizhenti.com/answer/1551423034717"
+        },
+        {
+          "name": "福建16·7025材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1509592337025"
+        },
+        {
+          "name": "福建16·7025答",
+          "url": "https://www.woaizhenti.com/answer/1509592337025"
+        },
+        {
+          "name": "上海23·1961材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1685967001961"
+        },
+        {
+          "name": "上海23·1961答",
+          "url": "https://www.woaizhenti.com/answer/1685967001961"
+        }
+      ]
+    },
+    {
       "id": "kb-gafj",
       "title": "公安招警 · 辅警及公安系统招聘 · 2016–2023",
       "papers": 10,
@@ -1543,6 +1812,65 @@
         {
           "name": "专业科目原卷",
           "url": "https://pan.quark.cn/s/0dbefa716e86"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwcl",
+      "title": "军队文职 · 会计管理与教育材料题 · 2022–2025",
+      "papers": 6,
+      "questions": 106,
+      "unique": 106,
+      "images": 23,
+      "sha256": "738ce9c80936443a9ee713c3d09d12347e63c240fef299a59ba4af8eca64c7f4",
+      "sources": [
+        {
+          "name": "地方25·7332材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1739531137332"
+        },
+        {
+          "name": "地方25·7332答",
+          "url": "https://www.woaizhenti.com/answer/1739531137332"
+        },
+        {
+          "name": "地方25·2699材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1743902342699"
+        },
+        {
+          "name": "地方25·2699答",
+          "url": "https://www.woaizhenti.com/answer/1743902342699"
+        },
+        {
+          "name": "地方25·2800材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1743902342800"
+        },
+        {
+          "name": "地方25·2800答",
+          "url": "https://www.woaizhenti.com/answer/1743902342800"
+        },
+        {
+          "name": "地方24·2065材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1706852972065"
+        },
+        {
+          "name": "地方24·2065答",
+          "url": "https://www.woaizhenti.com/answer/1706852972065"
+        },
+        {
+          "name": "地方23·0785材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1683024960785"
+        },
+        {
+          "name": "地方23·0785答",
+          "url": "https://www.woaizhenti.com/answer/1683024960785"
+        },
+        {
+          "name": "地方22·8282材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1675914908282"
+        },
+        {
+          "name": "地方22·8282答",
+          "url": "https://www.woaizhenti.com/answer/1675914908282"
         }
       ]
     },
@@ -2270,8 +2598,8 @@
       "papers": 10,
       "questions": 663,
       "unique": 663,
-      "images": 38,
-      "sha256": "4b1e0b58319e6b155019932df5b82a91ae4043e3ea316795f482ed013cae60cb",
+      "images": 63,
+      "sha256": "e0febb5999a20fedac5c570329b83612eeb3d971414dbfac827deffa18ce7b7c",
       "sources": [
         {
           "name": "芜湖21卷",
@@ -2352,6 +2680,10 @@
         {
           "name": "重庆17答",
           "url": "https://www.woaizhenti.com/answer/1525954639666"
+        },
+        {
+          "name": "山西21·6059材料",
+          "url": "https://gwy.gkzhenti.cn/paper/1644839386059"
         }
       ]
     },
