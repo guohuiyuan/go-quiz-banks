@@ -32,6 +32,29 @@
       ]
     },
     {
+      "id": "kb-szhn",
+      "title": "三支一扶 · 河南甘肃湖南客观题 · 2013–2023",
+      "papers": 8,
+      "questions": 491,
+      "unique": 491,
+      "images": 0,
+      "sha256": "b7d0d8d768c496698bc0798beaa452ff5c7ea5e0e73c311537c4159b217939e4",
+      "sources": [
+        {
+          "name": "河南原卷及解析",
+          "url": "https://pan.quark.cn/s/ac7173b99d65"
+        },
+        {
+          "name": "甘肃",
+          "url": "https://oss.kuke99.com/img/kukenews/pc/20230906/1693984719716_5765.pdf"
+        },
+        {
+          "name": "湖南",
+          "url": "https://oss.kuke99.com/img/kukenews/pc/20230911/1694398402026_7775.pdf"
+        }
+      ]
+    },
+    {
       "id": "kb-sz",
       "title": "三支一扶 · 综合应用 · 2019–2023",
       "papers": 10,
