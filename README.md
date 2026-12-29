@@ -19,14 +19,16 @@
 | 黄冈全优卷初中版 | 2,092 | [夸克下载](https://pan.quark.cn/s/2eaceb4cf5fd?pwd=UdAM) | `UdAM` | <!-- bank:course-huanggang -->
 | 初中语数英精选 | 1,947 | [夸克下载](https://pan.quark.cn/s/566d2bc10e0c?pwd=i48H) | `i48H` | <!-- bank:junior-picks -->
 | 哈工大计算机复试资料题库 | 1,161 | [夸克下载](https://pan.quark.cn/s/546264aacf6d?pwd=o9Kt) | `o9Kt` | <!-- bank:hit-cs-retest -->
-| 考研英语一真题 | 805 | [夸克下载](https://pan.quark.cn/s/a228aa6e4cbe?pwd=dK1x) | `dK1x` | <!-- bank:esq-0e3c23eb01a6d00cde898de1 -->
-| 考研英语二真题 | 720 | [夸克下载](https://pan.quark.cn/s/60fafe2b81d7?pwd=3jhW) | `3jhW` | <!-- bank:esq-a6de3009b6fe1283f0825854 -->
 
 ### 考研分科更新
 
+[英语一在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/kaoyan-en1/) · [英语二在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/kaoyan-en2/) · [题库书架](https://guohuiyuan.github.io/go-quiz-banks/)
+
+英语一、英语二各 18 套，覆盖 2010–2027 年，含完形填空、阅读理解、Part B 新题型、翻译和大小作文。2027 年为回忆版。2009 年及以前请选英语统考。
+
 共 26 个分科题库，收录 46,252 道题，含历年卷选录和专题练习。2027 年为回忆版，部分年份有缺题，争议题按题内说明核对。英语统考 2002 至 2004 年提供模拟听力练习。题目和解析保留来源及原有许可，仅供个人复习。
 
-复制对应的夸克链接，在知晴「导入题库 → 链接导入」中粘贴并确认。也可以下载单科 ZIP 或 JSON，从「本地文件」导入。更新时使用同一科目的链接，按提示确认替换。上方旧版英语题库与分科版 ID 不同，会分开保留。
+复制对应的夸克链接，在知晴「导入题库 → 链接导入」中粘贴并确认。也可以下载单科 ZIP 或 JSON，从「本地文件」导入。更新时使用同一科目的链接，按提示确认替换。英语一、二已更新为含翻译和写作的分科版，旧版练习进度不会自动迁移。
 
 | 科目与年份 | 收录题数 | 导入链接 | 提取码 |
 | --- | ---: | --- | --- |
@@ -62,7 +64,7 @@
 
 ### 后续题库如何发布
 
-新题库文件保存在本机和夸克网盘，GitHub 只更新两份 README 的链接和提取码。已有题库继续保留，旧下载地址和在线练习仍然可用。上表按题库 ID 更新，切换版本时使用新的批次名。
+分科题库保存在本机和夸克，书架显示题量和下载链接。主分支整包提供行测、哈工大复试和两本初中题库。为控制单次下载大小，[英语分支](https://github.com/guohuiyuan/go-quiz-banks/tree/pages-english)单独提供英语一、二的在线练习数据。旧版网页书签会自动跳转。上表按题库 ID 更新，切换版本时使用新的批次名。
 
 在仓库外的独立目录放置题库 ZIP 或 JSON、`README.md` 和与题库一致的 `LICENSE`。使用 Python 3.11+，先按 [gh2pan](https://github.com/guohuiyuan/gh2pan) 的说明配置登录，并运行 `doctor`。第一条命令仅检查题库和计划，确认有权分享后再运行第二条。软件与题库仓库按同级目录放置。
 
@@ -90,16 +92,16 @@ python tools/publish_quark.py --gh2pan ../gh2pan --batch v2 D:/banks/demo/demo.z
 
 ## 大学题库
 
-[哈工大计算机复试资料题库](hit-cs-retest/) 含 9 册、1,161 个题号（夸克存档为 1,127 题）。[在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/hit-cs-retest/) · [下载 ZIP](hit-cs-retest/hit-cs-retest.zip) · [数据库争议题复核](hit-cs-retest/争议题复核.md)。大学知识点目录与自编内容采用 AGPL v3，原题和插图的使用范围见[题库许可](hit-cs-retest/LICENSE)。
+[哈工大计算机复试资料题库](hit-cs-retest/) 含 9 册、1,161 个题号。[在线练习](https://guohuiyuan.github.io/go-quiz-banks/practice/hit-cs-retest/) · [下载 ZIP](hit-cs-retest/hit-cs-retest.zip) · [数据库争议题复核](hit-cs-retest/争议题复核.md)。大学知识点目录与自编内容采用 AGPL v3，原题和插图的使用范围见[题库许可](hit-cs-retest/LICENSE)。
 
 ## 考研英语
 
 | 题库 | 年份 | 套数 | 题数 | 在线练习 |
 | --- | --- | ---: | ---: | --- |
-| [考研英语一真题](english-one/) | 2002、2010–2026 | 18 | 805 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/esq-0e3c23eb01a6d00cde898de1/) |
-| [考研英语二真题](english-two/) | 2010–2025 | 16 | 720 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/esq-a6de3009b6fe1283f0825854/) |
+| [考研英语一历年真题](english-one/) | 2010–2027 | 18 | 936 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/kaoyan-en1/) |
+| [考研英语二历年真题](english-two/) | 2010–2027 | 18 | 864 | [开始练习](https://guohuiyuan.github.io/go-quiz-banks/practice/kaoyan-en2/) |
 
-收录完形填空、阅读理解和 Part B 客观题。来源为 [wssfk12138 的英语刷题机](https://github.com/wssfk12138/android-english-multiple-choice-practice-machine)，保留原题包许可及署名。[来源与转换说明](english/)。
+[资料来源和许可](english/)。仅供个人复习，翻译和写作可对照答案自评。
 
 ## 多标签和题型
 
@@ -128,7 +130,7 @@ python tools/bank.py check
 
 一本题库一个目录，使用 `<题库ID>.json`、`README.md`、`LICENSE` 和可选的 `info.toml`。完整规则见[题库规范](docs/FORMAT.md)与 [JSON Schema](schema/bank.schema.json)。模板内含原创示例和 GitHub 自动检查，不含行测真题。发布前请替换示例并核对内容授权。
 
-本仓库的 Pages 会为符合规范的每本题库生成练习页与书架条目。首页展示全部题库，选择后加载对应的练习页。维护者可在本地运行 `python site/build.py ../go-quiz public`，输出目录须未创建。
+本仓库的 Pages 会为符合规范的每本题库生成练习页与书架条目。首页展示全部题库，选择后加载对应的练习页。维护者先用 `git worktree add --detach .english origin/pages-english` 取出独立英语包，再运行 `python site/build.py ../go-quiz public` 和 `python site/test_pages.py public`。输出目录须未创建。
 
 ## 自有整理成果与第三方内容
 

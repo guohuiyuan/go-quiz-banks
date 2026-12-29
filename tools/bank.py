@@ -445,6 +445,8 @@ def load(path):
         unique=len(scores),
         papers=len({q["paper"] for q in bank.get("paperIndex", qs) if q.get("paper")}),
         sections=list(dict.fromkeys(q["section"] for q in qs)),
+        sources=list(dict.fromkeys(q["ocrSource"] for q in bank.get("paperIndex", qs)
+                                   if q.get("ocrSource"))),
         low=min(scores),
         high=max(scores),
         bins=[sum(x < a for x in scores) for a in (1701, 2001)],

@@ -57,7 +57,7 @@ def prepare(quiz, files):
             folder = ROOT / ("english-" + entry["folder"])
             bank["title"] = entry["title"] + "真题"
             bank["source"] += f" · https://github.com/{catalog['repository']}/blob/main/frontend/public/{name}"
-            license_text = (folder / "LICENSE").read_text("utf8").strip()
+            license_text = (root / "ESQ-LICENSE.txt").read_text("utf8").strip()
             require(license_text.startswith(bank["license"].strip()), "上游许可已变更")
             bank["license"] = license_text
             # A name-only tag has a compact, semantically identical string representation.
@@ -68,10 +68,12 @@ def prepare(quiz, files):
                         for tag in question["tags"]
                     ]
             label_passages(bank, entry["folder"])
-            path = folder / (bank["id"] + ".json")
+            path = ROOT / ".quiz-work" / "esq" / (bank["id"] + ".json")
+            path.parent.mkdir(parents=True, exist_ok=True)
             stage = temp / entry["folder"]
             stage.mkdir()
-            for filename in ("README.md", "LICENSE", "info.toml"):
+            (stage / "LICENSE").write_text(license_text, "utf8")
+            for filename in ("README.md", "info.toml"):
                 (stage / filename).write_bytes((folder / filename).read_bytes())
             target = stage / path.name
             target.write_text(json.dumps(bank, ensure_ascii=False, separators=(",", ":")), "utf8")

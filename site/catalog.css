@@ -28,6 +28,9 @@ input::placeholder{color:#686975}
 button,.actions a{padding:9px 17px;border-radius:12px;font-weight:650}
 .filters button:hover,#copy:hover,.actions a:hover{box-shadow:0 0 0 2px var(--accent);text-decoration:none}
 .filters button[aria-pressed=true],.actions .go{color:white;background:var(--accent)}
+#subjects{margin-top:9px}
+#subjects button{font-size:14px;padding:6px 12px}
+#subjects button[aria-pressed=true]{background:#ffe7f0;color:var(--category)}
 [role=status],small,details p,aside p,footer{color:var(--muted);font-size:14px}
 [role=status]{white-space:nowrap}
 .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:20px}
@@ -89,10 +92,13 @@ footer,#empty{text-align:center;padding:28px 0 36px}
   .banner:before{background-position:72% 56%}
   .banner p{margin:5px 0 18px}form{padding:10px 12px}
   .row{padding:16px 0 12px;gap:6px}
-  .filters{gap:2px}.filters button{font-size:15px;padding:8px 12px}
+  .filters{gap:2px}.filters button{font-size:14px;padding:8px}
   article,aside{padding:18px}.intro{gap:16px}.cover{width:68px;height:132px}.cover span{font-size:14px;letter-spacing:0}
   h2{font-size:22px}strong,.intro p{font-size:14px}
   .keys{font-size:12px}.keys span:before{margin-right:3px;width:6px;height:6px}
   .actions{gap:10px}.actions a{flex:1;padding:10px 4px;font-size:15px}
   aside{align-items:flex-start;flex-direction:column}
 }
+.actions .passcode{border:1px solid var(--line);font-size:14px;padding:10px 6px;flex:1;white-space:nowrap}
+.actions .passcode:hover{border-color:var(--accent)}
+.filters[hidden],article[hidden]{display:none}

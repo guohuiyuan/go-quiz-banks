@@ -21,17 +21,20 @@
       <div><h1>题库书架</h1><p><!--counts--></p></div>
       <form role="search">
         <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
-        <input type="search" aria-label="搜索题库" placeholder="搜索题库、学科或章节" autocomplete="off">
+        <input type="search" aria-label="搜索题库" placeholder="搜索题库、出处、学科或章节" autocomplete="off">
       </form>
     </section>
     <div class="row">
-      <div class="filters" role="group" aria-label="学科分类"><button value="" aria-pressed="true">全部</button><!--filters--></div>
+      <div>
+        <div id="categories" class="filters" role="group" aria-label="题库大类"><button value="" aria-pressed="true">全部</button><!--filters--></div>
+        <div id="subjects" class="filters" role="group" aria-label="题库小类" hidden></div>
+      </div>
       <span role="status"></span>
     </div>
     <section class="shelf" aria-label="题库列表"><!--cards--></section>
     <div id="empty" hidden>没有找到匹配的题库。<button>清除筛选</button></div>
     <aside>
-      <div><b>在知晴里离线刷题</b><p>在「导入 → 链接导入」中粘贴仓库地址，一次导入全部题库。</p></div>
+      <div><b>在知晴里离线刷题</b><p>主仓库可导入行测、哈工大复试和初中题库。英语一、二可在线练习。其他分科请下载夸克文件，在知晴中直接导入。</p></div>
       <button id="copy">复制仓库链接</button>
     </aside>
     <footer><a id="source" href="https://github.com/guohuiyuan/go-quiz-banks">GitHub 题库仓库</a>　·　<a href="../starter.zip">下载建库模板</a></footer>

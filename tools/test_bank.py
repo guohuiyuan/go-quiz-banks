@@ -25,29 +25,28 @@ class DirectoryTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "重复"):
             validate(bank, exam=True)
 
+    def test_english_downloads(self):
+        root = Path(__file__).resolve().parents[1]
+        readme = (root / "README.md").read_text("utf8")
+        self.assertNotIn("/practice/esq-", readme)
+        for n, name in enumerate(("english-one", "english-two"), 1):
+            self.assertFalse(list((root / name).glob("esq-*.json")))
+            self.assertEqual(readme.count(f"<!-- bank:kaoyan-en{n} -->"), 1)
+            self.assertIn(f"/practice/kaoyan-en{n}/", readme)
+
     def test_published_sections(self):
         import hashlib
         from collections import Counter
-        from english import label_passages
 
         root = Path(__file__).resolve().parents[1]
-        for folder in ("huanggang", "junior-picks", "xingce", "english-one", "english-two"):
+        for folder in ("huanggang", "junior-picks", "xingce"):
             with self.subTest(folder=folder):
                 path = root / folder
                 doc = (path / "README.md").read_text("utf8")
-                if folder.startswith("english-"):
-                    bank = json.loads(next(path.glob("*.json")).read_bytes())
-                    original = [q["section"] for q in bank["questions"]]
-                    label_passages(bank, folder.split("-")[1])
-                    self.assertEqual(original, [q["section"] for q in bank["questions"]])
-                    sizes = Counter(original)
-                    for q in bank["questions"]:
-                        self.assertEqual(sizes[q["section"]], 20 if q["unitType"] == "cloze" else 5)
-                else:
-                    archive = next(path.glob("*.zip"))
-                    self.assertIn(hashlib.sha256(archive.read_bytes()).hexdigest(), doc)
-                    with ZipFile(archive) as z:
-                        bank = json.loads(z.read("bank.json"))
+                archive = next(path.glob("*.zip"))
+                self.assertIn(hashlib.sha256(archive.read_bytes()).hexdigest(), doc)
+                with ZipFile(archive) as z:
+                    bank = json.loads(z.read("bank.json"))
                 sections = {}
                 for q in bank["questions"]:
                     self.assertTrue(q["ocrSource"].strip())
