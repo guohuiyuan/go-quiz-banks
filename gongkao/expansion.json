@@ -1458,6 +1458,25 @@
       ]
     },
     {
+      "id": "kb-ms24",
+      "title": "公务员面试 · 税务海关人民银行与广东小组讨论 · 2021–2024",
+      "papers": 17,
+      "questions": 42,
+      "unique": 42,
+      "images": 1,
+      "sha256": "40ecf8e813911e22874f9d9eb6236d46e73273c00cf2c841a79f1d5723e113da",
+      "sources": [
+        {
+          "name": "国考面试册",
+          "url": "https://static.32xueyuan.com/zq/u/cms/www/202501/15101827s5kp.pdf"
+        },
+        {
+          "name": "广东面试回忆卷",
+          "url": "https://www.gemu.cn/static/uploads/editor/files/20210518/1621320324132601.pdf"
+        }
+      ]
+    },
+    {
       "id": "kb-taxms",
       "title": "公务员面试 · 税务结构化小组 · 2025",
       "papers": 3,
