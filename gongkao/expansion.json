@@ -1911,6 +1911,29 @@
       ]
     },
     {
+      "id": "kb-btmg",
+      "title": "省考行测 · 新疆兵团与内蒙古联考同题 · 2023–2024",
+      "papers": 2,
+      "questions": 117,
+      "unique": 117,
+      "images": 0,
+      "sha256": "29f86d9c39f9555f0ea843bf1e187f5c505c9b65fb9430ccfc94b123513f7ec1",
+      "sources": [
+        {
+          "name": "兵团 2023 题序",
+          "url": "https://ah.huatu.com/tiku/dfgwy/2023xjbtskgf/"
+        },
+        {
+          "name": "内蒙古 2024 题序",
+          "url": "https://ah.huatu.com/tiku/dfgwy/2024nmgskgf/"
+        },
+        {
+          "name": "联考题文",
+          "url": "https://github.com/ProfessorZhi/gwy-zhenti"
+        }
+      ]
+    },
+    {
       "id": "kb-bt22",
       "title": "省考行测 · 新疆兵团补卷 · 2022",
       "papers": 1,
