@@ -2639,6 +2639,33 @@
       ]
     },
     {
+      "id": "kb-sl25",
+      "title": "省考申论 · 甘肃、宁夏与云南补卷 · 2025",
+      "papers": 5,
+      "questions": 19,
+      "unique": 19,
+      "images": 0,
+      "sha256": "94fb572772cc92878ef03fc5eaa4e93e05f2e3b8b3ddbd64b045132d8cb3b235",
+      "sources": [
+        {
+          "name": "甘肃省市",
+          "url": "https://gs.huatu.com/2025/0317/1801689.html"
+        },
+        {
+          "name": "甘肃县乡",
+          "url": "https://gs.huatu.com/2025/0317/1801685.html"
+        },
+        {
+          "name": "宁夏及云南还原卷",
+          "url": "https://pan.quark.cn/s/8bd5ccca6b5c"
+        },
+        {
+          "name": "宁夏招录公告",
+          "url": "https://www.nxpta.com/gwyks/202502/t20250205_5041864.html"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
