@@ -529,6 +529,44 @@
       ]
     },
     {
+      "id": "kb-bankms",
+      "title": "公务员面试 · 中国人民银行 · 2025",
+      "papers": 1,
+      "questions": 5,
+      "unique": 5,
+      "images": 0,
+      "sha256": "c10c23c28195f8781ca8c3a9f66dd00322aa6a82fd735151f110291119b301a5",
+      "sources": [
+        {
+          "name": "2025年2月28日中国人民银行面试",
+          "url": "https://www.yeyulingfeng.com/wendang/91829050.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-taxms",
+      "title": "公务员面试 · 税务结构化小组 · 2025",
+      "papers": 3,
+      "questions": 9,
+      "unique": 9,
+      "images": 0,
+      "sha256": "a4e3483cfabd4547643a7c9ea02769603b2c258439544d0f81a992ce326e1e9c",
+      "sources": [
+        {
+          "name": "2025年3月1日国考税务结构化小组面试",
+          "url": "https://www.yeyulingfeng.com/wendang/91828294.html"
+        },
+        {
+          "name": "2025年3月2日国考税务结构化小组面试",
+          "url": "https://www.yeyulingfeng.com/wendang/91828328.html"
+        },
+        {
+          "name": "2025年5月25日国考税务补录结构化小组面试",
+          "url": "https://www.yeyulingfeng.com/wendang/91828776.html"
+        }
+      ]
+    },
+    {
       "id": "kb-gazy",
       "title": "公安招警 · 公安专业知识 · 2024",
       "papers": 1,
@@ -877,7 +915,7 @@
       "questions": 3548,
       "unique": 3548,
       "images": 155,
-      "sha256": "fb6bd22cdf5368fc1ec900aa0db5624e987f22b821ef95fa9da55e65e0af7a05",
+      "sha256": "23dfac67bf561848970242b56361f0351acc4b62cbb4164e1a916d627bd4664d",
       "sources": [
         {
           "name": "上岸 v1.0.2",
@@ -887,12 +925,12 @@
     },
     {
       "id": "kb-sladd",
-      "title": "省考申论 · 江苏补卷 · 2026",
-      "papers": 2,
-      "questions": 8,
-      "unique": 8,
+      "title": "省考申论 · 江苏与云南补卷 · 2022–2026",
+      "papers": 3,
+      "questions": 9,
+      "unique": 9,
       "images": 0,
-      "sha256": "5f112bbe314a5c018387c19eda1cce409e621b28e70c4a3ba2cbed7f4f63a74e",
+      "sha256": "f39028201b6719118aa6f05f9ba3fb66e7fda4c9d384e4c37e00d61598576fb8",
       "sources": [
         {
           "name": "江苏原卷",
@@ -905,6 +943,18 @@
         {
           "name": "A 卷参考作答",
           "url": "https://www.sjds.net/a/536628.html"
+        },
+        {
+          "name": "云南题面核对",
+          "url": "https://kaoweilai.cn/zhenti-ynsl-2022-ss.html"
+        },
+        {
+          "name": "福建同主题讲义",
+          "url": "https://www.yeyulingfeng.com/wendang/91535732.html"
+        },
+        {
+          "name": "宁夏同主题参考",
+          "url": "https://www.yeyulingfeng.com/wendang/91854217.html"
         }
       ]
     },
@@ -932,6 +982,25 @@
         {
           "name": "山东",
           "url": "https://pan.quark.cn/s/0ac988ac24c2"
+        }
+      ]
+    },
+    {
+      "id": "kb-jlxc",
+      "title": "省考行测 · 吉林数量关系补卷 · 2025",
+      "papers": 1,
+      "questions": 8,
+      "unique": 8,
+      "images": 0,
+      "sha256": "cf0817b4888038ef8b6da8e8200af377b4d402a40932baccb23b21ad0c45c58b",
+      "sources": [
+        {
+          "name": "吉林回忆卷",
+          "url": "https://pan.quark.cn/s/10ced07610bc"
+        },
+        {
+          "name": "省考资料索引",
+          "url": "https://www.sjds.net/a/466312.html"
         }
       ]
     },
@@ -985,6 +1054,21 @@
       ]
     },
     {
+      "id": "kb-zjhkj",
+      "title": "证监会 · 会计专业知识 · 2024",
+      "papers": 1,
+      "questions": 42,
+      "unique": 42,
+      "images": 0,
+      "sha256": "cb8eb755b99153918b32b387e4fd643c0e75756f24072b8df81a12d46c195326",
+      "sources": [
+        {
+          "name": "2024会计",
+          "url": "https://www.yeyulingfeng.com/wendang/91719431.html"
+        }
+      ]
+    },
+    {
       "id": "kb-zjh",
       "title": "证监会 · 法律类笔试 · 2021",
       "papers": 1,
@@ -996,6 +1080,63 @@
         {
           "name": "华图法律卷",
           "url": "https://upload.htexam.com/jiangyi/2021%E5%B9%B41127%E8%AF%81%E7%9B%91%E4%BC%9A%E6%B3%95%E5%BE%8B%E7%B1%BB%E6%8B%9B%E8%81%98%E7%AC%94%E8%AF%95%E7%9C%9F%E9%A2%98%E8%A7%A3%E6%9E%90_1662709069.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-zjhjsj",
+      "title": "证监会 · 计算机专业知识 · 2025",
+      "papers": 1,
+      "questions": 48,
+      "unique": 48,
+      "images": 0,
+      "sha256": "8ca37ca875e3c97a3c6df1d62659f1dac0d9d2087dc5700dce4007f7fa6f062a",
+      "sources": [
+        {
+          "name": "2025计算机",
+          "url": "https://www.yeyulingfeng.com/wendang/91723512.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-zjhjc",
+      "title": "证监会 · 证券期货基础知识 · 2024–2026",
+      "papers": 3,
+      "questions": 107,
+      "unique": 107,
+      "images": 0,
+      "sha256": "373edba2047e9f93011561869500d112f46b64991e9aa3184129b8edfcf1600b",
+      "sources": [
+        {
+          "name": "2025计算机",
+          "url": "https://www.yeyulingfeng.com/wendang/91723512.html"
+        },
+        {
+          "name": "2025会计",
+          "url": "https://www.yeyulingfeng.com/wendang/91720501.html"
+        },
+        {
+          "name": "2026财金",
+          "url": "https://www.yeyulingfeng.com/wendang/91724522.html"
+        },
+        {
+          "name": "2024会计",
+          "url": "https://www.yeyulingfeng.com/wendang/91719431.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-zjhcj",
+      "title": "证监会 · 财金专业知识 · 2026",
+      "papers": 1,
+      "questions": 55,
+      "unique": 55,
+      "images": 0,
+      "sha256": "76e3e9dcd0936c0e1a22bc0d9d7995ba30b55a12a378a9b32eafc0bb25bc7ecf",
+      "sources": [
+        {
+          "name": "2026财金",
+          "url": "https://www.yeyulingfeng.com/wendang/91724522.html"
         }
       ]
     },
@@ -1057,6 +1198,21 @@
         {
           "name": "公选王泉州卷",
           "url": "https://edu-files.oss-cn-hangzhou.aliyuncs.com/pdf%2Farticle%2Fproduction%2F2024%2F02%2F03%2F%E5%85%AC%E9%80%89%E7%8E%8B%E5%8F%91%E5%B8%832021%E5%B9%B44%E6%9C%8817%E6%97%A5%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E5%B8%82%E7%9B%B4%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E9%81%B4%E9%80%89%E5%85%AC%E5%8A%A1%E5%91%98%E7%AC%94%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%81_77295.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-zjlx",
+      "title": "遴选 · 浙江案例分析与公文写作 · 2022",
+      "papers": 1,
+      "questions": 3,
+      "unique": 3,
+      "images": 0,
+      "sha256": "887b856dc531e55aac76b5fc37b1469ec33c3aa6e69ba236a949740e79da7a4f",
+      "sources": [
+        {
+          "name": "2022年12月18日浙江省省市级机关面向基层遴选公务员笔试",
+          "url": "https://www.yeyulingfeng.com/wendang/92266175.html"
         }
       ]
     },
