@@ -1324,6 +1324,33 @@
       ]
     },
     {
+      "id": "kb-jsbc",
+      "title": "省考行测 · 江苏 B 和 C 类补卷 · 2026",
+      "papers": 2,
+      "questions": 31,
+      "unique": 24,
+      "images": 0,
+      "sha256": "c9b1d958716f56f8d91ab3434d312314722e738cd6c0998ffc17d8b6b76e15fb",
+      "sources": [
+        {
+          "name": "B 类回忆版",
+          "url": "https://www.yeyulingfeng.com/wendang/91700740.html"
+        },
+        {
+          "name": "C 类回忆版",
+          "url": "https://www.yeyulingfeng.com/wendang/91700742.html"
+        },
+        {
+          "name": "中国水资源公报",
+          "url": "https://www.chinawater.com.cn/yw/202506/t20250605_1065282.html"
+        },
+        {
+          "name": "官方储备资产",
+          "url": "https://www.safe.gov.cn/safe/gfcbzc/"
+        }
+      ]
+    },
+    {
       "id": "kb-sq2",
       "title": "社区工作者 · 抚州与邵武客观题 · 2018–2020",
       "papers": 2,
