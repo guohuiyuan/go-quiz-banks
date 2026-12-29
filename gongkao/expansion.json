@@ -552,6 +552,49 @@
       ]
     },
     {
+      "id": "kb-jgxd",
+      "title": "公共基础知识 · 选调与事业单位招聘选录 · 2021–2025",
+      "papers": 4,
+      "questions": 76,
+      "unique": 76,
+      "images": 0,
+      "sha256": "a2a5f53ea15f95e627317d0781894e1323803a56e390c7ab422d7d9b8a0bac75",
+      "sources": [
+        {
+          "name": "川选25卷",
+          "url": "https://www.woaizhenti.com/paper/1754208820168"
+        },
+        {
+          "name": "川选25答",
+          "url": "https://www.woaizhenti.com/answer/1754208820168"
+        },
+        {
+          "name": "川选24卷",
+          "url": "https://www.woaizhenti.com/paper/1754208801588"
+        },
+        {
+          "name": "川选24答",
+          "url": "https://www.woaizhenti.com/answer/1754208801588"
+        },
+        {
+          "name": "长沙21卷",
+          "url": "https://www.woaizhenti.com/paper/1649394374375"
+        },
+        {
+          "name": "长沙21答",
+          "url": "https://www.woaizhenti.com/answer/1649394374375"
+        },
+        {
+          "name": "潍坊25卷",
+          "url": "https://www.woaizhenti.com/paper/1772852748991"
+        },
+        {
+          "name": "潍坊25答",
+          "url": "https://www.woaizhenti.com/answer/1772852748991"
+        }
+      ]
+    },
+    {
       "id": "kb-bankms",
       "title": "公务员面试 · 中国人民银行 · 2025",
       "papers": 1,
@@ -765,6 +808,97 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-gafj",
+      "title": "公安招警 · 辅警及公安系统招聘 · 2016–2023",
+      "papers": 10,
+      "questions": 638,
+      "unique": 638,
+      "images": 170,
+      "sha256": "26ed443c9740761c8beefb6b4ea64711c9df9f2d6e49268478311c0b108dfd5f",
+      "sources": [
+        {
+          "name": "沪辅23卷",
+          "url": "https://www.woaizhenti.com/paper/1685967001961"
+        },
+        {
+          "name": "沪辅23答",
+          "url": "https://www.woaizhenti.com/answer/1685967001961"
+        },
+        {
+          "name": "深圳23卷",
+          "url": "https://www.woaizhenti.com/paper/1688689111791"
+        },
+        {
+          "name": "深圳23答",
+          "url": "https://www.woaizhenti.com/answer/1688689111791"
+        },
+        {
+          "name": "沪辅20卷",
+          "url": "https://www.woaizhenti.com/paper/1625569899390"
+        },
+        {
+          "name": "沪辅20答",
+          "url": "https://www.woaizhenti.com/answer/1625569899390"
+        },
+        {
+          "name": "沪文20卷",
+          "url": "https://www.woaizhenti.com/paper/1720413457687"
+        },
+        {
+          "name": "沪文20答",
+          "url": "https://www.woaizhenti.com/answer/1720413457687"
+        },
+        {
+          "name": "公安部19卷",
+          "url": "https://www.woaizhenti.com/paper/1551422614251"
+        },
+        {
+          "name": "公安部19答",
+          "url": "https://www.woaizhenti.com/answer/1551422614251"
+        },
+        {
+          "name": "永康19卷",
+          "url": "https://www.woaizhenti.com/paper/1720413457085"
+        },
+        {
+          "name": "永康19答",
+          "url": "https://www.woaizhenti.com/answer/1720413457085"
+        },
+        {
+          "name": "深圳18卷",
+          "url": "https://www.woaizhenti.com/paper/1525954476818"
+        },
+        {
+          "name": "深圳18答",
+          "url": "https://www.woaizhenti.com/answer/1525954476818"
+        },
+        {
+          "name": "贵阳18卷",
+          "url": "https://www.woaizhenti.com/paper/1551422775439"
+        },
+        {
+          "name": "贵阳18答",
+          "url": "https://www.woaizhenti.com/answer/1551422775439"
+        },
+        {
+          "name": "内蒙古18卷",
+          "url": "https://www.woaizhenti.com/paper/1551423034717"
+        },
+        {
+          "name": "内蒙古18答",
+          "url": "https://www.woaizhenti.com/answer/1551423034717"
+        },
+        {
+          "name": "厦门16卷",
+          "url": "https://www.woaizhenti.com/paper/1509592337025"
+        },
+        {
+          "name": "厦门16答",
+          "url": "https://www.woaizhenti.com/answer/1509592337025"
         }
       ]
     },
@@ -1374,6 +1508,97 @@
         {
           "name": "福建邵武答案",
           "url": "https://www.woaizhenti.com/answer/1625569883239"
+        }
+      ]
+    },
+    {
+      "id": "kb-sqold",
+      "title": "社区工作者 · 村社岗位与基层治理 · 2017–2021",
+      "papers": 10,
+      "questions": 663,
+      "unique": 663,
+      "images": 38,
+      "sha256": "4b1e0b58319e6b155019932df5b82a91ae4043e3ea316795f482ed013cae60cb",
+      "sources": [
+        {
+          "name": "芜湖21卷",
+          "url": "https://www.woaizhenti.com/paper/1625569904101"
+        },
+        {
+          "name": "芜湖21答",
+          "url": "https://www.woaizhenti.com/answer/1625569904101"
+        },
+        {
+          "name": "陵川21卷",
+          "url": "https://www.woaizhenti.com/paper/1644839386059"
+        },
+        {
+          "name": "陵川21答",
+          "url": "https://www.woaizhenti.com/answer/1644839386059"
+        },
+        {
+          "name": "盐湖21卷",
+          "url": "https://www.woaizhenti.com/paper/1644839386169"
+        },
+        {
+          "name": "盐湖21答",
+          "url": "https://www.woaizhenti.com/answer/1644839386169"
+        },
+        {
+          "name": "榆次21卷",
+          "url": "https://www.woaizhenti.com/paper/1644839387052"
+        },
+        {
+          "name": "榆次21答",
+          "url": "https://www.woaizhenti.com/answer/1644839387052"
+        },
+        {
+          "name": "武乡21卷",
+          "url": "https://www.woaizhenti.com/paper/1649394378127"
+        },
+        {
+          "name": "武乡21答",
+          "url": "https://www.woaizhenti.com/answer/1649394378127"
+        },
+        {
+          "name": "兴县21卷",
+          "url": "https://www.woaizhenti.com/paper/1655119616230"
+        },
+        {
+          "name": "兴县21答",
+          "url": "https://www.woaizhenti.com/answer/1655119616230"
+        },
+        {
+          "name": "岳麓20卷",
+          "url": "https://www.woaizhenti.com/paper/1625569899060"
+        },
+        {
+          "name": "岳麓20答",
+          "url": "https://www.woaizhenti.com/answer/1625569899060"
+        },
+        {
+          "name": "金牛19卷",
+          "url": "https://www.woaizhenti.com/paper/1625569887760"
+        },
+        {
+          "name": "金牛19答",
+          "url": "https://www.woaizhenti.com/answer/1625569887760"
+        },
+        {
+          "name": "北辰19卷",
+          "url": "https://www.woaizhenti.com/paper/1625569889068"
+        },
+        {
+          "name": "北辰19答",
+          "url": "https://www.woaizhenti.com/answer/1625569889068"
+        },
+        {
+          "name": "重庆17卷",
+          "url": "https://www.woaizhenti.com/paper/1525954639666"
+        },
+        {
+          "name": "重庆17答",
+          "url": "https://www.woaizhenti.com/answer/1525954639666"
         }
       ]
     },

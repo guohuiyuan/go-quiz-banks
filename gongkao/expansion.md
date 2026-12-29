@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **89 本、89,391 题次**，按题目 ID 合并后有 **89,373 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **92 本、90,768 题次**，按题目 ID 合并后有 **90,750 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 **链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
 
@@ -15,16 +15,16 @@
 | 分类 | 本数 | 题数 |
 | --- | ---: | ---: |
 | [省考行测与申论补卷](#省考行测与申论补卷) | 8 | 415 |
-| [公安招警](#公安招警) | 4 | 1,731 |
+| [公安招警](#公安招警) | 5 | 2,369 |
 | [选调生](#选调生) | 6 | 262 |
 | [事业单位职测](#事业单位职测) | 16 | 43,050 |
 | [事业单位综应](#事业单位综应) | 6 | 1,774 |
-| [公共基础知识](#公共基础知识) | 8 | 27,321 |
+| [公共基础知识](#公共基础知识) | 9 | 27,397 |
 | [公务员面试](#公务员面试) | 4 | 38 |
 | [三支一扶](#三支一扶) | 4 | 793 |
 | [军队文职](#军队文职) | 6 | 2,720 |
 | [教师招聘](#教师招聘) | 10 | 6,760 |
-| [社区工作者](#社区工作者) | 3 | 359 |
+| [社区工作者](#社区工作者) | 4 | 1,022 |
 | [金融监管](#金融监管) | 5 | 139 |
 | [证监会](#证监会) | 5 | 369 |
 | [遴选](#遴选) | 3 | 94 |
@@ -51,6 +51,7 @@
 | 公安招警 · 公安专业科目与基础知识 · 2016–2019 | 768 | 11 | [公安院校19卷](https://www.woaizhenti.com/paper/1551420886219) · [公安院校19答](https://www.woaizhenti.com/answer/1551420886219) · [国考19卷](https://www.woaizhenti.com/paper/1551420966454) · [国考19答](https://www.woaizhenti.com/answer/1551420966454) · [浙江18卷](https://www.woaizhenti.com/paper/1525952785612) · [浙江18答](https://www.woaizhenti.com/answer/1525952785612) · [联考18卷](https://www.woaizhenti.com/paper/1525952827984) · [联考18答](https://www.woaizhenti.com/answer/1525952827984) · [辽宁18卷](https://www.woaizhenti.com/paper/1551420778041) · [辽宁18答](https://www.woaizhenti.com/answer/1551420778041) · [江苏17甲卷](https://www.woaizhenti.com/paper/1509517437705) · [江苏17甲答](https://www.woaizhenti.com/answer/1509517437705) · [联考17卷](https://www.woaizhenti.com/paper/1509524466403) · [联考17答](https://www.woaizhenti.com/answer/1509524466403) · [辽宁17卷](https://www.woaizhenti.com/paper/1509524541915) · [辽宁17答](https://www.woaizhenti.com/answer/1509524541915) · [江苏17乙卷](https://www.woaizhenti.com/paper/1509524570954) · [江苏17乙答](https://www.woaizhenti.com/answer/1509524570954) · [国考17卷](https://www.woaizhenti.com/paper/1509524614236) · [国考17答](https://www.woaizhenti.com/answer/1509524614236) · [联考16卷](https://www.woaizhenti.com/paper/1509524658973) · [联考16答](https://www.woaizhenti.com/answer/1509524658973) · [河南16卷](https://www.woaizhenti.com/paper/1509524684525) · [河南16答](https://www.woaizhenti.com/answer/1509524684525) | kb-gaold |
 | 公安招警 · 北京公安专业科目 · 2019 | 100 | 1 | [原卷及解析](https://github.com/Yaoyuan-Zhang319/AdministrativeAptitudeTest/blob/1896de17764058dc1199d668edbf9f7e96cbc77a/%E7%9C%81%E8%80%83%E4%BB%A5%E5%8F%8A%E5%B8%82%E8%80%83/%E5%8C%97%E4%BA%AC%E5%B8%82%E8%80%83%EF%BC%88%E7%AD%94%E6%A1%88%E9%99%84%E5%9C%A8%E6%9C%80%E5%90%8E%E9%9D%A2%EF%BC%89/2019%E5%B9%B4%E5%8C%97%E4%BA%AC%E5%B8%82%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95%E3%80%8A%E5%85%AC%E5%AE%89%E4%B8%93%E4%B8%9A%E7%A7%91%E7%9B%AE%E3%80%8B%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf) | kb-bjga19 |
 | 公安招警 · 地方招录 · 2007–2026 | 763 | 17 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-ga |
+| 公安招警 · 辅警及公安系统招聘 · 2016–2023 | 638 | 10 | [沪辅23卷](https://www.woaizhenti.com/paper/1685967001961) · [沪辅23答](https://www.woaizhenti.com/answer/1685967001961) · [深圳23卷](https://www.woaizhenti.com/paper/1688689111791) · [深圳23答](https://www.woaizhenti.com/answer/1688689111791) · [沪辅20卷](https://www.woaizhenti.com/paper/1625569899390) · [沪辅20答](https://www.woaizhenti.com/answer/1625569899390) · [沪文20卷](https://www.woaizhenti.com/paper/1720413457687) · [沪文20答](https://www.woaizhenti.com/answer/1720413457687) · [公安部19卷](https://www.woaizhenti.com/paper/1551422614251) · [公安部19答](https://www.woaizhenti.com/answer/1551422614251) · [永康19卷](https://www.woaizhenti.com/paper/1720413457085) · [永康19答](https://www.woaizhenti.com/answer/1720413457085) · [深圳18卷](https://www.woaizhenti.com/paper/1525954476818) · [深圳18答](https://www.woaizhenti.com/answer/1525954476818) · [贵阳18卷](https://www.woaizhenti.com/paper/1551422775439) · [贵阳18答](https://www.woaizhenti.com/answer/1551422775439) · [内蒙古18卷](https://www.woaizhenti.com/paper/1551423034717) · [内蒙古18答](https://www.woaizhenti.com/answer/1551423034717) · [厦门16卷](https://www.woaizhenti.com/paper/1509592337025) · [厦门16答](https://www.woaizhenti.com/answer/1509592337025) | kb-gafj |
 
 ### 选调生
 
@@ -107,6 +108,7 @@
 | 公共基础知识 · 2023–2026 (6) | 2,732 | 73 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-6 |
 | 公共基础知识 · 四川补卷 · 2013–2019 (1) | 3,862 | 68 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-1 |
 | 公共基础知识 · 四川补卷 · 2019–2022 (2) | 447 | 7 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-2 |
+| 公共基础知识 · 选调与事业单位招聘选录 · 2021–2025 | 76 | 4 | [川选25卷](https://www.woaizhenti.com/paper/1754208820168) · [川选25答](https://www.woaizhenti.com/answer/1754208820168) · [川选24卷](https://www.woaizhenti.com/paper/1754208801588) · [川选24答](https://www.woaizhenti.com/answer/1754208801588) · [长沙21卷](https://www.woaizhenti.com/paper/1649394374375) · [长沙21答](https://www.woaizhenti.com/answer/1649394374375) · [潍坊25卷](https://www.woaizhenti.com/paper/1772852748991) · [潍坊25答](https://www.woaizhenti.com/answer/1772852748991) | kb-jgxd |
 
 ### 公务员面试
 
@@ -157,6 +159,7 @@
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
 | 社区工作者 · 抚州与邵武客观题 · 2018–2020 | 139 | 2 | [江西抚州题本](https://www.woaizhenti.com/paper/1625569902131) · [江西抚州答案](https://www.woaizhenti.com/answer/1625569902131) · [福建邵武题本](https://www.woaizhenti.com/paper/1625569883239) · [福建邵武答案](https://www.woaizhenti.com/answer/1625569883239) | kb-sq2 |
+| 社区工作者 · 村社岗位与基层治理 · 2017–2021 | 663 | 10 | [芜湖21卷](https://www.woaizhenti.com/paper/1625569904101) · [芜湖21答](https://www.woaizhenti.com/answer/1625569904101) · [陵川21卷](https://www.woaizhenti.com/paper/1644839386059) · [陵川21答](https://www.woaizhenti.com/answer/1644839386059) · [盐湖21卷](https://www.woaizhenti.com/paper/1644839386169) · [盐湖21答](https://www.woaizhenti.com/answer/1644839386169) · [榆次21卷](https://www.woaizhenti.com/paper/1644839387052) · [榆次21答](https://www.woaizhenti.com/answer/1644839387052) · [武乡21卷](https://www.woaizhenti.com/paper/1649394378127) · [武乡21答](https://www.woaizhenti.com/answer/1649394378127) · [兴县21卷](https://www.woaizhenti.com/paper/1655119616230) · [兴县21答](https://www.woaizhenti.com/answer/1655119616230) · [岳麓20卷](https://www.woaizhenti.com/paper/1625569899060) · [岳麓20答](https://www.woaizhenti.com/answer/1625569899060) · [金牛19卷](https://www.woaizhenti.com/paper/1625569887760) · [金牛19答](https://www.woaizhenti.com/answer/1625569887760) · [北辰19卷](https://www.woaizhenti.com/paper/1625569889068) · [北辰19答](https://www.woaizhenti.com/answer/1625569889068) · [重庆17卷](https://www.woaizhenti.com/paper/1525954639666) · [重庆17答](https://www.woaizhenti.com/answer/1525954639666) | kb-sqold |
 | 社区工作者 · 综合应用 · 2018–2023 | 38 | 19 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sq |
 | 社区工作者 · 综合知识与实务 · 2020–2022 | 182 | 4 | [余杭社工](https://static.32xueyuan.com/zq//u/cms/zj/202408/14145626wce5.pdf) | kb-sqsw |
 
@@ -200,6 +203,7 @@
 - 事业单位综应地方卷仅保留 2014–2025 年能对应卷名的 353 道题。上游另有 81 道标为 2026 补充题库的写作、实务与案例题，未标明具体试卷，已移入本机待核区，不计入真题。
 - 公安 2016–2019 年 11 份卷选录 768 题，军队文职公共科目 2021–2023 年 5 份卷选录 407 题。核对题号、选项和公开答案表，保留原题图。江苏公安 2017 年两份同卷合并。缺少共用材料的题组、题型与参考答案冲突的题目均暂缓。这批来源没有公开的分步解析。
 - 江苏 2026 行测 B、C 类回忆版选录 18、13 题，7 题重合，共 24 道。资料分析以同题组表格、水资源公报和国家外汇管理局数据复算，答案和解析由整理者撰写。B 类第 126 题各选项与公布值不符，未收录。
+- 村社岗位 663 题、公安系统招聘与辅警 638 题、事业单位选调等 76 题，含 208 幅图。洪洞县卷前后题号重叠，未收录。阅读题缺原文、同题答案冲突等另列本地复查表。
 - 三支一扶河南 2013、2015–2019 年选录 440 题，甘肃、湖南 2023 年分别选录 28 题、23 题。河南 2013 年答案页重复的第 41–49 题仅计一次。甘肃卷的多选和判断按全卷顺序从 71、91 开始编号，原资料缺项与异答未收录。
 - 社区工作者客观题按抚州、邵武原卷选录 139 题。分数及百分比小图已逐项转写，数字推理 10 题另写解析。邵武第 9、26 题的判分取决于理论或设备口径，另有 5 题在现有库中，均未重复收录。
 - [夸克西藏卷合集](https://pan.quark.cn/s/0aff74d1c667)中，标为 2018 年申论的正文为国考模拟题，另有多份题面与其他地区或年份相同。待卷别核实后再收录。
