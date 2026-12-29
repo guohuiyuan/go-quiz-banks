@@ -1557,6 +1557,25 @@
       ]
     },
     {
+      "id": "kb-rail",
+      "title": "公务员面试 · 铁路公安、统计局与海事局 · 2024",
+      "papers": 9,
+      "questions": 33,
+      "unique": 33,
+      "images": 0,
+      "sha256": "ced069eb8ae9d956e953c67c80bc49f343178e5ab3d58f457edb8144d28d0ffd",
+      "sources": [
+        {
+          "name": "国考面试册",
+          "url": "https://static.32xueyuan.com/zq/u/cms/www/202501/15101827s5kp.pdf"
+        },
+        {
+          "name": "统计调查队对照稿",
+          "url": "https://ahbxgwy.com/item/24433.html"
+        }
+      ]
+    },
+    {
       "id": "kb-gazy",
       "title": "公安招警 · 公安专业知识 · 2024",
       "papers": 1,
