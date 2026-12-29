@@ -2926,6 +2926,21 @@
       ]
     },
     {
+      "id": "kb-hnold",
+      "title": "省考行测 · 河南早年卷 · 2006–2007",
+      "papers": 2,
+      "questions": 249,
+      "unique": 249,
+      "images": 356,
+      "sha256": "039f2b1d67b5b019c3abd9e771d47030acc990aa44d6b61ba3dcb13b05216187",
+      "sources": [
+        {
+          "name": "河南行测卷与解析",
+          "url": "https://pan.quark.cn/s/ad373271a84a"
+        }
+      ]
+    },
+    {
       "id": "kb-sq2",
       "title": "社区工作者 · 抚州与邵武客观题 · 2018–2020",
       "papers": 2,
