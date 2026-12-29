@@ -1052,6 +1052,175 @@
       ]
     },
     {
+      "id": "kb-jwrw",
+      "title": "军队文职 · 教育文学与艺术 · 2022–2025",
+      "papers": 6,
+      "questions": 362,
+      "unique": 362,
+      "images": 1,
+      "sha256": "d267fca7dc52ad012be05ffa32e07a051a83cd5c7067cc28d80540592902acd6",
+      "sources": [
+        {
+          "name": "25教育学卷",
+          "url": "https://www.woaizhenti.com/paper/1739531137332"
+        },
+        {
+          "name": "25教育学答",
+          "url": "https://www.woaizhenti.com/answer/1739531137332"
+        },
+        {
+          "name": "24教育学卷",
+          "url": "https://www.woaizhenti.com/paper/1706852972165"
+        },
+        {
+          "name": "24教育学答",
+          "url": "https://www.woaizhenti.com/answer/1706852972165"
+        },
+        {
+          "name": "24艺术基础综合卷",
+          "url": "https://www.woaizhenti.com/paper/1743902341186"
+        },
+        {
+          "name": "24艺术基础综合答",
+          "url": "https://www.woaizhenti.com/answer/1743902341186"
+        },
+        {
+          "name": "23汉语言文学卷",
+          "url": "https://www.woaizhenti.com/paper/1685967001299"
+        },
+        {
+          "name": "23汉语言文学答",
+          "url": "https://www.woaizhenti.com/answer/1685967001299"
+        },
+        {
+          "name": "23艺术设计卷",
+          "url": "https://www.woaizhenti.com/paper/1743902340178"
+        },
+        {
+          "name": "23艺术设计答",
+          "url": "https://www.woaizhenti.com/answer/1743902340178"
+        },
+        {
+          "name": "22汉语言文学卷",
+          "url": "https://www.woaizhenti.com/paper/1644839388923"
+        },
+        {
+          "name": "22汉语言文学答",
+          "url": "https://www.woaizhenti.com/answer/1644839388923"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwlg",
+      "title": "军队文职 · 数学与物理 · 2023–2025",
+      "papers": 5,
+      "questions": 339,
+      "unique": 339,
+      "images": 1512,
+      "sha256": "35494a0351fb0ce34ff2b5725e3d7814019741ba0abeac3a316cecedb605d4ec",
+      "sources": [
+        {
+          "name": "25数学1卷",
+          "url": "https://www.woaizhenti.com/paper/1739531137433"
+        },
+        {
+          "name": "25数学1答",
+          "url": "https://www.woaizhenti.com/answer/1739531137433"
+        },
+        {
+          "name": "24数学1卷",
+          "url": "https://www.woaizhenti.com/paper/1706852972266"
+        },
+        {
+          "name": "24数学1答",
+          "url": "https://www.woaizhenti.com/answer/1706852972266"
+        },
+        {
+          "name": "24数学2卷",
+          "url": "https://www.woaizhenti.com/paper/1743902341287"
+        },
+        {
+          "name": "24数学2答",
+          "url": "https://www.woaizhenti.com/answer/1743902341287"
+        },
+        {
+          "name": "23数学2卷",
+          "url": "https://www.woaizhenti.com/paper/1688689101302"
+        },
+        {
+          "name": "23数学2答",
+          "url": "https://www.woaizhenti.com/answer/1688689101302"
+        },
+        {
+          "name": "23数学1卷",
+          "url": "https://www.woaizhenti.com/paper/1688689101425"
+        },
+        {
+          "name": "23数学1答",
+          "url": "https://www.woaizhenti.com/answer/1688689101425"
+        }
+      ]
+    },
+    {
+      "id": "kb-jwgl",
+      "title": "军队文职 · 管理与会计 · 2022–2025",
+      "papers": 6,
+      "questions": 337,
+      "unique": 337,
+      "images": 58,
+      "sha256": "43a605c271f8ce835d48c74fc7fc3c31941e961a7d3fe66bef468a6eb39cb255",
+      "sources": [
+        {
+          "name": "25会计学卷",
+          "url": "https://www.woaizhenti.com/paper/1743902342699"
+        },
+        {
+          "name": "25会计学答",
+          "url": "https://www.woaizhenti.com/answer/1743902342699"
+        },
+        {
+          "name": "25管理学卷",
+          "url": "https://www.woaizhenti.com/paper/1743902342800"
+        },
+        {
+          "name": "25管理学答",
+          "url": "https://www.woaizhenti.com/answer/1743902342800"
+        },
+        {
+          "name": "24管理学卷",
+          "url": "https://www.woaizhenti.com/paper/1706852972065"
+        },
+        {
+          "name": "24管理学答",
+          "url": "https://www.woaizhenti.com/answer/1706852972065"
+        },
+        {
+          "name": "24会计学卷",
+          "url": "https://www.woaizhenti.com/paper/1706852972367"
+        },
+        {
+          "name": "24会计学答",
+          "url": "https://www.woaizhenti.com/answer/1706852972367"
+        },
+        {
+          "name": "23会计学卷",
+          "url": "https://www.woaizhenti.com/paper/1683024960785"
+        },
+        {
+          "name": "23会计学答",
+          "url": "https://www.woaizhenti.com/answer/1683024960785"
+        },
+        {
+          "name": "22会计学卷",
+          "url": "https://www.woaizhenti.com/paper/1675914908282"
+        },
+        {
+          "name": "22会计学答",
+          "url": "https://www.woaizhenti.com/answer/1675914908282"
+        }
+      ]
+    },
+    {
       "id": "kb-scjs",
       "title": "教师招聘 · 四川教育公基 · 2014–2026",
       "papers": 26,

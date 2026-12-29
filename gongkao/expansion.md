@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **92 本、90,768 题次**，按题目 ID 合并后有 **90,750 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **95 本、91,806 题次**，按题目 ID 合并后有 **91,788 题**。各地联考、回忆版之间可能仍有相似题。表中的卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 **链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
 
@@ -22,7 +22,7 @@
 | [公共基础知识](#公共基础知识) | 9 | 27,397 |
 | [公务员面试](#公务员面试) | 4 | 38 |
 | [三支一扶](#三支一扶) | 4 | 793 |
-| [军队文职](#军队文职) | 6 | 2,720 |
+| [军队文职](#军队文职) | 9 | 3,758 |
 | [教师招聘](#教师招聘) | 10 | 6,760 |
 | [社区工作者](#社区工作者) | 4 | 1,022 |
 | [金融监管](#金融监管) | 5 | 139 |
@@ -138,6 +138,9 @@
 | 军队文职 · 专业科目 · 2020–2022 (bb) | 506 | 9 | [专业科目原卷](https://pan.quark.cn/s/0dbefa716e86) | kb-jwzy-bb |
 | 军队文职 · 公共科目 · 2024–2026 | 228 | 3 | [公共科目](https://github.com/asinego0-svg/jundui-wenzhi-quiz) | kb-jw |
 | 军队文职 · 公共科目历年选录 · 2021–2023 | 407 | 5 | [统考23卷](https://www.woaizhenti.com/paper/1683024960895) · [统考23答](https://www.woaizhenti.com/answer/1683024960895) · [统考22卷](https://www.woaizhenti.com/paper/1644839389142) · [统考22答](https://www.woaizhenti.com/answer/1644839389142) · [津郑22卷](https://www.woaizhenti.com/paper/1661056210179) · [津郑22答](https://www.woaizhenti.com/answer/1661056210179) · [统考21卷](https://www.woaizhenti.com/paper/1629723804027) · [统考21答](https://www.woaizhenti.com/answer/1629723804027) · [皖辽21卷](https://www.woaizhenti.com/paper/1629723804572) · [皖辽21答](https://www.woaizhenti.com/answer/1629723804572) | kb-jwold |
+| 军队文职 · 教育文学与艺术 · 2022–2025 | 362 | 6 | [25教育学卷](https://www.woaizhenti.com/paper/1739531137332) · [25教育学答](https://www.woaizhenti.com/answer/1739531137332) · [24教育学卷](https://www.woaizhenti.com/paper/1706852972165) · [24教育学答](https://www.woaizhenti.com/answer/1706852972165) · [24艺术基础综合卷](https://www.woaizhenti.com/paper/1743902341186) · [24艺术基础综合答](https://www.woaizhenti.com/answer/1743902341186) · [23汉语言文学卷](https://www.woaizhenti.com/paper/1685967001299) · [23汉语言文学答](https://www.woaizhenti.com/answer/1685967001299) · [23艺术设计卷](https://www.woaizhenti.com/paper/1743902340178) · [23艺术设计答](https://www.woaizhenti.com/answer/1743902340178) · [22汉语言文学卷](https://www.woaizhenti.com/paper/1644839388923) · [22汉语言文学答](https://www.woaizhenti.com/answer/1644839388923) | kb-jwrw |
+| 军队文职 · 数学与物理 · 2023–2025 | 339 | 5 | [25数学1卷](https://www.woaizhenti.com/paper/1739531137433) · [25数学1答](https://www.woaizhenti.com/answer/1739531137433) · [24数学1卷](https://www.woaizhenti.com/paper/1706852972266) · [24数学1答](https://www.woaizhenti.com/answer/1706852972266) · [24数学2卷](https://www.woaizhenti.com/paper/1743902341287) · [24数学2答](https://www.woaizhenti.com/answer/1743902341287) · [23数学2卷](https://www.woaizhenti.com/paper/1688689101302) · [23数学2答](https://www.woaizhenti.com/answer/1688689101302) · [23数学1卷](https://www.woaizhenti.com/paper/1688689101425) · [23数学1答](https://www.woaizhenti.com/answer/1688689101425) | kb-jwlg |
+| 军队文职 · 管理与会计 · 2022–2025 | 337 | 6 | [25会计学卷](https://www.woaizhenti.com/paper/1743902342699) · [25会计学答](https://www.woaizhenti.com/answer/1743902342699) · [25管理学卷](https://www.woaizhenti.com/paper/1743902342800) · [25管理学答](https://www.woaizhenti.com/answer/1743902342800) · [24管理学卷](https://www.woaizhenti.com/paper/1706852972065) · [24管理学答](https://www.woaizhenti.com/answer/1706852972065) · [24会计学卷](https://www.woaizhenti.com/paper/1706852972367) · [24会计学答](https://www.woaizhenti.com/answer/1706852972367) · [23会计学卷](https://www.woaizhenti.com/paper/1683024960785) · [23会计学答](https://www.woaizhenti.com/answer/1683024960785) · [22会计学卷](https://www.woaizhenti.com/paper/1675914908282) · [22会计学答](https://www.woaizhenti.com/answer/1675914908282) | kb-jwgl |
 
 ### 教师招聘
 
@@ -204,6 +207,7 @@
 - 公安 2016–2019 年 11 份卷选录 768 题，军队文职公共科目 2021–2023 年 5 份卷选录 407 题。核对题号、选项和公开答案表，保留原题图。江苏公安 2017 年两份同卷合并。缺少共用材料的题组、题型与参考答案冲突的题目均暂缓。这批来源没有公开的分步解析。
 - 江苏 2026 行测 B、C 类回忆版选录 18、13 题，7 题重合，共 24 道。资料分析以同题组表格、水资源公报和国家外汇管理局数据复算，答案和解析由整理者撰写。B 类第 126 题各选项与公布值不符，未收录。
 - 村社岗位 663 题、公安系统招聘与辅警 638 题、事业单位选调等 76 题，含 208 幅图。洪洞县卷前后题号重叠，未收录。阅读题缺原文、同题答案冲突等另列本地复查表。
+- 军队文职专业科目补 2022–2025 年 17 份回忆卷，教育、文学与艺术 362 题，数学与物理 339 题，管理与会计 337 题。公式和插图随题保存，缺共用材料或选项的题未收录。
 - 三支一扶河南 2013、2015–2019 年选录 440 题，甘肃、湖南 2023 年分别选录 28 题、23 题。河南 2013 年答案页重复的第 41–49 题仅计一次。甘肃卷的多选和判断按全卷顺序从 71、91 开始编号，原资料缺项与异答未收录。
 - 社区工作者客观题按抚州、邵武原卷选录 139 题。分数及百分比小图已逐项转写，数字推理 10 题另写解析。邵武第 9、26 题的判分取决于理论或设备口径，另有 5 题在现有库中，均未重复收录。
 - [夸克西藏卷合集](https://pan.quark.cn/s/0aff74d1c667)中，标为 2018 年申论的正文为国考模拟题，另有多份题面与其他地区或年份相同。待卷别核实后再收录。
