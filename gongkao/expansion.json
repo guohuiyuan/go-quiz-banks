@@ -2611,6 +2611,37 @@
       ]
     },
     {
+      "id": "kb-jlh",
+      "title": "省考申论 · 冀黑琼早年卷 · 2004–2009",
+      "papers": 12,
+      "questions": 37,
+      "unique": 37,
+      "images": 0,
+      "sha256": "d5b0c87a7c583ca82de314d994b065a3d66f1d776794f3eb61d0d924ea1c5442",
+      "sources": [
+        {
+          "name": "河北历年卷",
+          "url": "https://pan.quark.cn/s/7e0332e632d4"
+        },
+        {
+          "name": "黑龙江历年卷",
+          "url": "https://pan.quark.cn/s/6f7b0bd5881b"
+        },
+        {
+          "name": "海南历年卷",
+          "url": "https://pan.quark.cn/s/d456587d4688"
+        },
+        {
+          "name": "海南2007材料7对读",
+          "url": "https://doc.mbalib.com/view/4b294bf6bce1bb0fd8ec23251e35c121.html"
+        },
+        {
+          "name": "黑龙江2008题分核对",
+          "url": "https://edu.sina.com.cn/official/2011-03-18/1040288771.shtml"
+        }
+      ]
+    },
+    {
       "id": "kb-nxsl",
       "title": "省考申论 · 宁夏 A、B、C 卷选录 · 2026",
       "papers": 3,
@@ -3474,6 +3505,29 @@
         {
           "name": "2024湖北（4月20日）",
           "url": "https://www.aipta.com/article/9953.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-lxnew",
+      "title": "遴选 · 中央机关案例与公文 B 卷续编 · 2025–2027",
+      "papers": 3,
+      "questions": 16,
+      "unique": 16,
+      "images": 0,
+      "sha256": "fe74b5d0c493de387b4f6f3901cf383ea7f024fc52dc7c290b64189b20de892a",
+      "sources": [
+        {
+          "name": "2025年度题本",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-ear.html"
+        },
+        {
+          "name": "2026年度题本",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-umk.html"
+        },
+        {
+          "name": "2027年度题本",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-bvh.html"
         }
       ]
     },
