@@ -2649,6 +2649,29 @@
       ]
     },
     {
+      "id": "kb-ggq",
+      "title": "省考申论 · 桂甘黔早年卷 · 2005–2010",
+      "papers": 11,
+      "questions": 36,
+      "unique": 36,
+      "images": 0,
+      "sha256": "f8b56c16fc51f9ccfea5a1017a864685efc7204a2d54f6b0fb2fb6fff2c016bb",
+      "sources": [
+        {
+          "name": "广西历年卷",
+          "url": "https://pan.quark.cn/s/3608fd48e1a7"
+        },
+        {
+          "name": "甘肃历年卷",
+          "url": "https://pan.quark.cn/s/431baaa5144b"
+        },
+        {
+          "name": "贵州历年卷",
+          "url": "https://pan.quark.cn/s/556252ce313a"
+        }
+      ]
+    },
+    {
       "id": "kb-sladd",
       "title": "省考申论 · 江苏与云南补卷 · 2022–2026",
       "papers": 3,
@@ -2738,6 +2761,29 @@
         {
           "name": "湖北对照",
           "url": "https://www.gemu.cn/beikao/3865.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-xfy",
+      "title": "省考申论 · 湘闽渝早年卷 · 2004–2010",
+      "papers": 13,
+      "questions": 37,
+      "unique": 37,
+      "images": 0,
+      "sha256": "3f1ab6cea548c0b8df02cf18127e146590e7c95eea76232eb23dab71b756389d",
+      "sources": [
+        {
+          "name": "湖南历年卷",
+          "url": "https://pan.quark.cn/s/b4fb73883b41"
+        },
+        {
+          "name": "福建历年卷",
+          "url": "https://pan.quark.cn/s/f3391e7155d6"
+        },
+        {
+          "name": "重庆历年卷",
+          "url": "https://pan.quark.cn/s/b267025e9ed9"
         }
       ]
     },
