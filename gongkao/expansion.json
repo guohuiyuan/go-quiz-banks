@@ -2846,6 +2846,25 @@
       ]
     },
     {
+      "id": "kb-gs26",
+      "title": "省考申论 · 甘肃省市卷补录 · 2026",
+      "papers": 1,
+      "questions": 4,
+      "unique": 4,
+      "images": 0,
+      "sha256": "b706d0e296269948abe68c4fab39258f1b880237a3284b8fccceabccfebec353",
+      "sources": [
+        {
+          "name": "甘肃华图题干与作答",
+          "url": "https://gs.huatu.com/2026/0331/1858289.html"
+        },
+        {
+          "name": "安徽A卷同题材料",
+          "url": "https://github.com/ProfessorZhi/gwy-zhenti"
+        }
+      ]
+    },
+    {
       "id": "kb-jssd",
       "title": "省考申论 · 苏鲁浙皖早年卷 · 2002–2008",
       "papers": 19,
@@ -2873,6 +2892,33 @@
         {
           "name": "山东2004第2题分值",
           "url": "https://edu.sina.com.cn/official/2009-09-02/1321217317.shtml"
+        }
+      ]
+    },
+    {
+      "id": "kb-gnqs",
+      "title": "省考申论 · 赣宁青陕早年卷 · 2006–2010",
+      "papers": 9,
+      "questions": 32,
+      "unique": 32,
+      "images": 0,
+      "sha256": "fbbc79a17bc221f2c15cb3396a191c3ff1f5f6865ca7c4832a27eca23c8b199d",
+      "sources": [
+        {
+          "name": "江西历年卷",
+          "url": "https://pan.quark.cn/s/8b5038f3d255"
+        },
+        {
+          "name": "宁夏历年卷",
+          "url": "https://pan.quark.cn/s/8bd5ccca6b5c"
+        },
+        {
+          "name": "青海历年卷",
+          "url": "https://pan.quark.cn/s/e4e8bf456890"
+        },
+        {
+          "name": "陕西历年卷",
+          "url": "https://pan.quark.cn/s/0289462fc535"
         }
       ]
     },
