@@ -3105,13 +3105,36 @@
       ]
     },
     {
+      "id": "kb-lx50",
+      "title": "省考申论 · 黑龙江陕西题意回忆与异卷配材 · 2026",
+      "papers": 2,
+      "questions": 3,
+      "unique": 3,
+      "images": 0,
+      "sha256": "83eb57c40839d0b1d23c3ce57fc072477e18f9f50fe500d2fa9975ded4c3667b",
+      "sources": [
+        {
+          "name": "黑龙江考后解读",
+          "url": "https://m.offcn.com/hljgwy/2026/0314/36572.html"
+        },
+        {
+          "name": "陕西考后解读",
+          "url": "https://sa.offcn.com/html/2026/03/386054.html"
+        },
+        {
+          "name": "辽宁A、安徽B材料",
+          "url": "https://github.com/ProfessorZhi/gwy-zhenti"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
       "questions": 129,
       "unique": 129,
       "images": 0,
-      "sha256": "b031968a7178861ddc30c5ab443c3fba993f127809ac7217f8cd251301a63eba",
+      "sha256": "9a1892dfb12a74d178c0fb8bd4b266efe7c87d8b75dbb23ac99277ee820c17af",
       "sources": [
         {
           "name": "北京",
@@ -3128,6 +3151,21 @@
         {
           "name": "山东",
           "url": "https://pan.quark.cn/s/0ac988ac24c2"
+        }
+      ]
+    },
+    {
+      "id": "kb-bj51",
+      "title": "省考行测 · 北京阅读和图形推理补录 · 2026",
+      "papers": 1,
+      "questions": 26,
+      "unique": 26,
+      "images": 16,
+      "sha256": "43af895ef58fe5e7d41efe1f6cda6d2809380ab4596720a826e29d339f40dfc0",
+      "sources": [
+        {
+          "name": "北京回忆卷",
+          "url": "https://pan.quark.cn/s/7ae0f9df680b"
         }
       ]
     },
