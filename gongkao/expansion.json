@@ -2769,6 +2769,37 @@
       ]
     },
     {
+      "id": "kb-jssd",
+      "title": "省考申论 · 苏鲁浙皖早年卷 · 2002–2008",
+      "papers": 19,
+      "questions": 62,
+      "unique": 62,
+      "images": 0,
+      "sha256": "5e1a67c48548a894f3f45766af8df1636ff3b0cbf9400cfb6ea958b7021e4aaa",
+      "sources": [
+        {
+          "name": "江苏历年卷",
+          "url": "https://pan.quark.cn/s/7c8607ee85af"
+        },
+        {
+          "name": "山东历年卷",
+          "url": "https://pan.quark.cn/s/0ac988ac24c2"
+        },
+        {
+          "name": "浙江历年卷",
+          "url": "https://pan.quark.cn/s/e93a786fa4f6"
+        },
+        {
+          "name": "安徽历年卷",
+          "url": "https://pan.quark.cn/s/c86b19398248"
+        },
+        {
+          "name": "山东2004第2题分值",
+          "url": "https://edu.sina.com.cn/official/2009-09-02/1321217317.shtml"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
