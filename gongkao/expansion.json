@@ -2934,6 +2934,21 @@
       ]
     },
     {
+      "id": "kb-xz16",
+      "title": "省考申论 · 西藏署名练习卷（卷别待核） · 2016",
+      "papers": 1,
+      "questions": 4,
+      "unique": 4,
+      "images": 0,
+      "sha256": "ba46a209c803422211604dcd08aa78b8b8dd662b69fc6e785254a868bb3b2827",
+      "sources": [
+        {
+          "name": "2016年署名题本",
+          "url": "https://www.yeyulingfeng.com/wendang/91691407.html"
+        }
+      ]
+    },
+    {
       "id": "kb-gnqs",
       "title": "省考申论 · 赣宁青陕早年卷 · 2006–2010",
       "papers": 9,
