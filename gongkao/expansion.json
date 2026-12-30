@@ -2611,6 +2611,25 @@
       ]
     },
     {
+      "id": "kb-hush",
+      "title": "省考申论 · 上海早年卷 · 2003–2009",
+      "papers": 5,
+      "questions": 19,
+      "unique": 19,
+      "images": 0,
+      "sha256": "46335508d991211ebc932e5ea291b6854fed80cc0b79d0c557687d8257a61559",
+      "sources": [
+        {
+          "name": "上海历年卷",
+          "url": "https://pan.quark.cn/s/21d308c3e18a"
+        },
+        {
+          "name": "上海2004题材对读",
+          "url": "https://www.eol.cn/gongwuyuan/shenlun/201002/t20100226_451315.shtml"
+        }
+      ]
+    },
+    {
       "id": "kb-jlh",
       "title": "省考申论 · 冀黑琼早年卷 · 2004–2009",
       "papers": 12,
@@ -2815,6 +2834,25 @@
         {
           "name": "重庆历年卷",
           "url": "https://pan.quark.cn/s/b267025e9ed9"
+        }
+      ]
+    },
+    {
+      "id": "kb-dxj",
+      "title": "省考申论 · 滇新早年卷 · 2004–2009",
+      "papers": 8,
+      "questions": 23,
+      "unique": 23,
+      "images": 0,
+      "sha256": "d7a17035f34022f6beaa92e15ce7032451aa99d259e1255bc722f4afe8caa588",
+      "sources": [
+        {
+          "name": "新疆历年卷",
+          "url": "https://pan.quark.cn/s/ea15b8900851"
+        },
+        {
+          "name": "云南历年卷",
+          "url": "https://pan.quark.cn/s/ba769dff7c8b"
         }
       ]
     },
