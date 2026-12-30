@@ -1500,6 +1500,108 @@
       ]
     },
     {
+      "id": "kb-gkmt",
+      "title": "公务员面试 · 海关气象统计海事 · 2026",
+      "papers": 10,
+      "questions": 31,
+      "unique": 31,
+      "images": 0,
+      "sha256": "d44c1f73940074b82ffe269ae49bcb11de8ed41d280712da4c44501a6c2b9cb5",
+      "sources": [
+        {
+          "name": "3月10日海关",
+          "url": "https://www.aipta.com/article/10696.html"
+        },
+        {
+          "name": "3月12日海关",
+          "url": "https://www.aipta.com/article/10697.html"
+        },
+        {
+          "name": "3月13日海关",
+          "url": "https://www.aipta.com/article/10698.html"
+        },
+        {
+          "name": "3月14日海关",
+          "url": "https://www.aipta.com/article/10699.html"
+        },
+        {
+          "name": "3月13日气象局",
+          "url": "https://www.aipta.com/article/10700.html"
+        },
+        {
+          "name": "3月14日气象局",
+          "url": "https://www.aipta.com/article/10701.html"
+        },
+        {
+          "name": "3月17日统计局调查队",
+          "url": "https://www.aipta.com/article/10710.html"
+        },
+        {
+          "name": "3月19日海事局",
+          "url": "https://www.aipta.com/article/10763.html"
+        },
+        {
+          "name": "3月20日海事局",
+          "url": "https://www.aipta.com/article/10764.html"
+        },
+        {
+          "name": "3月21日海事局",
+          "url": "https://www.aipta.com/article/10765.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-traintax",
+      "title": "公务员面试 · 税务互动与铁路公安 · 2022–2026",
+      "papers": 10,
+      "questions": 29,
+      "unique": 29,
+      "images": 0,
+      "sha256": "c9be261c6186563bb1a887677196f3598b1737fbb2ffb14c6ff8643006d08cbf",
+      "sources": [
+        {
+          "name": "3月14日税务局",
+          "url": "https://www.aipta.com/article/10703.html"
+        },
+        {
+          "name": "3月15日税务局",
+          "url": "https://www.aipta.com/article/10702.html"
+        },
+        {
+          "name": "3月16日税务局",
+          "url": "https://www.aipta.com/article/10708.html"
+        },
+        {
+          "name": "3月17日税务局",
+          "url": "https://www.aipta.com/article/10709.html"
+        },
+        {
+          "name": "3月18日税务局",
+          "url": "https://www.aipta.com/article/10711.html"
+        },
+        {
+          "name": "3月19日税务局",
+          "url": "https://www.aipta.com/article/10712.html"
+        },
+        {
+          "name": "7月13日铁路公安",
+          "url": "https://www.aipta.com/article/10831.html"
+        },
+        {
+          "name": "3月14日铁路公安",
+          "url": "https://www.aipta.com/article/10832.html"
+        },
+        {
+          "name": "3月15日铁路公安",
+          "url": "https://www.aipta.com/article/10833.html"
+        },
+        {
+          "name": "3月16日铁路公安",
+          "url": "https://www.aipta.com/article/10834.html"
+        }
+      ]
+    },
+    {
       "id": "kb-ms24",
       "title": "公务员面试 · 税务海关人民银行与广东小组讨论 · 2021–2024",
       "papers": 17,
@@ -1553,6 +1655,33 @@
         {
           "name": "国考面试册",
           "url": "https://static.32xueyuan.com/zq/u/cms/www/202501/15101827s5kp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-jg26ms",
+      "title": "公务员面试 · 金融监管通用与专业题 · 2026",
+      "papers": 4,
+      "questions": 30,
+      "unique": 30,
+      "images": 0,
+      "sha256": "5512e2ee6411d6c3a103247ee9544707eaea97add79632fec464f11d1d9434de",
+      "sources": [
+        {
+          "name": "3月21日金管局",
+          "url": "https://www.aipta.com/article/10824.html"
+        },
+        {
+          "name": "3月22日金管局",
+          "url": "https://www.aipta.com/article/10830.html"
+        },
+        {
+          "name": "3月21日金管局专业题",
+          "url": "https://www.aipta.com/article/10825.html"
+        },
+        {
+          "name": "3月22日金管局专业题",
+          "url": "https://www.aipta.com/article/10826.html"
         }
       ]
     },
