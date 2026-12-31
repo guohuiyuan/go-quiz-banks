@@ -523,7 +523,7 @@
       "questions": 4079,
       "unique": 4079,
       "images": 1786,
-      "sha256": "35798a6651dc9335f7f477471b57410b25192c213f8765f10c370b80a2308a50",
+      "sha256": "52ded65dcb3ea3d191c3391b03d4d182e364b0db96582c388f670e47c3352a42",
       "sources": [
         {
           "name": "上岸 v1.0.2",
@@ -1902,6 +1902,37 @@
       ]
     },
     {
+      "id": "kb-gaz63",
+      "title": "公安招警 · 公安部直属单位综合测试整卷 · 2019",
+      "papers": 1,
+      "questions": 100,
+      "unique": 100,
+      "images": 21,
+      "sha256": "c907b4f641b2eaa7b143be6d2c340ea347331264fb5d4923c9c8a220b56841b0",
+      "sources": [
+        {
+          "name": "综合测试题本",
+          "url": "https://gwysydw.com/bs/gk/news_77500.html"
+        },
+        {
+          "name": "答案表",
+          "url": "https://gwysydw.com/bs/gk/news_77500.html?page=5"
+        },
+        {
+          "name": "我爱真题网对读",
+          "url": "https://www.woaizhenti.com/answer/1551422614251"
+        },
+        {
+          "name": "观光园统计资料",
+          "url": "https://tjj.beijing.gov.cn/zt/jjshfztj/ztbg/201706/P020191213408262061448.pdf"
+        },
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
       "id": "kb-bjga19",
       "title": "公安招警 · 北京公安专业科目 · 2019",
       "papers": 1,
@@ -1913,6 +1944,73 @@
         {
           "name": "原卷及解析",
           "url": "https://github.com/Yaoyuan-Zhang319/AdministrativeAptitudeTest/blob/1896de17764058dc1199d668edbf9f7e96cbc77a/%E7%9C%81%E8%80%83%E4%BB%A5%E5%8F%8A%E5%B8%82%E8%80%83/%E5%8C%97%E4%BA%AC%E5%B8%82%E8%80%83%EF%BC%88%E7%AD%94%E6%A1%88%E9%99%84%E5%9C%A8%E6%9C%80%E5%90%8E%E9%9D%A2%EF%BC%89/2019%E5%B9%B4%E5%8C%97%E4%BA%AC%E5%B8%82%E5%85%AC%E5%8A%A1%E5%91%98%E8%80%83%E8%AF%95%E3%80%8A%E5%85%AC%E5%AE%89%E4%B8%93%E4%B8%9A%E7%A7%91%E7%9B%AE%E3%80%8B%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-gak63",
+      "title": "公安招警 · 国考公安专业科目及情境题补录 · 2017–2020",
+      "papers": 4,
+      "questions": 260,
+      "unique": 260,
+      "images": 43,
+      "sha256": "876424267129c1a0d5e57925dfa49380d5b891cfda5b6a7dcf1bcac8eab74fbd",
+      "sources": [
+        {
+          "name": "2017 题本",
+          "url": "https://gwysydw.com/bs/gk/news_77511.html?page=3"
+        },
+        {
+          "name": "2017 答案",
+          "url": "https://gwysydw.com/bs/gk/news_77511.html?page=5"
+        },
+        {
+          "name": "2017 爱真题",
+          "url": "https://www.aipta.com/article/3154.html"
+        },
+        {
+          "name": "2017 另版答案",
+          "url": "https://www.woaizhenti.com/answer/1509524614236"
+        },
+        {
+          "name": "2018 题本",
+          "url": "https://gwysydw.com/bs/gk/news_77515.html"
+        },
+        {
+          "name": "2018 答案",
+          "url": "https://gwysydw.com/bs/gk/news_77515.html?page=5"
+        },
+        {
+          "name": "2018 爱真题",
+          "url": "https://www.aipta.com/article/3155.html"
+        },
+        {
+          "name": "2019 题本",
+          "url": "https://gwysydw.com/bs/gk/news_77522.html?page=3"
+        },
+        {
+          "name": "2019 答案",
+          "url": "https://gwysydw.com/bs/gk/news_77522.html?page=5"
+        },
+        {
+          "name": "2019 爱真题",
+          "url": "https://www.aipta.com/article/3156.html"
+        },
+        {
+          "name": "2019 另版答案",
+          "url": "https://www.woaizhenti.com/answer/1551420966454"
+        },
+        {
+          "name": "2020 题本",
+          "url": "https://gwysydw.com/bs/gk/news_77532.html"
+        },
+        {
+          "name": "2020 答案",
+          "url": "https://gwysydw.com/bs/gk/news_77532.html?page=5"
+        },
+        {
+          "name": "2020 爱真题",
+          "url": "https://www.aipta.com/article/3157.html"
         }
       ]
     },
@@ -1938,7 +2036,7 @@
       "questions": 97,
       "unique": 97,
       "images": 104,
-      "sha256": "44ebf3f3abd881e2742aa26f268f0461ea2c8cc4345886513dd101a2ab1625ad",
+      "sha256": "704bce36e67e164bc25151bbf4bcbc5318de7d501811c6392df1cde6b9d0f8d9",
       "sources": [
         {
           "name": "广东23·1791材料",
@@ -2021,7 +2119,7 @@
       "questions": 638,
       "unique": 638,
       "images": 170,
-      "sha256": "26ed443c9740761c8beefb6b4ea64711c9df9f2d6e49268478311c0b108dfd5f",
+      "sha256": "b02e2f90ccb881c87d397dfd764cf2f16cda66372cbd1a80448995a3890a4e10",
       "sources": [
         {
           "name": "沪辅23卷",
