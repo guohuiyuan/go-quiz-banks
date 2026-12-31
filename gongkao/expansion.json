@@ -1231,6 +1231,87 @@
       ]
     },
     {
+      "id": "kb-gd-int-s1",
+      "title": "事业单位面试 · 广东各地 · 2014–2019",
+      "papers": 86,
+      "questions": 247,
+      "unique": 247,
+      "images": 0,
+      "sha256": "c67939cd8a7a2561c2d707be8f105fb28104a103f4fd25c87c8ce7001ee37af5",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2015年6月13日广东省深圳市光明新区面试真题",
+          "url": "https://www.woaizhenti.com/paper/1557379430735614"
+        },
+        {
+          "name": "2015年8月3日上午广东省粤东西北肇庆考区卫生岗面试真题",
+          "url": "https://www.woaizhenti.com/paper/1557379430734325"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-s2",
+      "title": "事业单位面试 · 广东各地 · 2020–2022",
+      "papers": 103,
+      "questions": 277,
+      "unique": 277,
+      "images": 0,
+      "sha256": "6e92af7799f7ea586fc45b9f6e4dbe3d5e5ff28fdfd07daf670930f47925cb73",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2020年11月30日下午广东省揭阳市事业单位面试题",
+          "url": "https://www.woaizhenti.com/paper/1667998857796"
+        },
+        {
+          "name": "2020年11月30日广东省佛山市事业单位面试题",
+          "url": "https://www.woaizhenti.com/paper/1620304500935109"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-s3",
+      "title": "事业单位面试 · 广东各地 · 2023–2026",
+      "papers": 130,
+      "questions": 363,
+      "unique": 363,
+      "images": 0,
+      "sha256": "988299cd5e34288c08831280d551d6eb0b50bc9a2b70692861a86ccbae9f5a7c",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2023年6月28日广东省惠州市直事业单位面试题",
+          "url": "https://www.woaizhenti.com/paper/1702961780722"
+        },
+        {
+          "name": "2023年7月5日上午广东省清远市佛冈县事业单位面试",
+          "url": "https://www.woaizhenti.com/paper/1739531117635"
+        }
+      ]
+    },
+    {
       "id": "kb-gj-1",
       "title": "公共基础知识 · 2001–2014 (1)",
       "papers": 143,
@@ -1994,6 +2075,87 @@
       ]
     },
     {
+      "id": "kb-gd-int-leader",
+      "title": "公务员面试 · 广东无领导小组讨论 · 2020–2023",
+      "papers": 26,
+      "questions": 26,
+      "unique": 26,
+      "images": 0,
+      "sha256": "8e435f05fee0e15d518a520678d5708085ffb71cdda52b2dea9c218518769487",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2023年4月20日上午广东省考面试题",
+          "url": "https://www.woaizhenti.com/paper/1685967005934"
+        },
+        {
+          "name": "2023年4月21日上午广东省考面试题",
+          "url": "https://www.woaizhenti.com/paper/1685967006156"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-g1",
+      "title": "公务员面试 · 广东结构化 · 2013–2016",
+      "papers": 74,
+      "questions": 375,
+      "unique": 375,
+      "images": 0,
+      "sha256": "5d02cfa2ba01b10b56776ff8a919fe7ddf9b5a9f00d3f9a75ca199b931b2cba5",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2015年5月15日下午广东省乡镇面试真题",
+          "url": "https://www.woaizhenti.com/paper/1551781239896214"
+        },
+        {
+          "name": "2016年6月14日上午广东省乡镇面试真题",
+          "url": "https://www.woaizhenti.com/paper/1551780918626810"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-g2",
+      "title": "公务员面试 · 广东结构化 · 2017–2026",
+      "papers": 108,
+      "questions": 393,
+      "unique": 393,
+      "images": 0,
+      "sha256": "cd40f70c1753e9f676153cb1f467b2d578778a186d2dc6215289f5a440ca2570",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2018年6月22日下午广东省公务员面试真题",
+          "url": "https://www.woaizhenti.com/paper/1551690581963253"
+        },
+        {
+          "name": "2019年6月16日上午广东省考",
+          "url": "https://www.woaizhenti.com/paper/1562758372704497"
+        }
+      ]
+    },
+    {
       "id": "kb-wlms",
       "title": "公务员面试 · 无领导小组讨论 · 2024",
       "papers": 4,
@@ -2538,6 +2700,33 @@
         {
           "name": "来源与使用限制",
           "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-ps",
+      "title": "公安招警 · 广东公安联考与深圳辅警口试 · 2018–2024",
+      "papers": 25,
+      "questions": 66,
+      "unique": 66,
+      "images": 0,
+      "sha256": "565d07e9f08766d3e201da2d430c8c30cbad352d56b806ff966225c31dd70555",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2018年4月23日广东省深圳市辅警面试题",
+          "url": "https://www.woaizhenti.com/paper/1629904404574"
+        },
+        {
+          "name": "2018年4月24日广东省深圳市辅警面试题",
+          "url": "https://www.woaizhenti.com/paper/1629904404682"
         }
       ]
     },
@@ -5115,6 +5304,33 @@
       ]
     },
     {
+      "id": "kb-gd-int-xd",
+      "title": "选调生 · 广东面试 · 2018–2024",
+      "papers": 16,
+      "questions": 39,
+      "unique": 39,
+      "images": 0,
+      "sha256": "d6a09f491902a9430c1533d7c6e472e5d0b958c7c18b712c31546b8550ac965d",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2024年2月29日上午广东省选调生面试题",
+          "url": "https://www.woaizhenti.com/paper/1712829766662"
+        },
+        {
+          "name": "2024年2月29日下午广东省选调生面试题",
+          "url": "https://www.woaizhenti.com/paper/1712829766964"
+        }
+      ]
+    },
+    {
       "id": "kb-zjxd",
       "title": "选调生 · 浙江申论 · 2022–2026",
       "papers": 5,
@@ -5278,6 +5494,29 @@
         {
           "name": "2024北辰遴选参考",
           "url": "https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=152410&sub_cat_id=187"
+        }
+      ]
+    },
+    {
+      "id": "kb-gd-int-lx",
+      "title": "遴选 · 广东省直与佛山口试 · 2022",
+      "papers": 2,
+      "questions": 6,
+      "unique": 6,
+      "images": 0,
+      "sha256": "f1ddcdd4a6a5ed172dccde1b8c9535b64fdb06e294fafc4f7d36390290fc89b9",
+      "sources": [
+        {
+          "name": "广东面试资料",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native"
+        },
+        {
+          "name": "题目索引",
+          "url": "https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json"
+        },
+        {
+          "name": "2022年1月25日广东遴选真题",
+          "url": "https://www.woaizhenti.com/paper/1653370889822"
         }
       ]
     },
