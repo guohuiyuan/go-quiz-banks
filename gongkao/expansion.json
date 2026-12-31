@@ -409,6 +409,60 @@
       ]
     },
     {
+      "id": "kb-zy26ab",
+      "title": "事业单位综应 · 2026 年上半年 A、B 类联考",
+      "papers": 2,
+      "questions": 10,
+      "unique": 10,
+      "images": 0,
+      "sha256": "e4e31c48ba563a6bf1e48a7db7abc79e4405cec7e32a2252577baf72f9962693",
+      "sources": [
+        {
+          "name": "2026年3月28日全国事业单位联考A类《综合应用能力》（回忆版）",
+          "url": "https://gwysydw.com/bs/sydw/news_258106.html"
+        },
+        {
+          "name": "A 类 · 分值校对",
+          "url": "https://www.woaizhenti.com/paper/1782628631263"
+        },
+        {
+          "name": "2026年3月29日全国事业单位联考B类《综合应用能力》（回忆版）",
+          "url": "https://gwysydw.com/bs/sydw/news_258107.html"
+        },
+        {
+          "name": "B 类 · 题面及第 5 题",
+          "url": "https://www.aipta.com/article/10732.html"
+        },
+        {
+          "name": "B 类 · 画线及题号",
+          "url": "https://www.woaizhenti.com/paper/1782628631363"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy26d",
+      "title": "事业单位综应 · 2026 年上半年 D 类中小学联考",
+      "papers": 2,
+      "questions": 9,
+      "unique": 9,
+      "images": 0,
+      "sha256": "8c94d42e59a1654729ffd7bad21dde79a9d616ca05b22300cdedb018bdf0fdf9",
+      "sources": [
+        {
+          "name": "2026年3月29日全国事业单位联考D类《综合应用能力》（小学）（回忆版）",
+          "url": "https://gwysydw.com/bs/jsgz/news_259583.html"
+        },
+        {
+          "name": "D 类小学 · 题目及征文校对",
+          "url": "https://sjds.net/605692.html"
+        },
+        {
+          "name": "2026年3月29日全国事业单位联考D类《综合应用能力》（中学）（回忆版）",
+          "url": "https://gwysydw.com/bs/jsgz/news_259582.html"
+        }
+      ]
+    },
+    {
       "id": "kb-zy",
       "title": "事业单位综应 · 地方卷 · 2014–2025",
       "papers": 151,
