@@ -510,14 +510,26 @@
       "id": "kb-zc-6b",
       "title": "事业单位职测 · 地方卷 · 2023 (6b)",
       "papers": 33,
-      "questions": 2080,
-      "unique": 2080,
+      "questions": 2081,
+      "unique": 2081,
       "images": 1136,
-      "sha256": "967b8be5fd20e8e368d67291a3efbc029b331a2c83a13f6bf9fd5bc1468f2816",
+      "sha256": "0ccfd66a072d4930be0a3e8f2fd96f6a06430719eb18567bdf15fa1adb0c253d",
       "sources": [
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "石家庄题序",
+          "url": "https://www.woaizhenti.com/paper/1688689112134"
+        },
+        {
+          "name": "七段材料",
+          "url": "https://www.7k7x.com/wenzhang/12010de0-3f66-11f0-ab40-1b6a1cbebc79"
+        },
+        {
+          "name": "原文核对",
+          "url": "https://opinion.people.com.cn/n1/2023/0314/c223228-32644173.html"
         }
       ]
     },
