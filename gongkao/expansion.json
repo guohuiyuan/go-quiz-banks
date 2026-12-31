@@ -398,6 +398,45 @@
       ]
     },
     {
+      "id": "kb-zc2205",
+      "title": "事业单位职测 · 2022年5月21日 A–E 类题本",
+      "papers": 5,
+      "questions": 500,
+      "unique": 282,
+      "images": 667,
+      "sha256": "e78d0d03bd932a3bbfe1a130be90333935ef78476d5d39273ba1e8b474a59d0f",
+      "sources": [
+        {
+          "name": "A 类题本及解析",
+          "url": "https://pan.quark.cn/s/46bc623376d9"
+        },
+        {
+          "name": "B 类题本及解析",
+          "url": "https://pan.quark.cn/s/a2913b755a8e"
+        },
+        {
+          "name": "C 类题本及解析",
+          "url": "https://pan.quark.cn/s/9f3bf7a14d2f"
+        },
+        {
+          "name": "D 类题本及解析",
+          "url": "https://pan.quark.cn/s/16cf4d368838"
+        },
+        {
+          "name": "E 类题本及解析",
+          "url": "https://pan.quark.cn/s/298f2da5c8d9"
+        },
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "同题对照",
+          "url": "https://www.chinagwy.org/files/20210914170634_84262.pdf#page=11"
+        }
+      ]
+    },
+    {
       "id": "kb-sczc",
       "title": "事业单位职测 · 四川补卷 · 2015–2021",
       "papers": 37,
