@@ -742,10 +742,10 @@
       "id": "kb-sczc",
       "title": "事业单位职测 · 四川补卷 · 2015–2021",
       "papers": 37,
-      "questions": 1241,
-      "unique": 1241,
+      "questions": 1312,
+      "unique": 1286,
       "images": 48,
-      "sha256": "dad4863b24e258990cf275f0fb7a4971d02221d267dec882fc7cb5cb0a4b61c7",
+      "sha256": "7cd3f1e1d3daa0d437cc57f5fbe5a0dee4975db41fcab0503946dac5eae5adbd",
       "sources": [
         {
           "name": "四川历年真题",
@@ -825,7 +825,7 @@
       "questions": 4079,
       "unique": 4079,
       "images": 1786,
-      "sha256": "52ded65dcb3ea3d191c3391b03d4d182e364b0db96582c388f670e47c3352a42",
+      "sha256": "c560ffe479c05d7caa1c902d8578184fe306c41857399a2562094ac76323850a",
       "sources": [
         {
           "name": "上岸 v1.0.2",
