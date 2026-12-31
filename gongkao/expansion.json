@@ -3086,6 +3086,25 @@
       ]
     },
     {
+      "id": "kb-zjsl65",
+      "title": "省考申论 · 浙江 A、B、C 类 · 2022",
+      "papers": 3,
+      "questions": 12,
+      "unique": 12,
+      "images": 0,
+      "sha256": "34ec80a52b7c9e10b3a331fa084d9578e5bce2dced6194df815cf0683e7c90f5",
+      "sources": [
+        {
+          "name": "题本与参考答案",
+          "url": "https://www.yeyulingfeng.com/wendang/91837206.html"
+        },
+        {
+          "name": "2021 年 A 类异卷核对",
+          "url": "https://www.chinagwy.net/zjsk/156285.jhtml"
+        }
+      ]
+    },
+    {
       "id": "kb-sl26",
       "title": "省考申论 · 湖北、新疆与云南补卷 · 2026",
       "papers": 4,
