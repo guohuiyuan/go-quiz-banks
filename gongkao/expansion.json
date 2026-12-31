@@ -3134,7 +3134,7 @@
       "questions": 129,
       "unique": 129,
       "images": 0,
-      "sha256": "9a1892dfb12a74d178c0fb8bd4b266efe7c87d8b75dbb23ac99277ee820c17af",
+      "sha256": "ed1a2e1aab90e05b6689b3d0b166ed7060e1ccc3f4e9923e73799a51f7b2b9f2",
       "sources": [
         {
           "name": "北京",
@@ -3204,6 +3204,33 @@
         {
           "name": "零壹教育版",
           "url": "https://32706041.s21i.faiusr.com/61/ABUIABA9GAAgmojmtQYo_tTb8gY.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-sd53",
+      "title": "省考行测 · 山东图表与数量推理补录 · 2026",
+      "papers": 1,
+      "questions": 39,
+      "unique": 39,
+      "images": 9,
+      "sha256": "06c768d39c582c7cb53fb3b55b6b82c745f36bdda3f60471463b28295f9d5393",
+      "sources": [
+        {
+          "name": "山东回忆卷",
+          "url": "https://pan.quark.cn/s/0ac988ac24c2"
+        },
+        {
+          "name": "可编辑版对读",
+          "url": "https://www.yeyulingfeng.com/wendang/91697955.html"
+        },
+        {
+          "name": "赠送版解析",
+          "url": "https://www.scribd.com/document/1102571094/"
+        },
+        {
+          "name": "法治宣传教育法",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2026/art_deb49e5cac3a4b24b582f7d8d9ad83d8.html"
         }
       ]
     },
@@ -3279,8 +3306,39 @@
       "questions": 31,
       "unique": 24,
       "images": 0,
-      "sha256": "c9b1d958716f56f8d91ab3434d312314722e738cd6c0998ffc17d8b6b76e15fb",
+      "sha256": "7e529ca811a5816853604d6bbcd16d995b5090560337b60b95148b35ccebceed",
       "sources": [
+        {
+          "name": "B 类回忆版",
+          "url": "https://www.yeyulingfeng.com/wendang/91700740.html"
+        },
+        {
+          "name": "C 类回忆版",
+          "url": "https://www.yeyulingfeng.com/wendang/91700742.html"
+        },
+        {
+          "name": "中国水资源公报",
+          "url": "https://www.chinawater.com.cn/yw/202506/t20250605_1065282.html"
+        },
+        {
+          "name": "官方储备资产",
+          "url": "https://www.safe.gov.cn/safe/gfcbzc/"
+        }
+      ]
+    },
+    {
+      "id": "kb-js52",
+      "title": "省考行测 · 江苏资料分析补录 · 2026",
+      "papers": 3,
+      "questions": 26,
+      "unique": 19,
+      "images": 2,
+      "sha256": "30ea6486de6c2e97c86b2b6dcbbf49c83f75dc024fa33cf3f3da60b966ac3711",
+      "sources": [
+        {
+          "name": "江苏A原卷",
+          "url": "https://pan.quark.cn/s/8aee114bcba7"
+        },
         {
           "name": "B 类回忆版",
           "url": "https://www.yeyulingfeng.com/wendang/91700740.html"
