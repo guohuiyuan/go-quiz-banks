@@ -3359,6 +3359,33 @@
       ]
     },
     {
+      "id": "kb-yn67",
+      "title": "省考行测 · 云南 110 题回忆版 · 2022",
+      "papers": 1,
+      "questions": 110,
+      "unique": 110,
+      "images": 25,
+      "sha256": "c8903b3d479ff9c8b7871b5308dacc0645fd8aa886f44ef5f2c6b1d1465e58ea",
+      "sources": [
+        {
+          "name": "110 题回忆版",
+          "url": "https://gwy.gkzhenti.cn/paper/1659959414716"
+        },
+        {
+          "name": "星光题本",
+          "url": "https://upload.xingguanggongkao.com/pdf/2022%E5%B9%B4%E4%BA%91%E5%8D%97%E7%9C%81%E5%85%AC%E5%8A%A1%E5%91%98%E5%BD%95%E7%94%A8%E8%80%83%E8%AF%95%E3%80%8A%E8%A1%8C%E6%B5%8B%E3%80%8B%E7%9C%9F%E9%A2%98%EF%BC%88%E8%80%83%E7%94%9F%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89.pdf"
+        },
+        {
+          "name": "第 88 题华图解析",
+          "url": "https://m.ha.huatu.com/2022/0710/3712804.html"
+        },
+        {
+          "name": "联考对照",
+          "url": "https://github.com/ProfessorZhi/gwy-zhenti/tree/9ebfb7ca9ec8473391445bde3758945d8b3337a8"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
