@@ -17,6 +17,45 @@
       ]
     },
     {
+      "id": "kb-sz20b69",
+      "title": "三支一扶 · 山东与天津笔试 · 2020",
+      "papers": 2,
+      "questions": 142,
+      "unique": 142,
+      "images": 5,
+      "sha256": "e5d033690ed237b2416848ab56d5183bdb8897d298a9c83c341311614b6a9e1a",
+      "sources": [
+        {
+          "name": "2020年山东三支一扶笔试",
+          "url": "https://gwysydw.com/bs/szyfst/news_73859.html"
+        },
+        {
+          "name": "2020年山东三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_73859.html?page=4"
+        },
+        {
+          "name": "2020年天津三支一扶笔试",
+          "url": "https://gwysydw.com/bs/szyfst/news_74497.html"
+        },
+        {
+          "name": "2020年天津三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_74497.html?page=4"
+        },
+        {
+          "name": "2020年天津三支一扶第42题对照",
+          "url": "https://www.woaizhenti.com/paper/1601469911291cam"
+        },
+        {
+          "name": "2020年天津三支一扶第53题对照",
+          "url": "https://www.yeyulingfeng.com/wendang/92220724.html"
+        },
+        {
+          "name": "2020年天津三支一扶第54题对照",
+          "url": "https://www.renrendoc.com/paper/339233859.html"
+        }
+      ]
+    },
+    {
       "id": "kb-gxsz",
       "title": "三支一扶 · 广西笔试 · 2024",
       "papers": 1,
@@ -28,6 +67,41 @@
         {
           "name": "广西笔试",
           "url": "https://www.zgoog.com/uploadfile/2025/0626/20250626040859669.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-sz20a69",
+      "title": "三支一扶 · 晋豫甘公共基础与综合知识 · 2020",
+      "papers": 3,
+      "questions": 302,
+      "unique": 302,
+      "images": 0,
+      "sha256": "6e39ef038f4eabd2b756fe9bc9af313c4c6aaba67cf921350b9b0c092264abbc",
+      "sources": [
+        {
+          "name": "2020年8月1日山西三支一扶综合知识",
+          "url": "https://gwysydw.com/bs/szyfst/news_74552.html"
+        },
+        {
+          "name": "2020年山西三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_74552.html?page=6"
+        },
+        {
+          "name": "2020年河南三支一扶公共基础知识",
+          "url": "https://gwysydw.com/bs/szyfst/news_74515.html"
+        },
+        {
+          "name": "2020年河南三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_74515.html?page=4"
+        },
+        {
+          "name": "2020年甘肃三支一扶公共基础知识",
+          "url": "https://gwysydw.com/bs/szyfst/news_74572.html"
+        },
+        {
+          "name": "2020年甘肃三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_74572.html?page=5"
         }
       ]
     },
@@ -197,6 +271,53 @@
         {
           "name": "河南13·2142答",
           "url": "https://gwy.gkzhenti.cn/answer/1509505902142"
+        }
+      ]
+    },
+    {
+      "id": "kb-szcq69",
+      "title": "三支一扶 · 重庆综合知识 · 2021–2022",
+      "papers": 2,
+      "questions": 150,
+      "unique": 150,
+      "images": 0,
+      "sha256": "4dba4b08da052456b2e73a6b5d52e026ef50efe3780d9cf594d7e4285f95a504",
+      "sources": [
+        {
+          "name": "2021年重庆三支一扶综合知识",
+          "url": "https://gwysydw.com/bs/szyfst/news_239687.html"
+        },
+        {
+          "name": "2021年重庆三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_239687.html?page=2"
+        },
+        {
+          "name": "2021年重庆三支一扶第36题对照",
+          "url": "https://www.huatu.com/szyf/20240111/2719575.html"
+        },
+        {
+          "name": "2022年重庆三支一扶综合知识",
+          "url": "https://gwysydw.com/bs/szyfst/news_239688.html"
+        },
+        {
+          "name": "2022年重庆三支一扶答案表",
+          "url": "https://gwysydw.com/bs/szyfst/news_239688.html?page=3"
+        },
+        {
+          "name": "重庆 2022 华图 90 题版",
+          "url": "https://m.cq.huatu.com/2022/0817/1682148.html"
+        },
+        {
+          "name": "2022年重庆三支一扶第42题对照",
+          "url": "https://www.nopss.gov.cn/n1/2018/0330/c219468-29898129.html"
+        },
+        {
+          "name": "2022年重庆三支一扶第46题对照",
+          "url": "https://www.stats.gov.cn/xxgk/jd/sjjd2020/202202/t20220228_1827972.html"
+        },
+        {
+          "name": "2022年重庆三支一扶第61题对照",
+          "url": "https://jbcgk.com/wp/search/detail?id=bkqYJz73kX&type=question"
         }
       ]
     },
@@ -3690,6 +3811,21 @@
         {
           "name": "河南行测卷与解析",
           "url": "https://pan.quark.cn/s/ad373271a84a"
+        }
+      ]
+    },
+    {
+      "id": "kb-sqtj69",
+      "title": "社区工作者 · 天津综合能力测试 · 2019",
+      "papers": 1,
+      "questions": 30,
+      "unique": 30,
+      "images": 1,
+      "sha256": "455b52c0e2728b16ee5daf44cbf8fc95ea0a64c7d7839e51a1a071e5eab7a95e",
+      "sources": [
+        {
+          "name": "2019年7月27日天津社区工作者综合能力测试",
+          "url": "https://gwysydw.com/bs/sqgz/news_188526.html"
         }
       ]
     },

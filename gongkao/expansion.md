@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **148 本、101,701 题次**，按题目 ID 合并后有 **100,933 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **152 本、102,325 题次**，按题目 ID 合并后有 **101,551 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -25,10 +25,10 @@
 | [事业单位综应](#事业单位综应) | 6 | 1,774 |
 | [公共基础知识](#公共基础知识) | 13 | 29,835 |
 | [公务员面试](#公务员面试) | 11 | 372 |
-| [三支一扶](#三支一扶) | 5 | 1,745 |
+| [三支一扶](#三支一扶) | 8 | 2,339 |
 | [军队文职](#军队文职) | 10 | 3,864 |
 | [教师招聘](#教师招聘) | 11 | 7,307 |
-| [社区工作者](#社区工作者) | 5 | 1,047 |
+| [社区工作者](#社区工作者) | 6 | 1,077 |
 | [金融监管](#金融监管) | 10 | 1,778 |
 | [证监会](#证监会) | 5 | 369 |
 | [遴选](#遴选) | 5 | 123 |
@@ -170,10 +170,13 @@
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
 | 三支一扶 · 四川 · 2016–2019 | 264 | 4 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scsz |
+| 三支一扶 · 山东与天津笔试 · 2020 | 142 | 2 | [2020年山东三支一扶笔试](https://gwysydw.com/bs/szyfst/news_73859.html) · [2020年山东三支一扶答案表](https://gwysydw.com/bs/szyfst/news_73859.html?page=4) · [2020年天津三支一扶笔试](https://gwysydw.com/bs/szyfst/news_74497.html) · [2020年天津三支一扶答案表](https://gwysydw.com/bs/szyfst/news_74497.html?page=4) · [2020年天津三支一扶第42题对照](https://www.woaizhenti.com/paper/1601469911291cam) · [2020年天津三支一扶第53题对照](https://www.yeyulingfeng.com/wendang/92220724.html) · [2020年天津三支一扶第54题对照](https://www.renrendoc.com/paper/339233859.html) | kb-sz20b69 |
 | 三支一扶 · 广西笔试 · 2024 | 27 | 1 | [广西笔试](https://www.zgoog.com/uploadfile/2025/0626/20250626040859669.pdf) | kb-gxsz |
+| 三支一扶 · 晋豫甘公共基础与综合知识 · 2020 | 302 | 3 | [2020年8月1日山西三支一扶综合知识](https://gwysydw.com/bs/szyfst/news_74552.html) · [2020年山西三支一扶答案表](https://gwysydw.com/bs/szyfst/news_74552.html?page=6) · [2020年河南三支一扶公共基础知识](https://gwysydw.com/bs/szyfst/news_74515.html) · [2020年河南三支一扶答案表](https://gwysydw.com/bs/szyfst/news_74515.html?page=4) · [2020年甘肃三支一扶公共基础知识](https://gwysydw.com/bs/szyfst/news_74572.html) · [2020年甘肃三支一扶答案表](https://gwysydw.com/bs/szyfst/news_74572.html?page=5) | kb-sz20a69 |
 | 三支一扶 · 河南甘肃湖南客观题 · 2013–2023 | 491 | 8 | [河南原卷及解析](https://pan.quark.cn/s/ac7173b99d65) · [甘肃](https://oss.kuke99.com/img/kukenews/pc/20230906/1693984719716_5765.pdf) · [湖南](https://oss.kuke99.com/img/kukenews/pc/20230911/1694398402026_7775.pdf) | kb-szhn |
 | 三支一扶 · 综合应用 · 2019–2023 | 11 | 10 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sz |
 | 三支一扶 · 综合知识与职业能力测验 · 2013–2019 | 952 | 15 | [山西19·4772卷](https://gwy.gkzhenti.cn/paper/1562758555504772) · [山西19·4772答](https://gwy.gkzhenti.cn/answer/1562758555504772) · [山西17·6135卷](https://gwy.gkzhenti.cn/paper/1509501656135) · [山西17·6135答](https://gwy.gkzhenti.cn/answer/1509501656135) · [青海17·2120卷](https://gwy.gkzhenti.cn/paper/1525952862120) · [青海17·2120答](https://gwy.gkzhenti.cn/answer/1525952862120) · [吉林17·9570卷](https://gwy.gkzhenti.cn/paper/1525953309570) · [吉林17·9570答](https://gwy.gkzhenti.cn/answer/1525953309570) · [安徽16·4042卷](https://gwy.gkzhenti.cn/paper/1509501924042) · [安徽16·4042答](https://gwy.gkzhenti.cn/answer/1509501924042) · [山西16·2386卷](https://gwy.gkzhenti.cn/paper/1509504772386) · [山西16·2386答](https://gwy.gkzhenti.cn/answer/1509504772386) · [甘肃16·5658卷](https://gwy.gkzhenti.cn/paper/1509504885658) · [甘肃16·5658答](https://gwy.gkzhenti.cn/answer/1509504885658) · [湖南16·7531卷](https://gwy.gkzhenti.cn/paper/1509505277531) · [湖南16·7531答](https://gwy.gkzhenti.cn/answer/1509505277531) · [山东16·8991卷](https://gwy.gkzhenti.cn/paper/1509505818991) · [山东16·8991答](https://gwy.gkzhenti.cn/answer/1509505818991) · [天津16·1495卷](https://gwy.gkzhenti.cn/paper/1525954371495) · [天津16·1495答](https://gwy.gkzhenti.cn/answer/1525954371495) · [山东16·9804卷](https://gwy.gkzhenti.cn/paper/1562758555509804) · [山东16·9804答](https://gwy.gkzhenti.cn/answer/1562758555509804) · [山东15·6961卷](https://gwy.gkzhenti.cn/paper/1509505846961) · [山东15·6961答](https://gwy.gkzhenti.cn/answer/1509505846961) · [山东15·9854卷](https://gwy.gkzhenti.cn/paper/1562758555509854) · [山东15·9854答](https://gwy.gkzhenti.cn/answer/1562758555509854) · [安徽14·1047卷](https://gwy.gkzhenti.cn/paper/1509505881047) · [安徽14·1047答](https://gwy.gkzhenti.cn/answer/1509505881047) · [河南13·2142卷](https://gwy.gkzhenti.cn/paper/1509505902142) · [河南13·2142答](https://gwy.gkzhenti.cn/answer/1509505902142) | kb-szgk |
+| 三支一扶 · 重庆综合知识 · 2021–2022 | 150 | 2 | [2021年重庆三支一扶综合知识](https://gwysydw.com/bs/szyfst/news_239687.html) · [2021年重庆三支一扶答案表](https://gwysydw.com/bs/szyfst/news_239687.html?page=2) · [2021年重庆三支一扶第36题对照](https://www.huatu.com/szyf/20240111/2719575.html) · [2022年重庆三支一扶综合知识](https://gwysydw.com/bs/szyfst/news_239688.html) · [2022年重庆三支一扶答案表](https://gwysydw.com/bs/szyfst/news_239688.html?page=3) · [重庆 2022 华图 90 题版](https://m.cq.huatu.com/2022/0817/1682148.html) · [2022年重庆三支一扶第42题对照](https://www.nopss.gov.cn/n1/2018/0330/c219468-29898129.html) · [2022年重庆三支一扶第46题对照](https://www.stats.gov.cn/xxgk/jd/sjjd2020/202202/t20220228_1827972.html) · [2022年重庆三支一扶第61题对照](https://jbcgk.com/wp/search/detail?id=bkqYJz73kX&type=question) | kb-szcq69 |
 
 ### 军队文职
 
@@ -210,6 +213,7 @@
 
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
+| 社区工作者 · 天津综合能力测试 · 2019 | 30 | 1 | [2019年7月27日天津社区工作者综合能力测试](https://gwysydw.com/bs/sqgz/news_188526.html) | kb-sqtj69 |
 | 社区工作者 · 抚州与邵武客观题 · 2018–2020 | 139 | 2 | [江西抚州题本](https://www.woaizhenti.com/paper/1625569902131) · [江西抚州答案](https://www.woaizhenti.com/answer/1625569902131) · [福建邵武题本](https://www.woaizhenti.com/paper/1625569883239) · [福建邵武答案](https://www.woaizhenti.com/answer/1625569883239) | kb-sq2 |
 | 社区工作者 · 村社岗位与基层治理 · 2017–2021 | 663 | 10 | [芜湖21卷](https://www.woaizhenti.com/paper/1625569904101) · [芜湖21答](https://www.woaizhenti.com/answer/1625569904101) · [陵川21卷](https://www.woaizhenti.com/paper/1644839386059) · [陵川21答](https://www.woaizhenti.com/answer/1644839386059) · [盐湖21卷](https://www.woaizhenti.com/paper/1644839386169) · [盐湖21答](https://www.woaizhenti.com/answer/1644839386169) · [榆次21卷](https://www.woaizhenti.com/paper/1644839387052) · [榆次21答](https://www.woaizhenti.com/answer/1644839387052) · [武乡21卷](https://www.woaizhenti.com/paper/1649394378127) · [武乡21答](https://www.woaizhenti.com/answer/1649394378127) · [兴县21卷](https://www.woaizhenti.com/paper/1655119616230) · [兴县21答](https://www.woaizhenti.com/answer/1655119616230) · [岳麓20卷](https://www.woaizhenti.com/paper/1625569899060) · [岳麓20答](https://www.woaizhenti.com/answer/1625569899060) · [金牛19卷](https://www.woaizhenti.com/paper/1625569887760) · [金牛19答](https://www.woaizhenti.com/answer/1625569887760) · [北辰19卷](https://www.woaizhenti.com/paper/1625569889068) · [北辰19答](https://www.woaizhenti.com/answer/1625569889068) · [重庆17卷](https://www.woaizhenti.com/paper/1525954639666) · [重庆17答](https://www.woaizhenti.com/answer/1525954639666) · [山西21·6059材料](https://gwy.gkzhenti.cn/paper/1644839386059) | kb-sqold |
 | 社区工作者 · 结构化面试 · 2023–2024 | 25 | 9 | [2023年宝鸡市（3月26日）](https://www.aipta.com/article/10207.html) · [2023年宝鸡市（4月2日）](https://www.aipta.com/article/10206.html) · [2024年铜仁市碧江区](https://www.aipta.com/article/10208.html) · [2024年北京市丰台区](https://www.aipta.com/article/10209.html) · [2024年黔东南天柱县](https://www.aipta.com/article/10210.html) · [2024年北京市海淀区](https://www.aipta.com/article/10211.html) · [2024年北京市朝阳区](https://www.aipta.com/article/10212.html) · [2024年郑州市郑东新区](https://www.aipta.com/article/10213.html) · [2024年芜湖市弋江区](https://www.aipta.com/article/10214.html) | kb-sqms |
@@ -316,6 +320,7 @@
 - 2024 年川渝滇无领导小组讨论 4 场和 2024–2025 年选调生面试 12 场共 36 题。保留材料、讨论要求和题图，参考思路与自评提示为整理补写，非官方评分标准。
 - 山东专额选调 2025 年综合能力测验公基部分选录 24 题。题号沿用回忆版，另写解析。第 10、13、14、21、42 题等有缺文，第 34 题原解列出两个备选答案，第 49、50 题为空。未收录的题号不计入题量。
 - 浙江选调 2022–2026 年申论部分每年两题，附原材料和整理者自评要点。2025 年第二题的分值与合计数矛盾，暂留空。2026 年第二题采用题末标分，并在解析中保留原卷分歧。
+- 三支一扶补入 2020 年山西、河南、甘肃、山东、天津及 2021–2022 年重庆 7 份回忆卷选录，共 594 题次。另补天津 2019 年社区工作者综合能力测试 30 题。重庆 2022 按[华图 90 题版](https://m.cq.huatu.com/2022/0817/1682148.html)排题，原 89 题版第 27、28 题对调，补第 42 题，后续题号顺延，第 61 题按[金标尺同题](https://jbcgk.com/wp/search/detail?id=bkqYJz73kX&type=question)补齐选项。山西第 36、70 题缺选项，天津三支一扶第 75 题选项重复且推论与参考答案不符，这 3 题暂缓。天津三支一扶第 42 题 A 按同卷分数原图更正为 7/27。重庆卷的两处数据及天津卷的两道数量关系题按表中链接校补，非官方定稿。
 - 云南 2022 年行测另收录 [110 题回忆版](https://gwy.gkzhenti.cn/paper/1659959414716)。按星光公考和公开真题库核对题序，79 道沿用本库云南卷，31 道对照其他地区同年联考题，全部沿用原题目 ID。第 88 题公开真题库与[华图解析](https://m.ha.huatu.com/2022/0710/3712804.html)选 A，库内同题选 C，110 题版改为自评。与原 100 题版题序、收题范围不同，不能抵扣旧版第 34 题。
 - 新疆兵团申论两份署名资料各 4 题、各 100 分，均列为部分补入。2020 年笔试[延期至 10 月 11 日](https://www.chinanews.com/sh/2020/09-16/9292748.shtml)，按[中公区县、兵团版](https://m.offcn.com/shenlunpd/2020/1223/14491.html)的节选材料与[同版参考作答](https://m.offcn.com/shenlunpd/2020/1223/14490.html)配套收录。2022 年[县乡卷第 6–7 页](https://www.chinagwy.org/files/20240103145830_64804.pdf#page=6)四道题干、分值和字数要求与新疆同年县乡卷一致，按公开索引片段对读，材料、参考作答和解析图沿用本库新疆卷，复用题目 ID。署名仅代表题源标注，未核实与兵团官方卷别的对应关系。
 - 银保监会 2019–2023 年五个岗位共 15 份回忆卷、1,640 题次。按主来源标年，选录卷保留实际题号。2020 年法律岗共 119 题，英语从第 100 题开始。2021 年各卷可核对到 117 题。2022–2023 年收录 58–99 题的选录卷。2020、2021 年五岗共用的 77 道基础及英语题共用题目 ID。另有 6 道沿用已有财经题的 ID 和解析。
