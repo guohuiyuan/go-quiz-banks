@@ -5556,6 +5556,37 @@
       ]
     },
     {
+      "id": "kb-lx85-sc",
+      "title": "遴选 · 四川机关案例与写作 · 2022–2026",
+      "papers": 5,
+      "questions": 16,
+      "unique": 16,
+      "images": 0,
+      "sha256": "083e1f0d9499228b4e6a8eca8071a05af6390f3fe1c61e0bcfffe12438942616",
+      "sources": [
+        {
+          "name": "四川2022年4月23日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-hdv.html"
+        },
+        {
+          "name": "四川2023年3月25日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-vhk.html"
+        },
+        {
+          "name": "四川2024年3月23日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-fru.html"
+        },
+        {
+          "name": "四川2025年3月22日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-rxe.html"
+        },
+        {
+          "name": "四川2026年5月10日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-inc.html"
+        }
+      ]
+    },
+    {
       "id": "kb-lx82-sd",
       "title": "遴选 · 山东机关案例与写作 · 2021–2026",
       "papers": 5,
@@ -5733,6 +5764,37 @@
         {
           "name": "2022年12月18日浙江省省市级机关面向基层遴选公务员笔试",
           "url": "https://www.yeyulingfeng.com/wendang/92266175.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx85-hb",
+      "title": "遴选 · 湖北机关案例与写作 · 2024–2026",
+      "papers": 4,
+      "questions": 26,
+      "unique": 26,
+      "images": 0,
+      "sha256": "5817e02c2b4175d9cf0a280e0c2480e6bde38652f989a82fc414477ad439604f",
+      "sources": [
+        {
+          "name": "湖北2024年10月19日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-vaw.html"
+        },
+        {
+          "name": "湖北2025年10月18日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-ecv.html"
+        },
+        {
+          "name": "湖北2026年10月31日省直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-rnc.html"
+        },
+        {
+          "name": "湖北2026年10月31日市直",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-veh.html"
+        },
+        {
+          "name": "湖北市直卷分值对照",
+          "url": "https://www.gongxuanwang.com/articleDetail/167687"
         }
       ]
     },
