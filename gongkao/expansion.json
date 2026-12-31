@@ -5471,6 +5471,29 @@
       ]
     },
     {
+      "id": "kb-lx82-sh",
+      "title": "遴选 · 上海机关案例与写作 · 2024–2026",
+      "papers": 3,
+      "questions": 9,
+      "unique": 9,
+      "images": 0,
+      "sha256": "042cc206ba42f3b082c1c2beaa8959a21542fb91a2e577d707f31dfbe11edb03",
+      "sources": [
+        {
+          "name": "上海2024年7月13日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-cht.html"
+        },
+        {
+          "name": "上海2025年6月21日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-vem.html"
+        },
+        {
+          "name": "上海2026年6月27日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-ack.html"
+        }
+      ]
+    },
+    {
       "id": "kb-lxnew",
       "title": "遴选 · 中央机关案例与公文 B 卷续编 · 2025–2027",
       "papers": 3,
@@ -5533,6 +5556,37 @@
       ]
     },
     {
+      "id": "kb-lx82-sd",
+      "title": "遴选 · 山东机关案例与写作 · 2021–2026",
+      "papers": 5,
+      "questions": 25,
+      "unique": 25,
+      "images": 0,
+      "sha256": "900b45663df508394c9839caea6c64940fe96bbfd70c3d894e9c94ec9ac5c031",
+      "sources": [
+        {
+          "name": "山东2021年12月4日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-cbk.html"
+        },
+        {
+          "name": "山东2022年9月17日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-awn.html"
+        },
+        {
+          "name": "山东2024年6月29日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-auz.html"
+        },
+        {
+          "name": "山东2025年6月28日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-tta.html"
+        },
+        {
+          "name": "山东2026年6月27日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-atu.html"
+        }
+      ]
+    },
+    {
       "id": "kb-gd-int-lx",
       "title": "遴选 · 广东省直与佛山口试 · 2022",
       "papers": 2,
@@ -5567,6 +5621,29 @@
         {
           "name": "公选王泉州卷",
           "url": "https://edu-files.oss-cn-hangzhou.aliyuncs.com/pdf%2Farticle%2Fproduction%2F2024%2F02%2F03%2F%E5%85%AC%E9%80%89%E7%8E%8B%E5%8F%91%E5%B8%832021%E5%B9%B44%E6%9C%8817%E6%97%A5%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E5%B8%82%E7%9B%B4%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E9%81%B4%E9%80%89%E5%85%AC%E5%8A%A1%E5%91%98%E7%AC%94%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%81_77295.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx82-js",
+      "title": "遴选 · 江苏机关案例与写作 · 2023–2025",
+      "papers": 3,
+      "questions": 16,
+      "unique": 16,
+      "images": 0,
+      "sha256": "0d92a157d180da0aab75edee81ea4287b9c9237e6e7bd1bbea59aef79c32d8c4",
+      "sources": [
+        {
+          "name": "江苏2023年6月17日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-wir.html"
+        },
+        {
+          "name": "江苏2024年6月29日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-xtf.html"
+        },
+        {
+          "name": "江苏2025年9月7日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-wwu.html"
         }
       ]
     },

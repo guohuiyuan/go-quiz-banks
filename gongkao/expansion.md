@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **188 本、107,662 题次**，按题目 ID 合并后有 **106,815 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **191 本、107,712 题次**，按题目 ID 合并后有 **106,865 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -31,7 +31,7 @@
 | [社区工作者](#社区工作者) | 7 | 1,079 |
 | [金融监管](#金融监管) | 10 | 1,778 |
 | [证监会](#证监会) | 5 | 369 |
-| [遴选](#遴选) | 7 | 153 |
+| [遴选](#遴选) | 10 | 203 |
 | [时政专项](#时政专项) | 1 | 3,548 |
 
 ### 省考行测与申论补卷
@@ -283,10 +283,13 @@
 
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
+| 遴选 · 上海机关案例与写作 · 2024–2026 | 9 | 3 | [上海2024年7月13日](https://www.linxuan.com.cn/zhenti/timu-cht.html) · [上海2025年6月21日](https://www.linxuan.com.cn/zhenti/timu-vem.html) · [上海2026年6月27日](https://www.linxuan.com.cn/zhenti/timu-ack.html) | kb-lx82-sh |
 | 遴选 · 中央机关案例与公文 B 卷续编 · 2025–2027 | 16 | 3 | [2025年度题本](https://www.linxuan.com.cn/zhenti/timu-ear.html) · [2026年度题本](https://www.linxuan.com.cn/zhenti/timu-umk.html) · [2027年度题本](https://www.linxuan.com.cn/zhenti/timu-bvh.html) | kb-lxnew |
 | 遴选 · 中央机关案例分析与公文写作 · 2022–2024 | 13 | 3 | [2022题本](https://gwy.gkzhenti.cn/paper/1702961749800) · [2022北辰遴选参考](https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=153206&sub_cat_id=187) · [2023题本](https://gwy.gkzhenti.cn/paper/1702961757249) · [2023北辰遴选参考](https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=153303&sub_cat_id=187) · [2023阿甘遴选题本](https://www.linxuan.com.cn/zhenti/timu-ziw.html) · [2024题本](https://gwy.gkzhenti.cn/paper/1706852971965) · [2024北辰遴选参考](https://edulxw.cn/detail.html?area_id=0&cat_id=186&id=152410&sub_cat_id=187) | kb-lxzy |
+| 遴选 · 山东机关案例与写作 · 2021–2026 | 25 | 5 | [山东2021年12月4日](https://www.linxuan.com.cn/zhenti/timu-cbk.html) · [山东2022年9月17日](https://www.linxuan.com.cn/zhenti/timu-awn.html) · [山东2024年6月29日](https://www.linxuan.com.cn/zhenti/timu-auz.html) · [山东2025年6月28日](https://www.linxuan.com.cn/zhenti/timu-tta.html) · [山东2026年6月27日](https://www.linxuan.com.cn/zhenti/timu-atu.html) | kb-lx82-sd |
 | 遴选 · 广东省直与佛山口试 · 2022 | 6 | 2 | [广东面试资料](https://github.com/Atlas-azad/guangdong-interview-native) · [题目索引](https://github.com/Atlas-azad/guangdong-interview-native/blob/main/app/src/main/assets/questions.json) · [2022年1月25日广东遴选真题](https://www.woaizhenti.com/paper/1653370889822) | kb-gd-int-lx |
 | 遴选 · 案例分析与公文写作 · 2021 | 2 | 1 | [公选王泉州卷](https://edu-files.oss-cn-hangzhou.aliyuncs.com/pdf%2Farticle%2Fproduction%2F2024%2F02%2F03%2F%E5%85%AC%E9%80%89%E7%8E%8B%E5%8F%91%E5%B8%832021%E5%B9%B44%E6%9C%8817%E6%97%A5%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E5%B8%82%E7%9B%B4%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E9%81%B4%E9%80%89%E5%85%AC%E5%8A%A1%E5%91%98%E7%AC%94%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%81_77295.pdf) | kb-lxb |
+| 遴选 · 江苏机关案例与写作 · 2023–2025 | 16 | 3 | [江苏2023年6月17日](https://www.linxuan.com.cn/zhenti/timu-wir.html) · [江苏2024年6月29日](https://www.linxuan.com.cn/zhenti/timu-xtf.html) · [江苏2025年9月7日](https://www.linxuan.com.cn/zhenti/timu-wwu.html) | kb-lx82-js |
 | 遴选 · 浙江案例分析与公文写作 · 2022 | 3 | 1 | [2022年12月18日浙江省省市级机关面向基层遴选公务员笔试](https://www.yeyulingfeng.com/wendang/92266175.html) | kb-zjlx |
 | 遴选 · 省市案例与公文写作 · 2019–2020 | 24 | 5 | [山西省直题面](https://www.linxuan.com.cn/zhenti/timu-stn.html) · [山西对照](https://www.linxuan.com.cn/zhenti/daan-stn.html) · [江苏省直题面](https://www.linxuan.com.cn/zhenti/timu-sce.html) · [江苏图表与题面](https://gwysydw.com/bs/gxlx/news_81930.html) · [济南干部选拔笔试](https://gwysydw.com/bs/gxlx/news_81864.html) · [山东题面与日记提要](https://www.linxuan.com.cn/zhenti/timu-xdn.html) · [山东作答对照](https://www.linxuan.com.cn/zhenti/daan-xdn.html) · [山东分值异文](https://gwysydw.com/bs/gxlx/news_81857.html) · [德州公开选调选聘题面](https://gwysydw.com/bs/gxlx/news_81851.html) | kb-lx77 |
 | 遴选 · 重庆大学生村官 · 2017 | 89 | 1 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-lx |
@@ -356,6 +359,8 @@
 - 2024 年川渝滇无领导小组讨论 4 场和 2024–2025 年选调生面试 12 场共 36 题。保留材料、讨论要求和题图，参考思路与自评提示为整理补写，非官方评分标准。
 - 山东专额选调 2025 年综合能力测验公基部分选录 24 题。题号沿用回忆版，另写解析。第 10、13、14、21、42 题等有缺文，第 34 题原解列出两个备选答案，第 49、50 题为空。未收录的题号不计入题量。
 - 浙江选调 2022–2026 年申论部分每年两题，附原材料和整理者自评要点。2025 年第二题的分值与合计数矛盾，暂留空。2026 年第二题采用题末标分，并在解析中保留原卷分歧。
+- 地方遴选新增 11 份笔试回忆卷、50 道小题，含[山东](https://www.linxuan.com.cn/zhenti/shandong/bishi) 2021、2022、2024–2026 年，[江苏](https://www.linxuan.com.cn/zhenti/jiangsu/bishi) 2023–2025 年及[上海](https://www.linxuan.com.cn/zhenti/shanghai/bishi) 2024–2026 年。按原卷大题与小问配套材料。参考要点和写作提纲由本库整理，供自评。10 份卷面分值各合计 100 分，山东 2021 年末题未标分。江苏 2025 年作文标出画线句。
+- 另核[夸克分省资料](https://pan.quark.cn/s/71dbe14c4860)中云南、内蒙古、广西、海南、甘肃和青海 2026 年行测解析。原清单中对应的 19 个题号均被标为缺题，A 为占位选项，未据此补题或计分。
 - 江苏 2026 年行测按[回忆卷及答案册](https://github.com/Mentat-Uran/jiangsu-xingce-handbook)可定位的 205 个题号核对，现收 A 类 108、B 类 40、C 类 25 个题号。B、C 题本只有部分题段。本批补 26 题次，13 题单选、13 题自评，B 卷第 54 题与 A 卷共用 ID。22 题疑与外省卷混排，另有 10 题缺条件或无法确认答案，暂缓。
 - B 卷对照[数字推理讲解](https://sjds.net/594098.html)和[数学运算补充](https://www.yeyulingfeng.com/a/1658077.html)复算。第 60 题按两种相邻限制枚举，分别有 36 和 24 种排法。第 63 题讲解条件算得 0.25，答案册标 0.4。两题均保留分歧。第 133、134 题答案册标 B、C，按同组数据复算均选 A，与 C 卷对应题标记一致。
 - A 卷第 89、90 题保留原图。第 90 题枚举空间旋转与平移，仅 B 能拼合。A 卷第 130 题与 C 卷第 125 题问法相反，分别按各自题干自评。
