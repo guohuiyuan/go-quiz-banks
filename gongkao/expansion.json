@@ -2943,6 +2943,128 @@
       ]
     },
     {
+      "id": "kb-dbjs76",
+      "title": "教师招聘 · 东北特岗与教育基础 · 2017–2018",
+      "papers": 5,
+      "questions": 344,
+      "unique": 344,
+      "images": 0,
+      "sha256": "7ee0175a97b295aa8f04e4f9863d2581055d07f4cd5869dfbb3924b72fe536ee",
+      "sources": [
+        {
+          "name": "2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_74233.html"
+        },
+        {
+          "name": "2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74233.html?page=7"
+        },
+        {
+          "name": "2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题第123题对照",
+          "url": "https://www.wensiedu.cn/wp-content/uploads/2022/06/abdf095626d4a4a-7.pdf#page=6"
+        },
+        {
+          "name": "2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_74237.html"
+        },
+        {
+          "name": "2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74237.html?page=5"
+        },
+        {
+          "name": "2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题第32题对照",
+          "url": "https://ha.huatu.com/2022/0819/4028088.html"
+        },
+        {
+          "name": "2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题第33题对照",
+          "url": "https://ha.huatu.com/2022/0831/4065964.html"
+        },
+        {
+          "name": "2017年黑龙江省农村教师特设岗位招聘考试试题(小学部分)",
+          "url": "https://gwysydw.com/bs/jsgz/news_78529.html"
+        },
+        {
+          "name": "2017年黑龙江省农村教师特设岗位招聘考试试题(小学部分)答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78529.html?page=3"
+        },
+        {
+          "name": "2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78166.html"
+        },
+        {
+          "name": "2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78166.html?page=5"
+        },
+        {
+          "name": "2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题第66题对照",
+          "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/094197-01.pdf#page=16"
+        },
+        {
+          "name": "2018年吉林省特岗教师招聘考试《教育专业基础》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78521.html"
+        },
+        {
+          "name": "2018年吉林省特岗教师招聘考试《教育专业基础》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78521.html?page=2"
+        }
+      ]
+    },
+    {
+      "id": "kb-hbjs76",
+      "title": "教师招聘 · 冀晋蒙教育基础 · 2016–2018",
+      "papers": 5,
+      "questions": 496,
+      "unique": 495,
+      "images": 0,
+      "sha256": "aa2c0fb4cae1cacf3099b578a038055999d1b11cd7292cf7fb16fd5eb398e1a1",
+      "sources": [
+        {
+          "name": "2016年11月19日内蒙古通辽市教师招聘考试《教育综合知识》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_74209.html"
+        },
+        {
+          "name": "2016年11月19日内蒙古通辽市教师招聘考试《教育综合知识》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74209.html?page=5"
+        },
+        {
+          "name": "2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_73973.html"
+        },
+        {
+          "name": "2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_73973.html?page=6"
+        },
+        {
+          "name": "2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题第95题对照",
+          "url": "https://www.wensiedu.cn/wp-content/uploads/2022/06/abdf095626d4a4a-7.pdf#page=6"
+        },
+        {
+          "name": "2018年1月7日山西省长治市教师招聘考试《教育基础知识》（小学）",
+          "url": "https://gwysydw.com/bs/jsgz/news_74191.html"
+        },
+        {
+          "name": "2018年1月7日山西省长治市教师招聘考试《教育基础知识》（小学）答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74191.html?page=4"
+        },
+        {
+          "name": "2018年1月7日山西省长治市教师招聘考试《教育基础知识》（中学）",
+          "url": "https://gwysydw.com/bs/jsgz/news_74194.html"
+        },
+        {
+          "name": "2018年1月7日山西省长治市教师招聘考试《教育基础知识》（中学）答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74194.html?page=4"
+        },
+        {
+          "name": "2018年10月内蒙古赤峰市教师招聘考试教育学试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_74203.html"
+        },
+        {
+          "name": "2018年10月内蒙古赤峰市教师招聘考试教育学试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_74203.html?page=5"
+        }
+      ]
+    },
+    {
       "id": "kb-scjs",
       "title": "教师招聘 · 四川教育公基 · 2014–2026",
       "papers": 26,
@@ -3245,6 +3367,81 @@
       ]
     },
     {
+      "id": "kb-tgjs76",
+      "title": "教师招聘 · 特岗教育理论 · 七省区 · 2017–2018",
+      "papers": 8,
+      "questions": 306,
+      "unique": 299,
+      "images": 0,
+      "sha256": "11b55ca382403f6e63aa72bfa0842d8b42b13129a7c01b6719e4acd889e3b96c",
+      "sources": [
+        {
+          "name": "2017年湖北省特岗教师招聘考试综合知识试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78262.html"
+        },
+        {
+          "name": "2017年湖北省特岗教师招聘考试综合知识试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78262.html?page=3"
+        },
+        {
+          "name": "2017年海南省特岗教师招聘考试《教育理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78190.html"
+        },
+        {
+          "name": "2017年海南省特岗教师招聘考试《教育理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78190.html?page=2"
+        },
+        {
+          "name": "2018年陕西省特岗教师招聘考试《教育基础知识》试题（小学）",
+          "url": "https://gwysydw.com/bs/jsgz/news_78538.html"
+        },
+        {
+          "name": "2018年陕西省特岗教师招聘考试《教育基础知识》试题（小学）答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78538.html?page=3"
+        },
+        {
+          "name": "2018年陕西省特岗教师招聘考试《教育基础知识》试题（中学）",
+          "url": "https://gwysydw.com/bs/jsgz/news_78578.html"
+        },
+        {
+          "name": "2018年陕西省特岗教师招聘考试《教育基础知识》试题（中学）答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78578.html?page=3"
+        },
+        {
+          "name": "2018年河北省特岗教师招聘《教育理论基础》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78171.html"
+        },
+        {
+          "name": "2018年河北省特岗教师招聘《教育理论基础》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78171.html?page=2"
+        },
+        {
+          "name": "2018年安徽省特岗教师招聘考试《教育综合知识》",
+          "url": "https://gwysydw.com/bs/jsgz/news_78141.html"
+        },
+        {
+          "name": "2018年安徽省特岗教师招聘考试《教育综合知识》答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78141.html?page=1"
+        },
+        {
+          "name": "2018年6月9日宁夏特岗教师招聘考试《教育基础理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78613.html"
+        },
+        {
+          "name": "2018年6月9日宁夏特岗教师招聘考试《教育基础理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78613.html?page=1"
+        },
+        {
+          "name": "2018年5月26日内蒙古特岗教师招聘考试《教育学、教育心理学》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_78288.html"
+        },
+        {
+          "name": "2018年5月26日内蒙古特岗教师招聘考试《教育学、教育心理学》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_78288.html?page=2"
+        }
+      ]
+    },
+    {
       "id": "kb-js",
       "title": "教师招聘 · 职测选录 · 2018–2021",
       "papers": 2,
@@ -3256,6 +3453,92 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zhjs76",
+      "title": "教师招聘 · 赣桂浙教育综合 · 2017–2018",
+      "papers": 3,
+      "questions": 180,
+      "unique": 180,
+      "images": 0,
+      "sha256": "33eff9749988bc0343b4fc64d3563afb9258c19f17cd55ee03f2fb3e6bc9a9bb",
+      "sources": [
+        {
+          "name": "2017年江西省教师招聘考试《教育综合知识》题",
+          "url": "https://gwysydw.com/bs/jsgz/news_202474.html"
+        },
+        {
+          "name": "2017年江西省教师招聘考试《教育综合知识》题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_202474.html?page=1"
+        },
+        {
+          "name": "2017年广西教师招聘考试《教育学与教学法基础知识》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_73897.html"
+        },
+        {
+          "name": "2017年广西教师招聘考试《教育学与教学法基础知识》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_73897.html?page=6"
+        },
+        {
+          "name": "2018年4月14日浙江教师招聘统考《小学教育理论综合知识》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_73873.html"
+        },
+        {
+          "name": "2018年4月14日浙江教师招聘统考《小学教育理论综合知识》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_73873.html?page=2"
+        }
+      ]
+    },
+    {
+      "id": "kb-cqjs76",
+      "title": "教师招聘 · 重庆特岗与双特计划 · 2017–2021",
+      "papers": 5,
+      "questions": 370,
+      "unique": 370,
+      "images": 0,
+      "sha256": "ad8a3436be35284eef3f1930f8a6e8a2d3dc0b08363a1044af7e15853b1dd8cc",
+      "sources": [
+        {
+          "name": "2017年重庆市“双特计划”教师招聘考试试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_103805.html"
+        },
+        {
+          "name": "2017年重庆市“双特计划”教师招聘考试试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_103805.html?page=2"
+        },
+        {
+          "name": "2018年重庆市“特岗计划”教师招聘考试",
+          "url": "https://gwysydw.com/bs/jsgz/news_103830.html"
+        },
+        {
+          "name": "2018年重庆市“特岗计划”教师招聘考试答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_103830.html"
+        },
+        {
+          "name": "2019年6月1日重庆市特岗教师招聘考试《教育理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_239957.html"
+        },
+        {
+          "name": "2019年6月1日重庆市特岗教师招聘考试《教育理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_239957.html?page=7"
+        },
+        {
+          "name": "2020年7月25日重庆市特岗教师招聘考试《教育理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_239956.html"
+        },
+        {
+          "name": "2020年7月25日重庆市特岗教师招聘考试《教育理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_239956.html?page=7"
+        },
+        {
+          "name": "2021年7月10日重庆市特岗教师招聘考试《教育理论》试题",
+          "url": "https://gwysydw.com/bs/jsgz/news_239955.html"
+        },
+        {
+          "name": "2021年7月10日重庆市特岗教师招聘考试《教育理论》试题答案表",
+          "url": "https://gwysydw.com/bs/jsgz/news_239955.html?page=7"
         }
       ]
     },

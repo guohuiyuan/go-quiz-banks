@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **160 本、103,618 题次**，按题目 ID 合并后有 **102,816 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **165 本、105,314 题次**，按题目 ID 合并后有 **104,486 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -27,7 +27,7 @@
 | [公务员面试](#公务员面试) | 11 | 372 |
 | [三支一扶](#三支一扶) | 8 | 2,339 |
 | [军队文职](#军队文职) | 10 | 3,864 |
-| [教师招聘](#教师招聘) | 11 | 7,307 |
+| [教师招聘](#教师招聘) | 16 | 8,995 |
 | [社区工作者](#社区工作者) | 6 | 1,077 |
 | [金融监管](#金融监管) | 10 | 1,778 |
 | [证监会](#证监会) | 5 | 369 |
@@ -205,6 +205,8 @@
 
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
+| 教师招聘 · 东北特岗与教育基础 · 2017–2018 | 344 | 5 | [2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题](https://gwysydw.com/bs/jsgz/news_74233.html) · [2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题答案表](https://gwysydw.com/bs/jsgz/news_74233.html?page=7) · [2017年绥化市海伦市教育系统教师招聘《中学教育理论》试题第123题对照](https://www.wensiedu.cn/wp-content/uploads/2022/06/abdf095626d4a4a-7.pdf#page=6) · [2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题](https://gwysydw.com/bs/jsgz/news_74237.html) · [2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题答案表](https://gwysydw.com/bs/jsgz/news_74237.html?page=5) · [2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题第32题对照](https://ha.huatu.com/2022/0819/4028088.html) · [2017年哈尔滨市香坊区事业单位教师招聘考试《小学教育基础知识》试题第33题对照](https://ha.huatu.com/2022/0831/4065964.html) · [2017年黑龙江省农村教师特设岗位招聘考试试题(小学部分)](https://gwysydw.com/bs/jsgz/news_78529.html) · [2017年黑龙江省农村教师特设岗位招聘考试试题(小学部分)答案表](https://gwysydw.com/bs/jsgz/news_78529.html?page=3) · [2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题](https://gwysydw.com/bs/jsgz/news_78166.html) · [2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题答案表](https://gwysydw.com/bs/jsgz/news_78166.html?page=5) · [2018年辽宁省朝阳市特岗教师招聘考试《教育学、教育心理学》试题第66题对照](https://www.tup.tsinghua.edu.cn/upload/books/yz/094197-01.pdf#page=16) · [2018年吉林省特岗教师招聘考试《教育专业基础》试题](https://gwysydw.com/bs/jsgz/news_78521.html) · [2018年吉林省特岗教师招聘考试《教育专业基础》试题答案表](https://gwysydw.com/bs/jsgz/news_78521.html?page=2) | kb-dbjs76 |
+| 教师招聘 · 冀晋蒙教育基础 · 2016–2018 | 495 | 5 | [2016年11月19日内蒙古通辽市教师招聘考试《教育综合知识》试题](https://gwysydw.com/bs/jsgz/news_74209.html) · [2016年11月19日内蒙古通辽市教师招聘考试《教育综合知识》试题答案表](https://gwysydw.com/bs/jsgz/news_74209.html?page=5) · [2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题](https://gwysydw.com/bs/jsgz/news_73973.html) · [2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题答案表](https://gwysydw.com/bs/jsgz/news_73973.html?page=6) · [2017年保定市涿州市教师招聘考试《公共基础知识+教育理论知识》试题第95题对照](https://www.wensiedu.cn/wp-content/uploads/2022/06/abdf095626d4a4a-7.pdf#page=6) · [2018年1月7日山西省长治市教师招聘考试《教育基础知识》（小学）](https://gwysydw.com/bs/jsgz/news_74191.html) · [2018年1月7日山西省长治市教师招聘考试《教育基础知识》（小学）答案表](https://gwysydw.com/bs/jsgz/news_74191.html?page=4) · [2018年1月7日山西省长治市教师招聘考试《教育基础知识》（中学）](https://gwysydw.com/bs/jsgz/news_74194.html) · [2018年1月7日山西省长治市教师招聘考试《教育基础知识》（中学）答案表](https://gwysydw.com/bs/jsgz/news_74194.html?page=4) · [2018年10月内蒙古赤峰市教师招聘考试教育学试题](https://gwysydw.com/bs/jsgz/news_74203.html) · [2018年10月内蒙古赤峰市教师招聘考试教育学试题答案表](https://gwysydw.com/bs/jsgz/news_74203.html?page=5) | kb-hbjs76 |
 | 教师招聘 · 四川教育公基 · 2014–2026 | 2,026 | 26 | [四川教招](https://github.com/XianFeiXia/sc-jiaoyu-gongji) | kb-scjs |
 | 教师招聘 · 安徽教综与数学 · 2014–2017 | 23 | 5 | [安徽卷](https://github.com/rockyxia/teacher-resources/issues/1) | kb-ahzt |
 | 教师招聘 · 山东教育基础知识 · 2016–2020 | 3,164 | 60 | [东营](https://pan.quark.cn/s/40c9341d3eda) · [滨州](https://pan.quark.cn/s/0793b444ec83) · [济南](https://pan.quark.cn/s/a9efab01bd8a) · [临沂](https://pan.quark.cn/s/200d14e14788) · [烟台](https://pan.quark.cn/s/dc58293c4d2e) · [泰安](https://pan.quark.cn/s/b422cc4b452c) · [淄博](https://pan.quark.cn/s/7c9ca2d35d49) · [德州](https://pan.quark.cn/s/b9a91e2aa74a) · [济宁](https://pan.quark.cn/s/74ffff432947) · [菏泽](https://pan.quark.cn/s/9221256707ab) | kb-sdearly |
@@ -215,7 +217,10 @@
 | 教师招聘 · 湖北综合知识 · 2019–2023 | 145 | 5 | [综合知识卷与解析](https://pan.quark.cn/s/47946b0d134d) | kb-hbzh |
 | 教师招聘 · 湖北英语 · 2019–2023 | 78 | 8 | [英语卷与解析](https://pan.quark.cn/s/ad906ebc7209) | kb-hbyy |
 | 教师招聘 · 湖北语文 · 2019–2023 | 14 | 8 | [语文卷与解析](https://pan.quark.cn/s/db18763720d4) | kb-hbyw |
+| 教师招聘 · 特岗教育理论 · 七省区 · 2017–2018 | 299 | 8 | [2017年湖北省特岗教师招聘考试综合知识试题](https://gwysydw.com/bs/jsgz/news_78262.html) · [2017年湖北省特岗教师招聘考试综合知识试题答案表](https://gwysydw.com/bs/jsgz/news_78262.html?page=3) · [2017年海南省特岗教师招聘考试《教育理论》试题](https://gwysydw.com/bs/jsgz/news_78190.html) · [2017年海南省特岗教师招聘考试《教育理论》试题答案表](https://gwysydw.com/bs/jsgz/news_78190.html?page=2) · [2018年陕西省特岗教师招聘考试《教育基础知识》试题（小学）](https://gwysydw.com/bs/jsgz/news_78538.html) · [2018年陕西省特岗教师招聘考试《教育基础知识》试题（小学）答案表](https://gwysydw.com/bs/jsgz/news_78538.html?page=3) · [2018年陕西省特岗教师招聘考试《教育基础知识》试题（中学）](https://gwysydw.com/bs/jsgz/news_78578.html) · [2018年陕西省特岗教师招聘考试《教育基础知识》试题（中学）答案表](https://gwysydw.com/bs/jsgz/news_78578.html?page=3) · [2018年河北省特岗教师招聘《教育理论基础》试题](https://gwysydw.com/bs/jsgz/news_78171.html) · [2018年河北省特岗教师招聘《教育理论基础》试题答案表](https://gwysydw.com/bs/jsgz/news_78171.html?page=2) · [2018年安徽省特岗教师招聘考试《教育综合知识》](https://gwysydw.com/bs/jsgz/news_78141.html) · [2018年安徽省特岗教师招聘考试《教育综合知识》答案表](https://gwysydw.com/bs/jsgz/news_78141.html?page=1) · [2018年6月9日宁夏特岗教师招聘考试《教育基础理论》试题](https://gwysydw.com/bs/jsgz/news_78613.html) · [2018年6月9日宁夏特岗教师招聘考试《教育基础理论》试题答案表](https://gwysydw.com/bs/jsgz/news_78613.html?page=1) · [2018年5月26日内蒙古特岗教师招聘考试《教育学、教育心理学》试题](https://gwysydw.com/bs/jsgz/news_78288.html) · [2018年5月26日内蒙古特岗教师招聘考试《教育学、教育心理学》试题答案表](https://gwysydw.com/bs/jsgz/news_78288.html?page=2) | kb-tgjs76 |
 | 教师招聘 · 职测选录 · 2018–2021 | 61 | 2 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-js |
+| 教师招聘 · 赣桂浙教育综合 · 2017–2018 | 180 | 3 | [2017年江西省教师招聘考试《教育综合知识》题](https://gwysydw.com/bs/jsgz/news_202474.html) · [2017年江西省教师招聘考试《教育综合知识》题答案表](https://gwysydw.com/bs/jsgz/news_202474.html?page=1) · [2017年广西教师招聘考试《教育学与教学法基础知识》试题](https://gwysydw.com/bs/jsgz/news_73897.html) · [2017年广西教师招聘考试《教育学与教学法基础知识》试题答案表](https://gwysydw.com/bs/jsgz/news_73897.html?page=6) · [2018年4月14日浙江教师招聘统考《小学教育理论综合知识》试题](https://gwysydw.com/bs/jsgz/news_73873.html) · [2018年4月14日浙江教师招聘统考《小学教育理论综合知识》试题答案表](https://gwysydw.com/bs/jsgz/news_73873.html?page=2) | kb-zhjs76 |
+| 教师招聘 · 重庆特岗与双特计划 · 2017–2021 | 370 | 5 | [2017年重庆市“双特计划”教师招聘考试试题](https://gwysydw.com/bs/jsgz/news_103805.html) · [2017年重庆市“双特计划”教师招聘考试试题答案表](https://gwysydw.com/bs/jsgz/news_103805.html?page=2) · [2018年重庆市“特岗计划”教师招聘考试](https://gwysydw.com/bs/jsgz/news_103830.html) · [2018年重庆市“特岗计划”教师招聘考试答案表](https://gwysydw.com/bs/jsgz/news_103830.html) · [2019年6月1日重庆市特岗教师招聘考试《教育理论》试题](https://gwysydw.com/bs/jsgz/news_239957.html) · [2019年6月1日重庆市特岗教师招聘考试《教育理论》试题答案表](https://gwysydw.com/bs/jsgz/news_239957.html?page=7) · [2020年7月25日重庆市特岗教师招聘考试《教育理论》试题](https://gwysydw.com/bs/jsgz/news_239956.html) · [2020年7月25日重庆市特岗教师招聘考试《教育理论》试题答案表](https://gwysydw.com/bs/jsgz/news_239956.html?page=7) · [2021年7月10日重庆市特岗教师招聘考试《教育理论》试题](https://gwysydw.com/bs/jsgz/news_239955.html) · [2021年7月10日重庆市特岗教师招聘考试《教育理论》试题答案表](https://gwysydw.com/bs/jsgz/news_239955.html?page=7) | kb-cqjs76 |
 
 ### 社区工作者
 
@@ -328,6 +333,7 @@
 - 2024 年川渝滇无领导小组讨论 4 场和 2024–2025 年选调生面试 12 场共 36 题。保留材料、讨论要求和题图，参考思路与自评提示为整理补写，非官方评分标准。
 - 山东专额选调 2025 年综合能力测验公基部分选录 24 题。题号沿用回忆版，另写解析。第 10、13、14、21、42 题等有缺文，第 34 题原解列出两个备选答案，第 49、50 题为空。未收录的题号不计入题量。
 - 浙江选调 2022–2026 年申论部分每年两题，附原材料和整理者自评要点。2025 年第二题的分值与合计数矛盾，暂留空。2026 年第二题采用题末标分，并在解析中保留原卷分歧。
+- 教师招聘新增 2016–2021 年 26 份回忆卷的客观题选录，1,696 题次。香坊第 32、33 题原参考为 BCD、ABCD，依济南历城同题及华图[第 32 题](https://ha.huatu.com/2022/0819/4028088.html)、[第 33 题](https://ha.huatu.com/2022/0831/4065964.html)改为 ABCD、ACD。海伦第 123 题原 AB，按涿州第 95 题和[同题资料](https://www.wensiedu.cn/wp-content/uploads/2022/06/abdf095626d4a4a-7.pdf#page=6)采用 ABD。海伦第 130 题少 E，黑龙江特岗小学卷第 37 题多选仅给一个答案，均暂缓。
 - 北京 2026 年行测第 26 题按[夸克合集](https://pan.quark.cn/s/97943ef1da09)中封面误标 2027、内页明确标 2026 的 66 题本第 7 题校订。原 B 项“氮氨磷”改为“氮磷钾”，两版答案均为 B。另收 2027 年度北京行测 20 题，按 12 月 6 日回忆版 33 题本的编号排列，非考场题序。第 11 题采用同合集两份题面均有的蒸发情境。两年申论均缺给定材料，未作整卷收录。
 - 事业单位综应补入 2026 年上半年 A 类、B 类、D 类小学和中学 4 份联考回忆卷，共 19 题。A 类和两份 D 类各计 150 分。B 类按[对照题面](https://www.aipta.com/article/10732.html)补第 5 题，仅第 3、6 题确认分值。D 类小学按[另一版题目](https://sjds.net/605692.html)补回末题。主观题提供非官方自评要点，长作文提供提纲。各地同题不重复收录。
 - 公安招警新增 18 份回忆卷选录，1,258 个题号中保留 1,253 题次。浙江云和第 35 题、湖北孝感第 20 题与同卷先前的题目重复，合并练习。合肥第 48、49、59 题缺数据，暂缓。合肥第 55–58 题按[安徽统计公报](https://api.app.anhuinews.com/content/5180460.html)整理所需数据。江西第 96、97 题和津南 4 道案例题的参考作答由本库补充，天津有 3 题按卷末多选答案标注。历年法规题按当时口径练习。
