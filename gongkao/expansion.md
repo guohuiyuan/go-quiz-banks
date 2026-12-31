@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **196 本、107,858 题次**，按题目 ID 合并后有 **107,003 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **196 本、107,873 题次**，按题目 ID 合并后有 **107,018 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -21,7 +21,7 @@
 | [省考行测与申论补卷](#省考行测与申论补卷) | 33 | 2,046 |
 | [公安招警](#公安招警) | 16 | 4,153 |
 | [选调生](#选调生) | 8 | 663 |
-| [事业单位职测](#事业单位职测) | 22 | 44,577 |
+| [事业单位职测](#事业单位职测) | 22 | 44,592 |
 | [事业单位综应](#事业单位综应) | 12 | 1,882 |
 | [公共基础知识](#公共基础知识) | 15 | 29,958 |
 | [公务员与事业单位面试](#公务员与事业单位面试) | 17 | 2,053 |
@@ -116,7 +116,7 @@
 | 事业单位职测 D类 · 2015–2026 | 845 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/16cf4d368838) | kb-zc-d |
 | 事业单位职测 E类 · 2015–2026 | 632 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/298f2da5c8d9) | kb-zc-e |
 | 事业单位职测 · 2022年5月21日 A–E 类题本 | 282 | 5 | [A 类题本及解析](https://pan.quark.cn/s/46bc623376d9) · [B 类题本及解析](https://pan.quark.cn/s/a2913b755a8e) · [C 类题本及解析](https://pan.quark.cn/s/9f3bf7a14d2f) · [D 类题本及解析](https://pan.quark.cn/s/16cf4d368838) · [E 类题本及解析](https://pan.quark.cn/s/298f2da5c8d9) · [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [同题对照](https://www.chinagwy.org/files/20210914170634_84262.pdf#page=11) | kb-zc2205 |
-| 事业单位职测 · 四川补卷 · 2015–2021 | 1,133 | 37 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) · [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [泸州资料分析](https://gwy.gkzhenti.cn/paper/1625569890055) · [雅安第 49 题](https://gwysydw.com/bs/sydw/news_108158.html?page=1) · [武侯区第 68–72 题](https://gwysydw.com/bs/sydw/news_108537.html?page=2) · [成都地方卷核对](https://www.chinagwy.org/files/20210915170134_15689.pdf) | kb-sczc |
+| 事业单位职测 · 四川补卷 · 2015–2021 | 1,148 | 37 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) · [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [泸州资料分析](https://gwy.gkzhenti.cn/paper/1625569890055) · [雅安第 49 题](https://gwysydw.com/bs/sydw/news_108158.html?page=1) · [武侯区第 68–72 题](https://gwysydw.com/bs/sydw/news_108537.html?page=2) · [成都地方卷核对](https://www.chinagwy.org/files/20210915170134_15689.pdf) | kb-sczc |
 | 事业单位职测 · 地方卷 · 2015–2025 (1) | 4,071 | 85 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-1 |
 | 事业单位职测 · 地方卷 · 2016–2017 (2) | 4,018 | 94 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-2 |
 | 事业单位职测 · 地方卷 · 2018–2019 (3) | 3,998 | 69 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-3 |
@@ -333,8 +333,9 @@
 - 金融监管和证监会面试增补 84 道，题干据展鸿教育回忆册选录，包含专业问答和英语口述。金管局第二套前四题与第一套相同，只列差异题。2019 年证监会计算机专业题按三选二单列。岗位标注与试题矛盾的一组未纳入。逐题附整理者自评提纲，部分专业题附核对依据。
 - 旧库江苏 2016 申论 B 卷和浙江 2021 申论 B、C 卷校订了范文中的人名称谓与“外部形势”用字。不同卷别的参考文章按来源保留。
 - 成都武侯区 2016 年职测第 68–72 题共用材料已补入。第 70 题恢复四幅饼图，人民币个人储蓄占比约 43.06%，选 C。另补第 69、71、72 题并复算。雅安 2019 医护卷第 49 题按[对照卷](https://gwysydw.com/bs/sydw/news_108158.html?page=1)补回立方体展开图，改归图形推理。武侯区题组见[回忆卷第 3 页](https://gwysydw.com/bs/sydw/news_108537.html?page=2)。
-- 四川职测补回 10 题，修订 32 题。成都 2018 年第 85–100 题、2019 年第 84–99 题、2021 年第 96–100 题已接续。2018 年第 87 题原答 A，限定粮食则选 D。第 88 题原答 C，按[统计公报](https://www.stats.gov.cn/sj/tjgb/ndtjgb/qgndtjgb/202302/t20230206_1901955.html)选 B。两题及内江第 97 题的[劳务派遣主体](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html)问题保留原答并自评。资料题对照[国内生产总值](https://www.stats.gov.cn/sj/ndsj/2016/html/0301CH.jpg)、[分地区数据](https://www.stats.gov.cn/sj/ndsj/2016/html/0311CH.jpg)、[零售月报](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899819.html)、[投资数据](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899855.html)、[新能源汽车月表](https://30676535.s21i.faiusr.com/61/ABUIABA9GAAg3fzWqgYooK62kQY.pdf#page=48)和[成都快递组解析](https://www.chinagwy.org/files/20210915170134_15689.pdf#page=55)。快递组仅还原可验证的读数，内江 2016 年第 78 题仍缺原表。
-- 四川职测另有 14 份选录卷的 24 题补回材料，其中雅安房价、城乡人口和水产品出口三题据同题解析整理所需数据，均已注明。成都 2018 年 3 月第 76 题采用[2017 年 7 月工业生产统计表](https://hn.cnr.cn/hngbcj_1/20170814/t20170814_523900312.shtml)，排除年份及题意不同的 2011 年版。
+- 四川职测从[五份带图回忆卷](https://pan.quark.cn/s/65b680545205)恢复 8 幅图表，另补 15 题。覆盖成都 2018 年 3 月第 76–80 题、同年 5 月联考第 95–98 题、雅安 2018 年 11 月第 93–97 题、泸州 2020 年下半年第 58–62 题、成都 2021 年 6 月第 96–100 题。成都快递服务质量指数 2015 年第四季度图示 102.0，原解析 102.6 对应次年第一季度，答案仍为 C。泸州第 59 题 B 项图损坏，按[上岸同题](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2)第 3137042 条校补。
+- 四川职测补回 10 题，修订 32 题。成都 2018 年第 85–100 题、2019 年第 84–99 题、2021 年第 96–100 题已接续。2018 年第 87 题原答 A，限定粮食则选 D。第 88 题原答 C，按[统计公报](https://www.stats.gov.cn/sj/tjgb/ndtjgb/qgndtjgb/202302/t20230206_1901955.html)选 B。两题及内江第 97 题的[劳务派遣主体](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html)问题保留原答并自评。资料题对照[国内生产总值](https://www.stats.gov.cn/sj/ndsj/2016/html/0301CH.jpg)、[分地区数据](https://www.stats.gov.cn/sj/ndsj/2016/html/0311CH.jpg)、[零售月报](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899819.html)、[投资数据](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899855.html)、[新能源汽车月表](https://30676535.s21i.faiusr.com/61/ABUIABA9GAAg3fzWqgYooK62kQY.pdf#page=48)和[成都快递组解析](https://www.chinagwy.org/files/20210915170134_15689.pdf#page=55)。快递组后续已恢复完整图表。内江 2016 年第 78 题仍缺原表。
+- 四川职测另有 14 份选录卷的 24 题补回材料，其中雅安房价、城乡人口和水产品出口三题先据同题解析整理数据，现已补回题本图表。成都 2018 年 3 月第 76 题采用[2017 年 7 月工业生产统计表](https://hn.cnr.cn/hngbcj_1/20170814/t20170814_523900312.shtml)，排除年份及题意不同的 2011 年版。
 - 四川职测 21 份选录卷的 49 道题已对照[上岸题库](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2)恢复被相邻题号截去的选项，补入 22 题的材料和 5 张图表。缺表的两题分别据[粮食产量公告](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1898979.html)、[人社部 2013 年](https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/szrs/tjgb/201405/W020220325392575705642.pdf#page=4)与[2015 年公报](https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/szrs/tjgb/201805/W020220325393602506892.pdf#page=4)补入计算所需数据。雅安第 78 题所给粮食数据对应 2011 年，保留回忆版年份并在解析注明。
 - [泸州 2019 年职测精选卷](https://gwy.gkzhenti.cn/paper/1625569890055)现有连续 65 题。前 55 题恢复 42 道，校订已有 13 道的选项、分类与解析，含 5 幅判断推理原图。第 26 题对照[上岸同场卷](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2)第 46 题纠正错配解析。第 4、28、38 题原答案分别为 A、A、B，另一版对应第 24、48、58 题为 C、B、D。以上三题和条件有歧义的第 55 题在精选卷改为自评。
 - 唐山路北区 2021 年 5 月 23 日回忆卷的第 26–34、36–39 题缺少对应阅读文章，建议暂时跳过。这 13 题保留在本地原有记录中。另有第 25、35 题同样缺文，未收录。核对来源为[上岸离线库](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2)第 9400023 卷。
