@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **135 本、99,020 题次**，按题目 ID 合并后有 **98,975 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **136 本、99,045 题次**，按题目 ID 合并后有 **99,000 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -28,7 +28,7 @@
 | [三支一扶](#三支一扶) | 5 | 1,745 |
 | [军队文职](#军队文职) | 10 | 3,864 |
 | [教师招聘](#教师招聘) | 11 | 7,307 |
-| [社区工作者](#社区工作者) | 4 | 1,022 |
+| [社区工作者](#社区工作者) | 5 | 1,047 |
 | [金融监管](#金融监管) | 5 | 139 |
 | [证监会](#证监会) | 5 | 369 |
 | [遴选](#遴选) | 5 | 123 |
@@ -205,6 +205,7 @@
 | --- | ---: | ---: | --- | --- |
 | 社区工作者 · 抚州与邵武客观题 · 2018–2020 | 139 | 2 | [江西抚州题本](https://www.woaizhenti.com/paper/1625569902131) · [江西抚州答案](https://www.woaizhenti.com/answer/1625569902131) · [福建邵武题本](https://www.woaizhenti.com/paper/1625569883239) · [福建邵武答案](https://www.woaizhenti.com/answer/1625569883239) | kb-sq2 |
 | 社区工作者 · 村社岗位与基层治理 · 2017–2021 | 663 | 10 | [芜湖21卷](https://www.woaizhenti.com/paper/1625569904101) · [芜湖21答](https://www.woaizhenti.com/answer/1625569904101) · [陵川21卷](https://www.woaizhenti.com/paper/1644839386059) · [陵川21答](https://www.woaizhenti.com/answer/1644839386059) · [盐湖21卷](https://www.woaizhenti.com/paper/1644839386169) · [盐湖21答](https://www.woaizhenti.com/answer/1644839386169) · [榆次21卷](https://www.woaizhenti.com/paper/1644839387052) · [榆次21答](https://www.woaizhenti.com/answer/1644839387052) · [武乡21卷](https://www.woaizhenti.com/paper/1649394378127) · [武乡21答](https://www.woaizhenti.com/answer/1649394378127) · [兴县21卷](https://www.woaizhenti.com/paper/1655119616230) · [兴县21答](https://www.woaizhenti.com/answer/1655119616230) · [岳麓20卷](https://www.woaizhenti.com/paper/1625569899060) · [岳麓20答](https://www.woaizhenti.com/answer/1625569899060) · [金牛19卷](https://www.woaizhenti.com/paper/1625569887760) · [金牛19答](https://www.woaizhenti.com/answer/1625569887760) · [北辰19卷](https://www.woaizhenti.com/paper/1625569889068) · [北辰19答](https://www.woaizhenti.com/answer/1625569889068) · [重庆17卷](https://www.woaizhenti.com/paper/1525954639666) · [重庆17答](https://www.woaizhenti.com/answer/1525954639666) · [山西21·6059材料](https://gwy.gkzhenti.cn/paper/1644839386059) | kb-sqold |
+| 社区工作者 · 结构化面试 · 2023–2024 | 25 | 9 | [2023年宝鸡市（3月26日）](https://www.aipta.com/article/10207.html) · [2023年宝鸡市（4月2日）](https://www.aipta.com/article/10206.html) · [2024年铜仁市碧江区](https://www.aipta.com/article/10208.html) · [2024年北京市丰台区](https://www.aipta.com/article/10209.html) · [2024年黔东南天柱县](https://www.aipta.com/article/10210.html) · [2024年北京市海淀区](https://www.aipta.com/article/10211.html) · [2024年北京市朝阳区](https://www.aipta.com/article/10212.html) · [2024年郑州市郑东新区](https://www.aipta.com/article/10213.html) · [2024年芜湖市弋江区](https://www.aipta.com/article/10214.html) | kb-sqms |
 | 社区工作者 · 综合应用 · 2018–2023 | 38 | 19 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sq |
 | 社区工作者 · 综合知识与实务 · 2020–2022 | 182 | 4 | [余杭社工](https://static.32xueyuan.com/zq//u/cms/zj/202408/14145626wce5.pdf) | kb-sqsw |
 
@@ -302,6 +303,8 @@
 - 金融监管财会岗 2026 年按答案和解析互证，第 37 题答案 D 与解析 A 冲突，未计入。另有计算机、财经、法律合计 42 题为整理者独立推导。法律题可对照[宪法](https://www.mofcom.gov.cn/xxgcxjpxsdzgtsshzysx/zywj/art/2018/art_45c1e16fe351469090d53e63178268c8.html)和[民法典](https://www.court.gov.cn/zixun/xiangqing/233181.html)核查。
 - 证监会 2024–2026 年选录按证券期货基础、财金、会计和计算机分列。2025 年会计与计算机的基础部分按同题合并。计算机第 55 题及财金第 59 题保留原答案，并在题内补充计算过程。
 - 国考面试增加税务系统三场结构化小组和中国人民银行一场面试，附参考作答，用于口述后自评。浙江遴选 2022 年案例分析、工作建议和写作三题只有回忆版材料提要。
+- 社区工作者面试补入 2023 年宝鸡市社区事业单位两场和 2024 年七地社区岗位回忆题，共 25 题。附整理者撰写的参考作答与自评要点，未取得官方评分表。
+- 旧卷尚缺的 252 个题位中，另核对了 191 个题位。对照网页有 138 处明示缺题、29 处仍在征集、24 处题号跳过。其余 61 处未找到题序足够接近的版本。
 - 旧缺卷中，[标为浙江 2022 年 A 卷的资料](https://static.32xueyuan.com/zq/u/cms/zj/202212/07183022bn59.pdf)与[2021 年卷](https://static.32xueyuan.com/zq/u/cms/zj/202411/20204753h6td.pdf#page=8)题目和材料高度重合，未重复收录。另对照星光公考 209 个同号题位，189 个也只有占位文字，17 个卷别或题序不符，2 个为测试内容，1 个完成补录。[新疆 2023](https://www.woaizhenti.com/paper/1706852967747)和[江苏 2025 C 卷](https://www.woaizhenti.com/paper/1743902341792)的另外一版资料也只有征题提示。
 
 ## 覆盖与复核

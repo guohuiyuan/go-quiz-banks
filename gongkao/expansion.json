@@ -3515,6 +3515,53 @@
       ]
     },
     {
+      "id": "kb-sqms",
+      "title": "社区工作者 · 结构化面试 · 2023–2024",
+      "papers": 9,
+      "questions": 25,
+      "unique": 25,
+      "images": 0,
+      "sha256": "ccb5bb23896d13394527eea971729c949d42d4cba52d2d36177f739f68a7161e",
+      "sources": [
+        {
+          "name": "2023年宝鸡市（3月26日）",
+          "url": "https://www.aipta.com/article/10207.html"
+        },
+        {
+          "name": "2023年宝鸡市（4月2日）",
+          "url": "https://www.aipta.com/article/10206.html"
+        },
+        {
+          "name": "2024年铜仁市碧江区",
+          "url": "https://www.aipta.com/article/10208.html"
+        },
+        {
+          "name": "2024年北京市丰台区",
+          "url": "https://www.aipta.com/article/10209.html"
+        },
+        {
+          "name": "2024年黔东南天柱县",
+          "url": "https://www.aipta.com/article/10210.html"
+        },
+        {
+          "name": "2024年北京市海淀区",
+          "url": "https://www.aipta.com/article/10211.html"
+        },
+        {
+          "name": "2024年北京市朝阳区",
+          "url": "https://www.aipta.com/article/10212.html"
+        },
+        {
+          "name": "2024年郑州市郑东新区",
+          "url": "https://www.aipta.com/article/10213.html"
+        },
+        {
+          "name": "2024年芜湖市弋江区",
+          "url": "https://www.aipta.com/article/10214.html"
+        }
+      ]
+    },
+    {
       "id": "kb-sq",
       "title": "社区工作者 · 综合应用 · 2018–2023",
       "papers": 19,
