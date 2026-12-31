@@ -305,11 +305,11 @@
     {
       "id": "kb-zc-a",
       "title": "事业单位职测 A类 · 2015–2026",
-      "papers": 57,
-      "questions": 3244,
-      "unique": 3244,
+      "papers": 58,
+      "questions": 3249,
+      "unique": 3249,
       "images": 2038,
-      "sha256": "466ab01f459d04ba600a4e40b6d07bd42f869fde7ce3dfbe916bef6436da0912",
+      "sha256": "2fc4c99e108b5c2478a9d7fa04ce9a912e1e6dfc2cba7a4f76c1a346a8d527b0",
       "sources": [
         {
           "name": "上岸 v1.0.2",
@@ -318,6 +318,10 @@
         {
           "name": "配套原件",
           "url": "https://pan.quark.cn/s/46bc623376d9"
+        },
+        {
+          "name": "成都地方卷核对",
+          "url": "https://www.chinagwy.org/files/20210915170134_15689.pdf"
         }
       ]
     },
@@ -443,7 +447,7 @@
       "questions": 1070,
       "unique": 1070,
       "images": 1,
-      "sha256": "01393ded96718cf275323780c5d9fcecc47b06bc7674111517b3cd567cfdfbf2",
+      "sha256": "c06666253b6635687ca7fa900f8ec2271e47315a764fcb59dc6d5d3d318f7f0b",
       "sources": [
         {
           "name": "四川历年真题",
@@ -452,6 +456,10 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "成都地方卷核对",
+          "url": "https://www.chinagwy.org/files/20210915170134_15689.pdf"
         }
       ]
     },
