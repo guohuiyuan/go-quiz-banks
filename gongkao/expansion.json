@@ -106,6 +106,29 @@
       ]
     },
     {
+      "id": "kb-sz78",
+      "title": "三支一扶 · 江西乡村文化建设 · 2018",
+      "papers": 1,
+      "questions": 2,
+      "unique": 2,
+      "images": 0,
+      "sha256": "8d210af9f84f11489bae16921b7435989a5bdc9c93bf94c124f03e4a7fe903d0",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        },
+        {
+          "name": "江西三支一扶题面",
+          "url": "https://www.aipta.com/article/6272.html"
+        }
+      ]
+    },
+    {
       "id": "kb-szhn",
       "title": "三支一扶 · 河南甘肃湖南客观题 · 2013–2023",
       "papers": 8,
@@ -341,6 +364,25 @@
       ]
     },
     {
+      "id": "kb-zya78",
+      "title": "事业单位综应 A类 · 联考案例分析 · 2015–2025",
+      "papers": 20,
+      "questions": 23,
+      "unique": 23,
+      "images": 0,
+      "sha256": "6c1138e313f0c5ab5e0f4874327df1f8bb5e3fc9f0df0a16fe6fa75e9c93c2f2",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        }
+      ]
+    },
+    {
       "id": "kb-zy-b",
       "title": "事业单位综应 B类 · 2015–2025",
       "papers": 23,
@@ -360,6 +402,25 @@
       ]
     },
     {
+      "id": "kb-zyb78",
+      "title": "事业单位综应 B类 · 议论文 · 2019",
+      "papers": 1,
+      "questions": 1,
+      "unique": 1,
+      "images": 0,
+      "sha256": "9a49859314c236c44265d7e6200ac702267549ad16f5780a06eb8d07c31f2064",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        }
+      ]
+    },
+    {
       "id": "kb-zy-c",
       "title": "事业单位综应 C类 · 2015–2026",
       "papers": 22,
@@ -375,6 +436,33 @@
         {
           "name": "配套原件",
           "url": "https://pan.quark.cn/s/7f5ba2d41e70"
+        }
+      ]
+    },
+    {
+      "id": "kb-zyc78",
+      "title": "事业单位综应 C类 · 科技实务与材料作文 · 2015–2020",
+      "papers": 5,
+      "questions": 6,
+      "unique": 6,
+      "images": 0,
+      "sha256": "a4ad9a2ef0abcabc2f24f5eed22ea6320b170ace90479130ea7e7720ed7b6943",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        },
+        {
+          "name": "环境统计年报表 2-1",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/sthjtjnb/201605/U020160604811411624315.pdf#page=7"
+        },
+        {
+          "name": "大数据作文题",
+          "url": "https://m.gz.huatu.com/2023/0309/1763524.html"
         }
       ]
     },
@@ -474,6 +562,41 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-zy78",
+      "title": "事业单位综应 · 地方卷材料分析与写作 · 2015–2024",
+      "papers": 48,
+      "questions": 60,
+      "unique": 59,
+      "images": 0,
+      "sha256": "9c728d30eb62400498f3c6bb12a741069e4191c32b54969857c84a059bc2a081",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        },
+        {
+          "name": "吉安题面异序版",
+          "url": "https://jx.offcn.com/html/2021/07/190849.html"
+        },
+        {
+          "name": "静海原材料顺序",
+          "url": "https://www.yeyulingfeng.com/wendang/91534390.html"
+        },
+        {
+          "name": "江苏健康码题分值",
+          "url": "https://www.lasee.net/gongwuyuan/16668479081591.html"
+        },
+        {
+          "name": "江苏管理岗材料",
+          "url": "https://www.lasee.net/gongwuyuan/169164324615534.html"
         }
       ]
     },
@@ -1633,6 +1756,25 @@
       ]
     },
     {
+      "id": "kb-gj78",
+      "title": "公共基础知识 · 材料分析与写作 · 2018–2022",
+      "papers": 8,
+      "questions": 10,
+      "unique": 10,
+      "images": 0,
+      "sha256": "397b446445be497dc9b2643016cce90149408d8902727e4bd058dca11508c1e5",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        }
+      ]
+    },
+    {
       "id": "kb-gj77",
       "title": "公共基础知识 · 案例与常识补录 · 2012–2026",
       "papers": 77,
@@ -2383,6 +2525,25 @@
         {
           "name": "2019年深圳市公安局第四批公开招聘警务辅助人员考试《公安素质测试》试题答案表",
           "url": "https://gwysydw.com/bs/zjks/news_77917.html?page=4"
+        }
+      ]
+    },
+    {
+      "id": "kb-ga78",
+      "title": "公安招警 · 浙江综合应用能力写作 · 2017",
+      "papers": 1,
+      "questions": 1,
+      "unique": 1,
+      "images": 0,
+      "sha256": "176a7eda9871f8f47d219458e3c0daf36ff1f0bafaa031e7cb7bf1d9fdd76523",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
         }
       ]
     },
@@ -4595,6 +4756,25 @@
         {
           "name": "山西21·6059材料",
           "url": "https://gwy.gkzhenti.cn/paper/1644839386059"
+        }
+      ]
+    },
+    {
+      "id": "kb-sq78",
+      "title": "社区工作者 · 海曙案例分析 · 2018",
+      "papers": 1,
+      "questions": 2,
+      "unique": 2,
+      "images": 0,
+      "sha256": "0b62c4ba00eaf1144d8a7529759d62ee6ae5e209efd3bf93569a6b819648396b",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
         }
       ]
     },
