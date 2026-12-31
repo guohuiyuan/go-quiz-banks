@@ -5648,6 +5648,80 @@
       ]
     },
     {
+      "id": "kb-lx83-hn",
+      "title": "遴选 · 河南机关案例与写作 · 2023–2025",
+      "papers": 3,
+      "questions": 15,
+      "unique": 15,
+      "images": 0,
+      "sha256": "859912e40715fb87ca46adad92c7bb608a07ff5d8b09bb7f728b30090cac3229",
+      "sources": [
+        {
+          "name": "河南2023年2月26日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-rmi.html"
+        },
+        {
+          "name": "河南2024年3月17日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-vrw.html"
+        },
+        {
+          "name": "河南2025年3月15日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-xwt.html"
+        },
+        {
+          "name": "餐饮开办材料原文",
+          "url": "https://paper.people.com.cn/rmrbwap/html/2024-07/16/nw.D110000renmrb_20240716_1-11.htm"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx83-zj",
+      "title": "遴选 · 浙江机关案例与写作 · 2023–2026",
+      "papers": 8,
+      "questions": 24,
+      "unique": 24,
+      "images": 0,
+      "sha256": "036598bef6d53ede1040bdae46fd614249bf36cbc466c97c74632710ee766048",
+      "sources": [
+        {
+          "name": "浙江2023年8月13日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-ezt.html"
+        },
+        {
+          "name": "浙江2023年12月9日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-mcd.html"
+        },
+        {
+          "name": "浙江2024年7月13日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-rbb.html"
+        },
+        {
+          "name": "浙江2024年12月7日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-vwr.html"
+        },
+        {
+          "name": "浙江2025年7月12日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-zch.html"
+        },
+        {
+          "name": "浙江作文分值对照",
+          "url": "https://www.sohu.com/a/913341868_121815925"
+        },
+        {
+          "name": "浙江2025年12月6日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-tbe.html"
+        },
+        {
+          "name": "浙江2026年7月19日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-kva.html"
+        },
+        {
+          "name": "浙江2026年12月5日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-tbr.html"
+        }
+      ]
+    },
+    {
       "id": "kb-zjlx",
       "title": "遴选 · 浙江案例分析与公文写作 · 2022",
       "papers": 1,
@@ -5721,6 +5795,21 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx83-xd",
+      "title": "遴选与公开选调 · 河南机关公开选调笔试 · 2025",
+      "papers": 1,
+      "questions": 5,
+      "unique": 5,
+      "images": 0,
+      "sha256": "422e8f19a5199a644b45e30e7ff5da2b98d2b19e86a6807faab8747d3577e562",
+      "sources": [
+        {
+          "name": "河南2025年10月18日",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-bsr.html"
         }
       ]
     },
