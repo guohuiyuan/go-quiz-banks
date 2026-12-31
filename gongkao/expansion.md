@@ -119,7 +119,7 @@
 | 事业单位职测 · 地方卷 · 2018–2019 (3) | 3,998 | 69 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-3 |
 | 事业单位职测 · 地方卷 · 2019–2020 (4) | 4,079 | 91 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-4 |
 | 事业单位职测 · 地方卷 · 2020–2022 (5) | 4,021 | 86 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-5 |
-| 事业单位职测 · 地方卷 · 2022–2023 (6a) | 1,999 | 33 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-6a |
+| 事业单位职测 · 地方卷 · 2022–2023 (6a) | 1,999 | 33 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [申办委员会成立](https://www.bjrd.gov.cn/zyfb/bg/202012/t20201222_2180199.html) · [冬奥申办时间线](https://www.sport.gov.cn/n20001280/n20745751/n20767277/c21411171/content.html) · [冬奥组委会成立](https://fgw.beijing.gov.cn/gzdt/fgzs/mtbdx/bzwlxw/201912/t20191221_1392396.htm) | kb-zc-6a |
 | 事业单位职测 · 地方卷 · 2023 (6b) | 2,081 | 33 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [石家庄题序](https://www.woaizhenti.com/paper/1688689112134) · [七段材料](https://www.7k7x.com/wenzhang/12010de0-3f66-11f0-ab40-1b6a1cbebc79) · [原文核对](https://opinion.people.com.cn/n1/2023/0314/c223228-32644173.html) | kb-zc-6b |
 | 事业单位职测 · 地方卷 · 2023–2024 (7) | 4,033 | 57 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-7 |
 | 事业单位职测 · 地方卷 · 2024–2026 (8) | 4,040 | 63 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-8 |
@@ -151,11 +151,11 @@
 
 | 本地题库 | 去重题数 | 卷或选录 | 原始资料与核对入口 | 题库 ID |
 | --- | ---: | ---: | --- | --- |
-| 公共基础知识 · 2001–2014 (1) | 4,067 | 143 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-1 |
+| 公共基础知识 · 2001–2014 (1) | 4,067 | 143 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [行政复议期限](https://sf.xm.gov.cn/zwgk/fg/fl/202103/P020210330620701447319.pdf#page=10) · [程序正当原则](https://www.mee.gov.cn/zcwj/gwywj/201811/t20181129_676383.shtml) | kb-gj-1 |
 | 公共基础知识 · 2014–2017 (2) | 4,017 | 110 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-2 |
-| 公共基础知识 · 2017–2019 (3) | 4,043 | 88 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-3 |
-| 公共基础知识 · 2019–2021 (4) | 4,065 | 109 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-4 |
-| 公共基础知识 · 2021–2023 (5) | 4,088 | 75 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-5 |
+| 公共基础知识 · 2017–2019 (3) | 4,043 | 88 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [两弹一星](https://imech.cas.cn/zt/201310_01_gyh/201310_01_gyh_jdt/201311/t20131127_4996.html) · [刑法年龄条款](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_890f1333b6284c3cbb225c3cd2647c4b.html) · [大洋和海](https://sthjt.xinjiang.gov.cn/xjepd/xcjychbxc/201107/bb7af858bf5448b1a41347d2e2e12f6b.shtml) · [福建卷异源题面](https://www.benet-wh.com.cn/shiye/zhice/28939.html) | kb-gj-3 |
+| 公共基础知识 · 2019–2021 (4) | 4,065 | 109 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [刑诉法解释（2012）](https://www.court.gov.cn/fabu/xiangqing/4937.html) · [国家赔偿法](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_c51fa794e71343f2b1ff9f42502df99a.html) · [指导案例42号](https://www.court.gov.cn/shenpan/xiangqing/13226.html) · [赔偿标准](https://www.court.gov.cn/shenpan/xiangqing/303831.html) | kb-gj-4 |
+| 公共基础知识 · 2021–2023 (5) | 4,088 | 75 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [民法典诉讼时效](https://fgw.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/fagui/flfag/202410/P020241030341454030886.pdf#page=44) | kb-gj-5 |
 | 公共基础知识 · 2023–2026 (6) | 2,732 | 73 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [宁德题本](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23) | kb-gj-6 |
 | 公共基础知识 · 四川异答复核补录 · 2015 | 16 | 1 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [四川历年题](https://github.com/youxingzhe/syb-tiku) · [人事管理条例](https://xzfg.moj.gov.cn/front/law/detail?LawID=414) | kb-scback |
 | 公共基础知识 · 四川补卷 · 2013–2019 (1) | 3,829 | 68 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-1 |
@@ -346,6 +346,7 @@
 - 2024 年川渝滇无领导小组讨论 4 场和 2024–2025 年选调生面试 12 场共 36 题。保留材料、讨论要求和题图，参考思路与自评提示为整理补写，非官方评分标准。
 - 山东专额选调 2025 年综合能力测验公基部分选录 24 题。题号沿用回忆版，另写解析。第 10、13、14、21、42 题等有缺文，第 34 题原解列出两个备选答案，第 49、50 题为空。未收录的题号不计入题量。
 - 浙江选调 2022–2026 年申论部分每年两题，附原材料和整理者自评要点。2025 年第二题的分值与合计数矛盾，暂留空。2026 年第二题采用题末标分，并在解析中保留原卷分歧。
+- 核对 19 本旧库的 429 道题。401 份参考作答清除夹入的重复题干，5 处修正材料编号，其中 3 题同时涉及两项。另有 22 道题改为自评并保留原标答和复核理由，4 道题补充算式。举例可查福建 2018 年日期歧义题、[2019 年福建卷](https://www.benet-wh.com.cn/shiye/zhice/28939.html)的球类推理题和 2022 年事业单位联考职测 C 类的地块种植题。
 - 复核上岸材料引用异常的 125 道题，补入 105 题次、104 个题目 ID。按随题文本重编材料序号，清除 63 处夹在参考作答中的重复题干。5 题的作答参考句由整理者按答案和上下文标注，原卷划线范围未确认。18 道未注明原卷的补充练习、2 道农商行招聘题另列，均未计入。
 - 2015 年上半年综应 C 类废水分析题按[环境统计年报表 2-1](https://www.mee.gov.cn/hjzl/sthjzk/sthjtjnb/201605/U020160604811411624315.pdf#page=7)补两年排放量，复算 14 项同比。宁波海曙社区案例两问各 5 分，原 20 分是题组分值。[江苏 2022 年管理岗健康码题](https://www.lasee.net/gongwuyuan/16668479081591.html)按同卷补 10 分。
 - 复查[上岸](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2)初筛记录，补入 401 题次。其中 366 题次先前因含“本案中”“上文”等字样被拦截。按原页恢复下划线及标注。石家庄 2024 年第 88 题按[国家统计局数据](https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202401/t20240130_1946973.html)补足计算条件。重庆 2020 年法检第 38 题采用明示唆使行为的题本，记录[另一版本](https://gwysydw.com/bs/fajian/news_72287.html)省略的条件。
