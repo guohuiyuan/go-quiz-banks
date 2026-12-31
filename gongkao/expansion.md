@@ -2,7 +2,7 @@
 
 [国考、省考原有分卷](README.md) · [知晴客户端](https://github.com/guohuiyuan/go-quiz) · [职测与综应原卷索引](https://www.sjds.net/a/465966.html) · [省考原卷索引](https://www.sjds.net/a/465468.html) · [军队文职资料索引](https://www.sjds.net/a/542519.html)
 
-本次在本地整理了 **140 本、99,931 题次**，按题目 ID 合并后有 **99,478 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
+本次在本地整理了 **145 本、101,571 题次**，按题目 ID 合并后有 **100,803 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
 本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
 
@@ -29,7 +29,7 @@
 | [军队文职](#军队文职) | 10 | 3,864 |
 | [教师招聘](#教师招聘) | 11 | 7,307 |
 | [社区工作者](#社区工作者) | 5 | 1,047 |
-| [金融监管](#金融监管) | 5 | 139 |
+| [金融监管](#金融监管) | 10 | 1,778 |
 | [证监会](#证监会) | 5 | 369 |
 | [遴选](#遴选) | 5 | 123 |
 | [时政专项](#时政专项) | 1 | 3,548 |
@@ -222,6 +222,11 @@
 | 金融监管 · 财会岗专业科目 · 2026 | 91 | 1 | [财会岗回忆卷](https://www.yeyulingfeng.com/a/1704725.html) | kb-jrck |
 | 金融监管 · 财经与综合 · 2024–2025 | 6 | 2 | [2024 回忆题](https://m.hn.huatu.com/2023/1127/1562376.html) · [2025 回忆题](https://hlj.huatu.com/2024/1201/2031560.html) | kb-jr |
 | 金融监管 · 财经类专业科目 · 2023–2024 | 18 | 2 | [2023回忆题](https://www.aipta.com/article/10331.html) · [2024回忆题](https://www.aipta.com/article/10332.html) | kb-jrcj |
+| 金融监管 · 银保监会法律岗 · 2020–2021 | 236 | 2 | [2020 题面](https://gwysydw.com/bs/gk/news_242520.html) · [2020 答案表](https://gwysydw.com/bs/gk/news_242520.html?page=8) · [2021 题面](https://gwysydw.com/bs/gk/news_242463.html) · [2021 答案表](https://gwysydw.com/bs/gk/news_242463.html?page=7) | kb-finfl64 |
+| 金融监管 · 银保监会综合岗 · 2019–2022 | 415 | 4 | [2019 题面](https://gwysydw.com/bs/gk/news_242680.html) · [2019 答案表](https://gwysydw.com/bs/gk/news_242680.html?page=8) · [2019 第59题对照](https://v.huatu.com/gktk/2f8s8.html) · [2020 题面](https://gwysydw.com/bs/gk/news_242679.html) · [2020 答案表](https://gwysydw.com/bs/gk/news_242679.html?page=8) · [2021 题面](https://gwysydw.com/bs/gk/news_242466.html) · [2021 答案表](https://gwysydw.com/bs/gk/news_242466.html?page=7) · [2021 第61题对照](https://v.huatu.com/gktk/2f8rl.html) · [2021 第79题对照](https://www.aipta.com/article/9649.html) · [2022 题面](https://gwysydw.com/bs/gk/news_242302.html) · [2022 答案表](https://gwysydw.com/bs/gk/news_242302.html?page=3) · [2022 第41题对照](https://www.aipta.com/article/9648.html) | kb-finzh64 |
+| 金融监管 · 银保监会计算机岗 · 2020–2021 | 237 | 2 | [2020 题面](https://gwysydw.com/bs/gk/news_242521.html) · [2020 答案表](https://gwysydw.com/bs/gk/news_242521.html?page=8) · [2021 题面](https://gwysydw.com/bs/gk/news_242431.html) · [2021 答案表](https://gwysydw.com/bs/gk/news_242431.html?page=7) | kb-finjs64 |
+| 金融监管 · 银保监会财会岗 · 2020–2022 | 316 | 3 | [2020 题面](https://gwysydw.com/bs/gk/news_242678.html) · [2020 答案表](https://gwysydw.com/bs/gk/news_242678.html?page=6) · [2021 题面](https://gwysydw.com/bs/gk/news_242432.html) · [2021 答案表](https://gwysydw.com/bs/gk/news_242432.html?page=6) · [2022 题面](https://gwysydw.com/bs/gk/news_242303.html) · [2022 答案表](https://gwysydw.com/bs/gk/news_242303.html?page=4) | kb-finck64 |
+| 金融监管 · 银保监会财经岗 · 2020–2023 | 435 | 4 | [2020 题面](https://gwysydw.com/bs/gk/news_242522.html) · [2020 答案表](https://gwysydw.com/bs/gk/news_242522.html?page=9) · [2021 题面](https://gwysydw.com/bs/gk/news_242462.html) · [2021 答案表](https://gwysydw.com/bs/gk/news_242462.html?page=7) · [2022 题面](https://gwysydw.com/bs/gk/news_242430.html) · [2022 答案表](https://gwysydw.com/bs/gk/news_242430.html?page=5) · [2022 第1题对照](https://www.aipta.com/article/9636.html) · [2022 第31题对照](https://v.huatu.com/gktk/2kvjp.html) · [2023 题面](https://gwysydw.com/bs/gk/news_242301.html) · [2023 答案表](https://gwysydw.com/bs/gk/news_242301.html?page=5) | kb-fincj64 |
 
 ### 证监会
 
@@ -308,6 +313,8 @@
 - 2024 年川渝滇无领导小组讨论 4 场和 2024–2025 年选调生面试 12 场共 36 题。保留材料、讨论要求和题图，参考思路与自评提示为整理补写，非官方评分标准。
 - 山东专额选调 2025 年综合能力测验公基部分选录 24 题。题号沿用回忆版，另写解析。第 10、13、14、21、42 题等有缺文，第 34 题原解列出两个备选答案，第 49、50 题为空。未收录的题号不计入题量。
 - 浙江选调 2022–2026 年申论部分每年两题，附原材料和整理者自评要点。2025 年第二题的分值与合计数矛盾，暂留空。2026 年第二题采用题末标分，并在解析中保留原卷分歧。
+- 银保监会 2019–2023 年五个岗位共 15 份回忆卷、1,640 题次。按主来源标年，选录卷保留实际题号。2020 年法律岗共 119 题，英语从第 100 题开始。2021 年各卷可核对到 117 题。2022–2023 年收录 58–99 题的选录卷。2020、2021 年五岗共用的 77 道基础及英语题共用题目 ID。另有 6 道沿用已有财经题的 ID 和解析。
+- 2021 年综合岗第 101 题原表为 DC，对照同年另外四岗和阅读原文按 D 收录。2022 年综合岗第 41、56 题按[爱真题对照卷](https://www.aipta.com/article/9648.html)第 61、94 题恢复选项，网站标年不同。2022 年财经岗第 31 题按[同题讲解](https://v.huatu.com/gktk/2kvjp.html)恢复财富条件和设问。2020 年计算机岗第 26 题、2021 年综合岗第 61 题、2022 年综合岗第 40 题保留原参考答案和不同解读，改为自评。未提供分步解析的题按随卷参考答案标注。
 - 金融监管财会岗 2026 年按答案和解析互证，第 37 题答案 D 与解析 A 冲突，未计入。另有计算机、财经、法律合计 42 题为整理者独立推导。法律题可对照[宪法](https://www.mofcom.gov.cn/xxgcxjpxsdzgtsshzysx/zywj/art/2018/art_45c1e16fe351469090d53e63178268c8.html)和[民法典](https://www.court.gov.cn/zixun/xiangqing/233181.html)核查。
 - 证监会 2024–2026 年选录按证券期货基础、财金、会计和计算机分列。2025 年会计与计算机的基础部分按同题合并。计算机第 55 题及财金第 59 题保留原答案，并在题内补充计算过程。
 - 国考面试增加税务系统三场结构化小组和中国人民银行一场面试，附参考作答，用于口述后自评。浙江遴选 2022 年案例分析、工作建议和写作三题只有回忆版材料提要。

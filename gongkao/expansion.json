@@ -4308,6 +4308,205 @@
           "url": "https://www.aipta.com/article/10332.html"
         }
       ]
+    },
+    {
+      "id": "kb-finfl64",
+      "title": "金融监管 · 银保监会法律岗 · 2020–2021",
+      "papers": 2,
+      "questions": 236,
+      "unique": 236,
+      "images": 0,
+      "sha256": "75a226e74196633f5f2fa90f9f19e52015306cd21ebd7df83c4f0fbfc8df4759",
+      "sources": [
+        {
+          "name": "2020 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242520.html"
+        },
+        {
+          "name": "2020 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242520.html?page=8"
+        },
+        {
+          "name": "2021 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242463.html"
+        },
+        {
+          "name": "2021 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242463.html?page=7"
+        }
+      ]
+    },
+    {
+      "id": "kb-finzh64",
+      "title": "金融监管 · 银保监会综合岗 · 2019–2022",
+      "papers": 4,
+      "questions": 415,
+      "unique": 415,
+      "images": 26,
+      "sha256": "ed2c812423457671feec8c16df270fa30c69a05413104f4a2e67b353545db216",
+      "sources": [
+        {
+          "name": "2019 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242680.html"
+        },
+        {
+          "name": "2019 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242680.html?page=8"
+        },
+        {
+          "name": "2019 第59题对照",
+          "url": "https://v.huatu.com/gktk/2f8s8.html"
+        },
+        {
+          "name": "2020 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242679.html"
+        },
+        {
+          "name": "2020 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242679.html?page=8"
+        },
+        {
+          "name": "2021 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242466.html"
+        },
+        {
+          "name": "2021 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242466.html?page=7"
+        },
+        {
+          "name": "2021 第61题对照",
+          "url": "https://v.huatu.com/gktk/2f8rl.html"
+        },
+        {
+          "name": "2021 第79题对照",
+          "url": "https://www.aipta.com/article/9649.html"
+        },
+        {
+          "name": "2022 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242302.html"
+        },
+        {
+          "name": "2022 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242302.html?page=3"
+        },
+        {
+          "name": "2022 第41题对照",
+          "url": "https://www.aipta.com/article/9648.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-finjs64",
+      "title": "金融监管 · 银保监会计算机岗 · 2020–2021",
+      "papers": 2,
+      "questions": 237,
+      "unique": 237,
+      "images": 1,
+      "sha256": "9a682249de587d96c7b8691d964158cae18a2fe931fd9a05e211ca2e91c28faa",
+      "sources": [
+        {
+          "name": "2020 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242521.html"
+        },
+        {
+          "name": "2020 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242521.html?page=8"
+        },
+        {
+          "name": "2021 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242431.html"
+        },
+        {
+          "name": "2021 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242431.html?page=7"
+        }
+      ]
+    },
+    {
+      "id": "kb-finck64",
+      "title": "金融监管 · 银保监会财会岗 · 2020–2022",
+      "papers": 3,
+      "questions": 317,
+      "unique": 316,
+      "images": 0,
+      "sha256": "d1b7568a28386d83f4ab8c27a64edae1e57c21959ff0be64d21c1df8d98f8076",
+      "sources": [
+        {
+          "name": "2020 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242678.html"
+        },
+        {
+          "name": "2020 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242678.html?page=6"
+        },
+        {
+          "name": "2021 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242432.html"
+        },
+        {
+          "name": "2021 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242432.html?page=6"
+        },
+        {
+          "name": "2022 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242303.html"
+        },
+        {
+          "name": "2022 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242303.html?page=4"
+        }
+      ]
+    },
+    {
+      "id": "kb-fincj64",
+      "title": "金融监管 · 银保监会财经岗 · 2020–2023",
+      "papers": 4,
+      "questions": 435,
+      "unique": 435,
+      "images": 10,
+      "sha256": "661633a62a9d9d2b9c95cc6dee57d7d051d4e55ff8c5d7b7ff941075992da5ad",
+      "sources": [
+        {
+          "name": "2020 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242522.html"
+        },
+        {
+          "name": "2020 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242522.html?page=9"
+        },
+        {
+          "name": "2021 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242462.html"
+        },
+        {
+          "name": "2021 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242462.html?page=7"
+        },
+        {
+          "name": "2022 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242430.html"
+        },
+        {
+          "name": "2022 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242430.html?page=5"
+        },
+        {
+          "name": "2022 第1题对照",
+          "url": "https://www.aipta.com/article/9636.html"
+        },
+        {
+          "name": "2022 第31题对照",
+          "url": "https://v.huatu.com/gktk/2kvjp.html"
+        },
+        {
+          "name": "2023 题面",
+          "url": "https://gwysydw.com/bs/gk/news_242301.html"
+        },
+        {
+          "name": "2023 答案表",
+          "url": "https://gwysydw.com/bs/gk/news_242301.html?page=5"
+        }
+      ]
     }
   ]
 }
