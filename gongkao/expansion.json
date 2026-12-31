@@ -3379,6 +3379,57 @@
       ]
     },
     {
+      "id": "kb-js61",
+      "title": "省考行测 · 江苏 A、B、C 类逐题补录 · 2026",
+      "papers": 3,
+      "questions": 17,
+      "unique": 17,
+      "images": 10,
+      "sha256": "902c7ec351a41d7652aca94f28c26568aafeefa2eaf3b39e2e05dbf8b9c2c66f",
+      "sources": [
+        {
+          "name": "江苏 A 卷题本与金标尺回忆版",
+          "url": "https://pan.quark.cn/s/8aee114bcba7"
+        },
+        {
+          "name": "A 卷回忆资料",
+          "url": "https://www.yeyulingfeng.com/wendang/91700563.html"
+        },
+        {
+          "name": "B 卷回忆资料",
+          "url": "https://www.yeyulingfeng.com/wendang/91719187.html"
+        },
+        {
+          "name": "C 卷回忆资料",
+          "url": "https://www.yeyulingfeng.com/wendang/91719197.html"
+        },
+        {
+          "name": "B 卷题序对读",
+          "url": "https://www.yeyulingfeng.com/wendang/91700740.html"
+        },
+        {
+          "name": "C 卷题序对读",
+          "url": "https://www.yeyulingfeng.com/wendang/91700742.html"
+        },
+        {
+          "name": "图推 81、82",
+          "url": "https://www.sohu.com/a/967456617_120536793"
+        },
+        {
+          "name": "图推 83",
+          "url": "https://www.sohu.com/a/967456821_120536793"
+        },
+        {
+          "name": "图推 84",
+          "url": "https://www.sohu.com/a/967660671_120536793"
+        },
+        {
+          "name": "AI 幻觉材料对读",
+          "url": "https://politics.people.com.cn/n1/2025/0702/c458474-40512989.html"
+        }
+      ]
+    },
+    {
       "id": "kb-jsbc",
       "title": "省考行测 · 江苏 B 和 C 类补卷 · 2026",
       "papers": 2,
