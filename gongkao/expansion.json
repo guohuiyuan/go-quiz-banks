@@ -908,6 +908,29 @@
       ]
     },
     {
+      "id": "kb-zcd77",
+      "title": "事业单位职测 · 地方卷补录 · 2015–2026",
+      "papers": 162,
+      "questions": 234,
+      "unique": 232,
+      "images": 5,
+      "sha256": "62879963662f84174d852a91a46491c99ff897d3d09e572a2c929e895e934b8e",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        },
+        {
+          "name": "石家庄第88题统计数据",
+          "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202401/t20240130_1946973.html"
+        }
+      ]
+    },
+    {
       "id": "kb-sczback",
       "title": "事业单位职测 · 泸州成都异答复核补录 · 2018–2019",
       "papers": 2,
@@ -923,6 +946,25 @@
         {
           "name": "四川历年题",
           "url": "https://github.com/youxingzhe/syb-tiku"
+        }
+      ]
+    },
+    {
+      "id": "kb-zcl77",
+      "title": "事业单位职测 · 联考与分类卷补录 · 2016–2026",
+      "papers": 37,
+      "questions": 46,
+      "unique": 39,
+      "images": 2,
+      "sha256": "252a5c9741ed98ebb3c1099bab005d0fda4712ba8d2cc4a51d0d7d2c7253dcd0",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
         }
       ]
     },
@@ -1591,6 +1633,37 @@
       ]
     },
     {
+      "id": "kb-gj77",
+      "title": "公共基础知识 · 案例与常识补录 · 2012–2026",
+      "papers": 77,
+      "questions": 113,
+      "unique": 113,
+      "images": 7,
+      "sha256": "ed5469e60fb57339edad4d9e882b55f26eb94da020aa484efbc1c2cd3035ff45",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
+        },
+        {
+          "name": "重庆法检第38题异文",
+          "url": "https://gwysydw.com/bs/fajian/news_72287.html"
+        },
+        {
+          "name": "未成年人案件司法解释",
+          "url": "https://www.court.gov.cn/fabu/xiangqing/1040.html"
+        },
+        {
+          "name": "共同犯罪认定",
+          "url": "https://eastlawlibrary.court.gov.cn/court-digital-library-search/page/fullTextSearch/lawNReguDetail.html?id=233930"
+        }
+      ]
+    },
+    {
       "id": "kb-jgxd",
       "title": "公共基础知识 · 选调与事业单位招聘选录 · 2021–2025",
       "papers": 4,
@@ -2248,6 +2321,25 @@
         {
           "name": "2021年10月23日天津市公安局武清分局辅警招聘考试《公安基础知识》试题第20题对照",
           "url": "https://jsnews.jschina.com.cn/nt/a/202106/t20210629_2808486.shtml"
+        }
+      ]
+    },
+    {
+      "id": "kb-ga77",
+      "title": "公安招警 · 天津辅警言语补录 · 2019–2026",
+      "papers": 7,
+      "questions": 8,
+      "unique": 8,
+      "images": 0,
+      "sha256": "2c58ed5bc09dc0be403f31bd8bdcfc3f12783db2b0f72c8f4502b29ae272d9c4",
+      "sources": [
+        {
+          "name": "上岸 v1.0.2",
+          "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "来源与使用限制",
+          "url": "https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md"
         }
       ]
     },
@@ -4980,6 +5072,53 @@
         {
           "name": "2022年12月18日浙江省省市级机关面向基层遴选公务员笔试",
           "url": "https://www.yeyulingfeng.com/wendang/92266175.html"
+        }
+      ]
+    },
+    {
+      "id": "kb-lx77",
+      "title": "遴选 · 省市案例与公文写作 · 2019–2020",
+      "papers": 5,
+      "questions": 24,
+      "unique": 24,
+      "images": 6,
+      "sha256": "ebe5411d4614f88291bcd475fb647c8b2ceb50bb873c350c94e885a5e8a7b45a",
+      "sources": [
+        {
+          "name": "山西省直题面",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-stn.html"
+        },
+        {
+          "name": "山西对照",
+          "url": "https://www.linxuan.com.cn/zhenti/daan-stn.html"
+        },
+        {
+          "name": "江苏省直题面",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-sce.html"
+        },
+        {
+          "name": "江苏图表与题面",
+          "url": "https://gwysydw.com/bs/gxlx/news_81930.html"
+        },
+        {
+          "name": "济南干部选拔笔试",
+          "url": "https://gwysydw.com/bs/gxlx/news_81864.html"
+        },
+        {
+          "name": "山东题面与日记提要",
+          "url": "https://www.linxuan.com.cn/zhenti/timu-xdn.html"
+        },
+        {
+          "name": "山东作答对照",
+          "url": "https://www.linxuan.com.cn/zhenti/daan-xdn.html"
+        },
+        {
+          "name": "山东分值异文",
+          "url": "https://gwysydw.com/bs/gxlx/news_81857.html"
+        },
+        {
+          "name": "德州公开选调选聘题面",
+          "url": "https://gwysydw.com/bs/gxlx/news_81851.html"
         }
       ]
     },
