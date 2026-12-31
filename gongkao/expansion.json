@@ -444,10 +444,10 @@
       "id": "kb-sczc",
       "title": "事业单位职测 · 四川补卷 · 2015–2021",
       "papers": 37,
-      "questions": 1070,
-      "unique": 1070,
-      "images": 1,
-      "sha256": "c06666253b6635687ca7fa900f8ec2271e47315a764fcb59dc6d5d3d318f7f0b",
+      "questions": 1073,
+      "unique": 1073,
+      "images": 3,
+      "sha256": "7f0c7cde43a42efa11e9266cae44cffc514e0ad2713b8c6770e2fbdfa9bd7290",
       "sources": [
         {
           "name": "四川历年真题",
@@ -456,6 +456,14 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "雅安第 49 题",
+          "url": "https://gwysydw.com/bs/sydw/news_108158.html?page=1"
+        },
+        {
+          "name": "武侯区第 68–72 题",
+          "url": "https://gwysydw.com/bs/sydw/news_108537.html?page=2"
         },
         {
           "name": "成都地方卷核对",
