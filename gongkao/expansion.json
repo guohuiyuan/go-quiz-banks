@@ -3179,16 +3179,28 @@
     },
     {
       "id": "kb-jlxc",
-      "title": "省考行测 · 吉林数量关系补卷 · 2025",
+      "title": "省考行测 · 吉林补卷 · 2025",
       "papers": 1,
-      "questions": 8,
-      "unique": 8,
+      "questions": 12,
+      "unique": 12,
       "images": 0,
-      "sha256": "cf0817b4888038ef8b6da8e8200af377b4d402a40932baccb23b21ad0c45c58b",
+      "sha256": "56812db58d91eaeb0b84fb33cbf2a61484be2b648dc9053d5e17904c4a4f7f96",
       "sources": [
         {
           "name": "吉林回忆卷",
           "url": "https://pan.quark.cn/s/10ced07610bc"
+        },
+        {
+          "name": "第4题·中科院",
+          "url": "https://niaot.cas.cn/xwzx/kydt/202210/t20221009_6521086.html"
+        },
+        {
+          "name": "第31题·人民日报",
+          "url": "https://cpc.people.com.cn/n1/2024/0823/c64387-40304581.html"
+        },
+        {
+          "name": "第35题·新华时论",
+          "url": "https://www.ourjiangsu.com/a/20220305/1646466962823.shtml"
         },
         {
           "name": "省考资料索引",
@@ -3265,10 +3277,10 @@
       "id": "kb-btmg",
       "title": "省考行测 · 新疆兵团与内蒙古联考同题 · 2023–2024",
       "papers": 2,
-      "questions": 117,
-      "unique": 117,
-      "images": 0,
-      "sha256": "29f86d9c39f9555f0ea843bf1e187f5c505c9b65fb9430ccfc94b123513f7ec1",
+      "questions": 180,
+      "unique": 180,
+      "images": 16,
+      "sha256": "bca07a7a7a3780ffea25c21b44fd6fcd7e53a39798697db23a0b57c1f996748e",
       "sources": [
         {
           "name": "兵团 2023 题序",
