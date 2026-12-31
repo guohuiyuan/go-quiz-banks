@@ -742,10 +742,10 @@
       "id": "kb-sczc",
       "title": "事业单位职测 · 四川补卷 · 2015–2021",
       "papers": 37,
-      "questions": 1073,
-      "unique": 1073,
-      "images": 3,
-      "sha256": "89de1c966c96699381b8f2bffdda02a384ffcf32144d88661bcef004dcbda5d8",
+      "questions": 1081,
+      "unique": 1081,
+      "images": 6,
+      "sha256": "4cff18583b3e9edb665fde7c8034eef7bb588348f6d34ce6dc5988edae607390",
       "sources": [
         {
           "name": "四川历年真题",
@@ -754,6 +754,10 @@
         {
           "name": "上岸 v1.0.2",
           "url": "https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2"
+        },
+        {
+          "name": "泸州资料分析",
+          "url": "https://gwy.gkzhenti.cn/paper/1625569890055"
         },
         {
           "name": "雅安第 49 题",
