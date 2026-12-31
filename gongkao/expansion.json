@@ -2978,6 +2978,45 @@
       ]
     },
     {
+      "id": "kb-btsl66",
+      "title": "省考申论 · 新疆兵团署名卷与联考对照 · 2020、2022",
+      "papers": 2,
+      "questions": 8,
+      "unique": 8,
+      "images": 4,
+      "sha256": "d757a96560b59d020325a3c1c054c42120268e00f3667a9a35dd72f922c5705e",
+      "sources": [
+        {
+          "name": "2020 节选",
+          "url": "https://m.offcn.com/shenlunpd/2020/1223/14491.html"
+        },
+        {
+          "name": "2020 参考答案",
+          "url": "https://m.offcn.com/shenlunpd/2020/1223/14490.html"
+        },
+        {
+          "name": "2020 题本对读",
+          "url": "https://kaoweilai.cn/zhenti-xjsl-2020.html"
+        },
+        {
+          "name": "延期公告报道",
+          "url": "https://www.chinanews.com/sh/2020/09-16/9292748.shtml"
+        },
+        {
+          "name": "2022 县乡题面",
+          "url": "https://www.chinagwy.org/files/20240103145830_64804.pdf#page=6"
+        },
+        {
+          "name": "2022 分类",
+          "url": "https://xj.offcn.com/html/2022/02/139129.html"
+        },
+        {
+          "name": "联考同题",
+          "url": "https://github.com/ProfessorZhi/gwy-zhenti/tree/9ebfb7ca9ec8473391445bde3758945d8b3337a8"
+        }
+      ]
+    },
+    {
       "id": "kb-bt16",
       "title": "省考申论 · 新疆兵团联考 · 2016",
       "papers": 1,
