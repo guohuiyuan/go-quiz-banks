@@ -3748,6 +3748,37 @@
       ]
     },
     {
+      "id": "kb-bj73",
+      "title": "省考行测 · 北京 2026 校补与 2027 回忆卷选录",
+      "papers": 2,
+      "questions": 21,
+      "unique": 21,
+      "images": 0,
+      "sha256": "151cce4bd8dd6e0783ed33426c55f744f2ab464ebb04abeaceb1fe2fe64c32e5",
+      "sources": [
+        {
+          "name": "北京历年卷及12月回忆版",
+          "url": "https://pan.quark.cn/s/97943ef1da09"
+        },
+        {
+          "name": "北京2026年原题序版",
+          "url": "https://pan.quark.cn/s/7ae0f9df680b"
+        },
+        {
+          "name": "氮磷钾对照",
+          "url": "https://lyj.hunan.gov.cn/lyj/tslm_71206/lykp/syjs/201512/t20151227_2591387.html"
+        },
+        {
+          "name": "民法典原文",
+          "url": "https://www.court.gov.cn/zixun/xiangqing/233181.html"
+        },
+        {
+          "name": "造船业相关常识",
+          "url": "https://www.ln.gov.cn/web/ywdt/zymtkln/2025092609031222315/index.shtml"
+        }
+      ]
+    },
+    {
       "id": "kb-xcadd",
       "title": "省考行测 · 北京江苏山东补卷 · 2026",
       "papers": 3,
