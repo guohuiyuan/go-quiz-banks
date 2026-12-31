@@ -4,6 +4,10 @@
 
 本次在本地整理了 **135 本、98,953 题次**，按题目 ID 合并后有 **98,908 题**。各地联考、回忆版之间可能仍有相似题。表中各本按库内 ID 去重，分科题数为所列各本之和。跨库重题只在总数中合并一次。卷数包括选录。时政专项共 3,548 题，保留年度章节。2,506 题可按原卷标注的 136 个年月筛选。其余 1,042 题没有明确考试月份，仅归入年度。打开「开始练习 → 按知识点组卷」，搜索“2021年5月考试”可选取该月 126 题，支持多选。这里按考试月份检索，新闻事件发生的月份可能不同。
 
+本地修订已恢复 121 道职测、公基及时政题的选项文字与公式，补配湖北法检书记员卷第 64–68 题的共用材料和四川雅安折纸题的图。宁德 2023 年第 53–55 题的材料按[题本第 78–80 题](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23)整理。
+
+[湖南 2025 行测第 43 题](https://www.aipta.com/article/10384.html)已在本地补齐题干。另有两道题在多份回忆版中仍缺字。[云南 2024 第 46 题](https://www.chinagwy.org/files/20240319162828_17622.pdf#page=12)缺生产条件，无法复算。[海南 2024 第 5 题](https://info.etest8.com/infodownload/2024/6-10920372-Lisa20240322.pdf#page=2)与云南、新疆兵团同题，背景句仍缺一段。两题保留源答案并标注待核，未计入原缺题位的补录。
+
 **链接指向原始资料。** 已有知晴格式文件时，打开「导入题库 → 本地文件」，选择对应 ZIP 或 JSON，再到「我的书架 → 公考」选择分类。原始 PDF、网页和 APK 不能直接当作知晴题库导入。部分来源如[上岸的使用说明](https://github.com/CHAOYUE116/shangan/blob/main/DISCLAIMER.md)限制二次分发和对外服务。本仓库只提供来源和目录，不提供这些题目的再分发包。第三方题目、图片与解析保留原权利及许可。
 
 ## 分科目录
@@ -94,7 +98,7 @@
 | 事业单位职测 C类 · 2015–2026 | 1,881 | 47 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/9f3bf7a14d2f) | kb-zc-c |
 | 事业单位职测 D类 · 2015–2026 | 845 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/16cf4d368838) | kb-zc-d |
 | 事业单位职测 E类 · 2015–2026 | 632 | 24 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [配套原件](https://pan.quark.cn/s/298f2da5c8d9) | kb-zc-e |
-| 事业单位职测 · 四川补卷 · 2015–2021 | 1,070 | 37 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-sczc |
+| 事业单位职测 · 四川补卷 · 2015–2021 | 1,070 | 37 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) · [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-sczc |
 | 事业单位职测 · 地方卷 · 2015–2025 (1) | 4,071 | 85 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-1 |
 | 事业单位职测 · 地方卷 · 2016–2017 (2) | 4,018 | 94 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-2 |
 | 事业单位职测 · 地方卷 · 2018–2019 (3) | 3,998 | 69 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-zc-3 |
@@ -129,7 +133,7 @@
 | 公共基础知识 · 2017–2019 (3) | 4,043 | 88 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-3 |
 | 公共基础知识 · 2019–2021 (4) | 4,065 | 109 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-4 |
 | 公共基础知识 · 2021–2023 (5) | 4,088 | 75 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-5 |
-| 公共基础知识 · 2023–2026 (6) | 2,732 | 73 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) | kb-gj-6 |
+| 公共基础知识 · 2023–2026 (6) | 2,732 | 73 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [宁德题本](https://www.chinagwy.org/files/20240708143007_69540.pdf#page=23) | kb-gj-6 |
 | 公共基础知识 · 四川异答复核补录 · 2015 | 16 | 1 | [上岸 v1.0.2](https://github.com/CHAOYUE116/shangan/releases/tag/v1.0.2) · [四川历年题](https://github.com/youxingzhe/syb-tiku) · [人事管理条例](https://xzfg.moj.gov.cn/front/law/detail?LawID=414) | kb-scback |
 | 公共基础知识 · 四川补卷 · 2013–2019 (1) | 3,829 | 68 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-1 |
 | 公共基础知识 · 四川补卷 · 2019–2022 (2) | 442 | 7 | [四川历年真题](https://github.com/youxingzhe/syb-tiku) | kb-scgj-2 |

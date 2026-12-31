@@ -27,12 +27,25 @@ AREA = dict(
         strict=True,
     )
 )
-PIC = re.compile(r"!\[[^\]\n]*\]\(([^)\n]+)\)")
+PIC = re.compile(
+    r"""!\[[^\]\n]*\]\(([^)\n]+)\)|<img\b[^>]*?\s+src\s*=\s*(?:"([^"]+)"|'([^']+)')[^>]*>""",
+    re.I,
+)
 HEAD = re.compile(
     r"(?m)^#{2,3} (?:第 *(\d+) *题|材料 *(\d+)|题目|给定材料|未自动迁移的旧版答案|参考作答与范文导读)([^\n]*)\n"
 )
 SUMMARY = re.compile(r"<details>\s*<summary>第 *(\d+) *题[^<]*</summary>")
 OPTION = re.compile(r"(?m)^(?:- +)?(?:\*\*)?([A-H])(?:\*\*)?[.．]\s*")
+
+
+def replace_pictures(text, assets, path):
+    def embed(match):
+        return assets(path, match[1] or match[2] or match[3])
+
+    rendered = PIC.sub(embed, text)
+    if re.search(r"<img\b", rendered, re.I):
+        raise ValueError("配图标签无法识别")
+    return rendered
 
 
 def sha256(b):
@@ -78,6 +91,13 @@ def parse(text, row, assets):
                 if match:
                     appendix.setdefault(int(match[1]), det)
     parts = list(HEAD.finditer(text))
+    # Some older papers only mark sections in the question headings.
+    boundaries = dict(ranges)
+    if xc and not ranges and "题共用" not in text:
+        for part in parts:
+            section = re.search(r"<sub>([^<]+)</sub>", part[3])
+            if part[1] and section and "qid" not in section[1]:
+                boundaries[int(part[1])] = section[1].strip()
     mats, tasks, current = {}, [], None
     for i, part in enumerate(parts):
         chunk = text[
@@ -92,7 +112,7 @@ def parse(text, row, assets):
                 num = int(part[1])
                 if start_number is None:
                     start_number = num
-                elif ranges.get(start_number) != ranges.get(num):
+                elif boundaries.get(start_number) != boundaries.get(num):
                     current = None
             tasks.append(
                 (
@@ -281,7 +301,7 @@ def parse(text, row, assets):
                 exp = "参考答案配图\n" + ans + "\n\n" + exp
                 ans = PIC.sub("（配图见解析）", ans)
             stem, material, exp, *opts = [
-                PIC.sub(lambda r: assets(path, r[1]), s)
+                replace_pictures(s, assets, path)
                 for s in (stem, material, exp, *opts)
             ]
             identity = json.dumps(

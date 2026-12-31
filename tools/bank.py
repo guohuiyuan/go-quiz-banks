@@ -460,6 +460,7 @@ def scan(root):
         if not p.parent.name.startswith(".")
         and p.suffix in {".zip", ".json"}
         and p != root / "schema/bank.schema.json"
+        and p != root / "gongkao/expansion.json"  # Source catalog, not an import file.
     )
     require(paths, "未找到题库，请在仓库根目录运行，或使用 new 创建")
     require(

@@ -1,11 +1,14 @@
 """Synthetic tests for paper boundaries, attachments and answer alignment."""
 
+from base64 import b64decode
+import io
+import zipfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
 import bank
-from gongkao import parse, write_bank
+from gongkao import Pictures, parse, replace_pictures, write_bank
 
 
 def question(n, prompt, answer, number=None):
@@ -38,6 +41,54 @@ class CivilBankTest(unittest.TestCase):
         self.assertNotIn("material", qs[3])
         self.assertNotIn("示例说明", qs[1]["stem"])
         self.assertEqual(qs[1]["explanation"], "示例说明")
+
+    def test_inline_pictures(self):
+        prompt = (
+            '题干 <img width="30" src="../图/a.png" />\n'
+            "A. <IMG SRC = '../图/b.png'>\nB. ![](c.png)"
+        )
+        q = convert(question(1, prompt, "B"))[1]
+        self.assertIn("[img:images/test.png]", q["stem"])
+        self.assertEqual(q["options"], ["[img:images/test.png]"] * 2)
+        broken = convert(question(1, "图<img alt='?'>\nA. 甲\nB. 乙", "A"))
+        self.assertEqual(broken[1], "配图标签无法识别")
+
+    def test_archive_picture_paths(self):
+        raw = b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="
+        )
+        with zipfile.ZipFile(io.BytesIO(), "w") as z:
+            z.writestr("root/图/a.png", raw)
+            pics = Pictures(z, "root/")
+            text = '<img src="../图/a.png" /> ![](../图/a.png)'
+            result = replace_pictures(text, pics, "卷/示例.md")
+            self.assertEqual(len(pics.data), 1)
+            image = next(iter(pics.data))
+            self.assertTrue(image.endswith(".png"))
+            self.assertEqual(result, f"[img:{image}] [img:{image}]")
+            for ref in ("../../outside.png", "../图/missing.png"):
+                with self.assertRaisesRegex(ValueError, "配图文件缺失"):
+                    replace_pictures(f'<img src="{ref}">', pics, "卷/示例.md")
+
+    def test_legacy_boundaries(self):
+        text = "## 材料 1\n文言文材料\n"
+        for i, group in enumerate(["言语理解", "言语理解", "判断推理"], 1):
+            text += question(i, "题干\nA. 甲\nB. 乙", "A").replace(
+                "题\n", f"题　<sub>{group}</sub>\n", 1
+            )
+        qs = convert(text, 3)
+        self.assertIn("文言文材料", qs[2]["material"])
+        self.assertNotIn("material", qs[3])
+
+    def test_shared_material_with_distinct_question_tags(self):
+        text = "## 材料 1（第1—2题共用）\n统计表\n"
+        for i, tag in enumerate(["增长", "比重", "综合"], 1):
+            text += question(i, "题干\nA. 甲\nB. 乙", "A").replace(
+                "题\n", f"题　<sub>qid {i} · {tag}</sub>\n", 1
+            )
+        qs = convert(text, 3)
+        self.assertIn("统计表", qs[2]["material"])
+        self.assertNotIn("material", qs[3])
 
     def test_missing_and_mismatched(self):
         text = question(1, "题位保留", "").replace(

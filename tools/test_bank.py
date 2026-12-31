@@ -69,6 +69,15 @@ class BankTest(unittest.TestCase):
         self.file = folder / "math.json"
         self.bank = json.loads(self.file.read_text("utf8"))
 
+    def test_source_catalog_is_not_a_bank(self):
+        folder = self.root / "gongkao"
+        folder.mkdir()
+        (folder / "expansion.json").write_text('{"books":[]}', "utf8")
+        self.assertEqual([x["id"] for x in scan(self.root)], ["math"])
+        (folder / "incomplete.json").write_text("{}", "utf8")
+        with self.assertRaisesRegex(ValueError, "incomplete.json"):
+            scan(self.root)
+
     def test_multiple(self):
         create(self.root, "science", "科学", "老师", "仅限练习", "高中")
         self.assertEqual([x["id"] for x in scan(self.root)], ["math", "science"])
